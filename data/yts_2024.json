@@ -1,0 +1,106 @@
+{
+ "query": "https://www.youtube.com/results?search_query=C%2B%2B+Russia+2024&sp=EgIQAw%253D%253D&hl=ru",
+ "count": 20,
+ "items": [
+  {
+   "id": "PL_HJZAmRXZLiIKx3EceWGf81RqbL1q2kB",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "cpp russia 2024"
+  },
+  {
+   "id": "PLZN9ZGiWZoZoQk09P4BXy8r42I-hlCyBP",
+   "type": "LOCKUP_CONTENT_TYPE_PODCAST",
+   "title": "Pure Virtual Cast"
+  },
+  {
+   "id": "PL3BR09unfgciJ1_K_E914nohpiOiHnpsK",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "C++ базовый курс, MIPT, 2021-2022"
+  },
+  {
+   "id": "PLawfWYMUziZqyUL5QDLVbe3j5BKWj42E5",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "CS50 на русском (Гарвардский курс по основам программирования)"
+  },
+  {
+   "id": "PLaqAbslBVUZSziaYJYqlxd-AxpuY5Azp5",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Guidelines + UB"
+  },
+  {
+   "id": "PLcvoux_B1DAD7EBHtSuccTXzCmmlq1HfJ",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Serbia members in other events"
+  },
+  {
+   "id": "PLZPZq0r_RZOMHoXIcxze_lP97j2Ase2on",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ tutorial for beginners ⚡️"
+  },
+  {
+   "id": "PLRGJ_3sfTq5Br9fszhEmj1X7z56EjueeA",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ полезное"
+  },
+  {
+   "id": "PLeFzvHq4ZfjP2o2C73Zx4pIc1S42-j8ip",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ lectures at MIPT"
+  },
+  {
+   "id": "PLswampZqCwzOZ5lbDyJxF1pb02rvBaR56",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "cpp to-watch"
+  },
+  {
+   "id": "PLaqAbslBVUZQWy5rELcV6omJLgXjjr1E6",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Idioms"
+  },
+  {
+   "id": "PLC-yNohmKemo",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Andrei Alexandrescu"
+  },
+  {
+   "id": "PLIQT0qPxjpnbbkMXc1nJEgMFL6uN3Crkr",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++"
+  },
+  {
+   "id": "PLeFzvHq4ZfjPOXOlPdba_AjjOnLLUig6b",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Debug"
+  },
+  {
+   "id": "PLBTz8rnx2xpjrj0HPvXdd5wR3GOfE9Ggu",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "CPP"
+  },
+  {
+   "id": "PLqb39U67flr9d1hmHesajTsvAmITaPnOf",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "c++"
+  },
+  {
+   "id": "PLWxWEXB4dVmcBvdN2W85xuU89SeWDlBYS",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "С++"
+  },
+  {
+   "id": "PLgHDgpXZ3IHuhS6uzoq2qViHTky7SuX5o",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Программирование"
+  },
+  {
+   "id": "PLvc0Z45ef550VEPvfBgg2Z4790f7fecWT",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "С/C++"
+  },
+  {
+   "id": "PLd0IFpTb5nkyQPPV7_MtYLJ8FHWD_sAmi",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+105 STL Algorithms in Less Than an Hour | speakers=['Jonathan Boccara'] | speaker=Jonathan Boccara
+2020: A void_t odyssey | speakers=['Ivan Čukić'] | speaker=Ivan Čukić
+Best Practices for Concurrency in Modern C++ | speakers=['Rainer Grimm'] | speaker=Rainer Grimm
+C++ Today: The Beast is Back | speakers=['Jon Kalb'] | speaker=Jon Kalb
+Collection Processing. Single essence, multiple manifestations | speakers=['Вадим Винник'] | speaker=Вадим Винник
+Concept Based Testing | speakers=['Dietmar Kühl'] | speaker=Dietmar Kühl
+Crash репорты Android NDK | speakers=['Иван Пономарёв'] | speaker=Иван Пономарёв
+DynaMix: A New Take on Polymorphism | speakers=['Borislav Stanimirov'] | speaker=Borislav Stanimirov
+Enough string_view to hang ourselves | speakers=['Victor Ciura'] | speaker=Victor Ciura
+Fastware | speakers=['Andrei Alexandrescu'] | speaker=Andrei Alexandrescu
+From Iterators To Ranges — The Upcoming Evolution Of the Standard Library | speakers=['Arno Schödl'] | speaker=Arno Schödl
+Interactive C++ Compilation (REPL): The Lean Way | speakers=['Viktor Kirilov'] | speaker=Viktor Kirilov
+Memory Management Tips & Tricks | speakers=['Алексей Салмин'] | speaker=Алексей Салмин
+Modern C++ Parallelism from CPU to GPU | speakers=['Simon Brand'] | speaker=Simon Brand
+New in C++20: The spaceship operator (operator<=>) | speakers=['Herb Sutter'] | speaker=Herb Sutter
+Reflective Metaprogramming in C++ | speakers=['Daveed Vandevoorde'] | speaker=Daveed Vandevoorde
+Semantic API for C++ programms | speakers=['Евгений Зуев'] | speaker=Евгений Зуев
+Versatile C++ applied | speakers=['Mikhail Matrosov'] | speaker=Mikhail Matrosov
+Акторы на C++: стоило ли оно того? | speakers=['Евгений Охотников'] | speaker=Евгений Охотников
+Асинхронность в программировании | speakers=['Иван Пузыревский'] | speaker=Иван Пузыревский
+Как научить языку C++: опыт создания курсов на Coursera | speakers=['Илья Шишков'] | speaker=Илья Шишков
+Когда хорош процедурный C++ | speakers=['Сергей Шамбир'] | speaker=Сергей Шамбир
+Кодогенерация как рефлексия для бедных | speakers=['Дмитрий Соколов'] | speaker=Дмитрий Соколов
+Опыт применения современного C++ в разработке desktop-приложений | speakers=['Алексей Малов'] | speaker=Алексей Малов
+Отладка кода на C++, без запуска и компиляции | speakers=['Анастасия Казакова'] | speaker=Анастасия Казакова
+Память – идеальная абстракция | speakers=['Фёдор Короткий'] | speaker=Фёдор Короткий
+Переход на WebAssembly: стоит ли игра свеч? | speakers=['Павел Булатов'] | speaker=Павел Булатов
+Подводные камни CMake и где они обитают | speakers=['Дмитрий Кожевников'] | speaker=Дмитрий Кожевников
+Практическое метапрограммирование: пишем гетерогенную хэш-таблицу | speakers=['Денис Панин'] | speaker=Денис Панин
+Разделяемые библиотеки без внешних зависимостей | speakers=['Дмитрий Банщиков'] | speaker=Дмитрий Банщиков
+Сборка в Docker с использованием Conan | speakers=['Евгений Лукьянец'] | speaker=Евгений Лукьянец
+Статический анализ: ищем ошибки... и уязвимости? | speakers=['Сергей Васильев'] | speaker=Сергей Васильев
+Функциональный подход к Software Transactional Memory | speakers=['Александр Гранин'] | speaker=Александр Гранин
+Эффективный C++(Маерс тут ни при чём :) | speakers=['Андрей Карпов'] | speaker=Андрей Карпов

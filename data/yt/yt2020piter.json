@@ -1,0 +1,132 @@
+{
+ "playlistId": "PLZN9ZGiWZoZpzXS_y_1tZJW0OaL-HrU1F",
+ "title": "C++ Russia 2020 Piter",
+ "count": 25,
+ "items": [
+  {
+   "videoId": "7Ww_vH9y_Mc",
+   "title": "Михаил Кашкаров — Аннотирование ELF-файлов compile-time информацией для последующего анализа",
+   "duration": "1:16:03"
+  },
+  {
+   "videoId": "vOgyn1jcKGY",
+   "title": "Conor Hoekstra — ITM: My least favorite anti-pattern",
+   "duration": "1:11:54"
+  },
+  {
+   "videoId": "wAyh62VCUKk",
+   "title": "Александр Ганюхин — С++: До и после концептов",
+   "duration": "1:13:30"
+  },
+  {
+   "videoId": "7CxvXt-EbJQ",
+   "title": "Matt Godbolt — Interview and Q&A: Reluctantly a Verb",
+   "duration": "1:10:36"
+  },
+  {
+   "videoId": "c3ZFg0-M1WA",
+   "title": "Роман Русяев, Илья Шишков, Павел Филонов — Дискуссия: Собеседование С++",
+   "duration": "1:11:51"
+  },
+  {
+   "videoId": "GnFRjjVWNCk",
+   "title": "Андрей Аксенов — Про память",
+   "duration": "1:15:37"
+  },
+  {
+   "videoId": "YTIM6HSSpRU",
+   "title": "Kevlin Henney — Lambda? You keep using that letter",
+   "duration": "1:13:07"
+  },
+  {
+   "videoId": "6Sh9QWdzo58",
+   "title": "Ашот Варданян — SIMD. Производительность, за которую вы уже заплатили",
+   "duration": "1:14:33"
+  },
+  {
+   "videoId": "Z3Vngj1gC5A",
+   "title": "Павел Новиков — Конструкторы и деструкторы: Несколько вещей, которые вы, возможно, захотите узнать",
+   "duration": "1:13:59"
+  },
+  {
+   "videoId": "og1lE-3Vcnc",
+   "title": "Sebastian Theophil — Windows, macOS and the Web",
+   "duration": "1:15:07"
+  },
+  {
+   "videoId": "OO9iea8O_jg",
+   "title": "Patricia Aas — Trying to build an open source browser in 2020",
+   "duration": "1:15:01"
+  },
+  {
+   "videoId": "O6DDHyp2VuY",
+   "title": "Евгений Зуев — Архитектура компиляции С++: Проблемы и решения",
+   "duration": "1:12:42"
+  },
+  {
+   "videoId": "K9j4RG0Si5M",
+   "title": "Евгений Ерохин — Variable Length Array: Так ли страшен черт, как его малюют?",
+   "duration": "1:09:37"
+  },
+  {
+   "videoId": "GRjViw8A1qg",
+   "title": "Filipp Gelman — Unique_pseudofunction — N overloads for the price of one",
+   "duration": "1:16:19"
+  },
+  {
+   "videoId": "gyZaciuImis",
+   "title": "Titus Winters — Interview and Q&A: ABI, change, and the future",
+   "duration": "1:12:50"
+  },
+  {
+   "videoId": "-RlxhU-W8dY",
+   "title": "Константин Серебряный — Ищем баги в продакшене всем миром: GWP-ASan и что дальше",
+   "duration": "1:12:31"
+  },
+  {
+   "videoId": "gfo28xyTd-c",
+   "title": "Вадим Винник — Воркшоп (часть 2): Метапрограммирование в действии",
+   "duration": "1:17:10"
+  },
+  {
+   "videoId": "fzUrYTTug8Y",
+   "title": "Денис Ярошевский — Первые шаги в SIMD. Реализация STL-алгоритмов с помощью AVX2 vector extensions",
+   "duration": "1:14:01"
+  },
+  {
+   "videoId": "MvoBtGuYnk4",
+   "title": "Вадим Винник — Воркшоп (часть 1): Метапрограммирование в действии",
+   "duration": "1:11:24"
+  },
+  {
+   "videoId": "0BLB7CMrnZc",
+   "title": "Михаил Беляев — Проблемы embedded или как мы от SQLite ушли",
+   "duration": "1:14:29"
+  },
+  {
+   "videoId": "8y7UuAG3Z0g",
+   "title": "Александр Воронков — Hacking modern CMake",
+   "duration": "1:10:44"
+  },
+  {
+   "videoId": "tJjJbseCXVA",
+   "title": "Guy Davidson — Everything you know about colour is wrong",
+   "duration": "1:13:06"
+  },
+  {
+   "videoId": "ZYnjA6hb2lk",
+   "title": "Lightning talks",
+   "duration": "26:43"
+  },
+  {
+   "videoId": "xOGihcDQLPo",
+   "title": "Интервью с Программным комитетом C++ Russia (часть 1)",
+   "duration": "28:25"
+  },
+  {
+   "videoId": "81mmQGkEfNo",
+   "title": "Интервью с программным комитетом С++ Russia (часть 2)",
+   "duration": "28:54"
+  }
+ ]
+}

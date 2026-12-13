@@ -1,0 +1,1328 @@
+{
+ "15njrwcjvweknsgqwebr0k": {
+  "name": "Иван Афанасьев",
+  "company": "Align Technology",
+  "bio": "С++ инженер в Align Technology. Окончил ММФ НГУ. Волей судьбы удалось познакомиться с С/С++ в Intel MKL, мобильной/core-разработке 2ГИС и Я.Браузере.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/IrffZf2XoImAsavJ0kVnR/ivan-afanasyev.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003345"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001531"
+   }
+  ],
+  "hash": "15njrwcjvweknsgqwebr0k",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/15njrwcjvweknsgqwebr0k/",
+  "edition": "2020 Moscow",
+  "name_en": "Ivan Afanasyev",
+  "company_en": "Align Technology",
+  "bio_en": "C++ developer at Align Technology. Graduated from MMF NSU.\n\nParticipated in Intel MKL, 2GIS mobile/core and Yandex.Browser development as C/C++ engineer."
+ },
+ "16z0qs8ryyikh0al1af09y": {
+  "name": "Александр Гранин",
+  "company": "",
+  "bio": "Software Architect, автор книг по дизайну и архитектуре ПО, международный спикер, опытный и известный хаскеллист.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/4dc1cMR5YoNuZWno4cldNL/granin.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004235"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007855"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000244"
+   }
+  ],
+  "hash": "16z0qs8ryyikh0al1af09y",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/16z0qs8ryyikh0al1af09y/",
+  "edition": "2020 Moscow",
+  "name_en": "Aleksandr Granin",
+  "company_en": "",
+  "bio_en": "Software Architect, author of books on software design and architecture, international speaker, experienced and well-known Haskell developer."
+ },
+ "19uyjnfls2aaqoy0yyggqe": {
+  "name": "Антон Полухин",
+  "company": "Яндекс.Такси",
+  "bio": "Эксперт-разработчик C++ в Яндекс.Такси.\n\nПредставитель России в ISO на международных заседаниях рабочей группы по стандартизации C++. Автор нескольких принятых предложений к стандарту языка C++.\n\nAвтор Boost-библиотек TypeIndex, DLL, Stacktrace и активный maintainer Any, Conversion, LexicalCast, Variant.\n\nАвтор книг «Boost C++ Application Development Cookbook» и «Boost C++ Application Development Cookbook, Second Edition».\n\nИзобретатель новой метапрограммной техники для рефлексии в C++14.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/HAYjq5P8uhJXXhodAtCxJ/polukhin.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003302"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007526"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20006678"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20005090"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20004412"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001494"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000049"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000183"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10006542"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001216"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000262"
+   }
+  ],
+  "hash": "19uyjnfls2aaqoy0yyggqe",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/19uyjnfls2aaqoy0yyggqe/",
+  "edition": "2020 Moscow",
+  "name_en": "Anton Polukhin",
+  "company_en": "Yandex.Taxi",
+  "bio_en": "A representative of Russia at the C++ Standardization Committee. Author of several accepted proposals to the C++ standard.\n\nAuthor of the Boost libraries: TypeIndex, DLL, Stacktrace; maintainer of Any, Conversion, LexicalCast, Variant.\n\nAuthor of \"Boost C++ Application Development Cookbook\" and \"Boost C++ Application Development Cookbook, Second Edition\"."
+ },
+ "1bwktwnbhm7nvkcffnps09": {
+  "name": "Юрий Сыровецкий",
+  "company": "Яндекс",
+  "bio": "Разработчик в Яндексе, активист сообщества RuHaskell, энтузиаст распределённых систем.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3Q6Jl4yLnL55DVdl1NgJXF/yuriy-syrovetskiy.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003283"
+   }
+  ],
+  "hash": "1bwktwnbhm7nvkcffnps09",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/1bwktwnbhm7nvkcffnps09/",
+  "edition": "2020 Moscow",
+  "name_en": "Yuriy Syrovetskiy",
+  "company_en": "Yandex",
+  "bio_en": "Software developer at Yandex, RuHaskell activist, distributed systems enthusiast."
+ },
+ "1kls866udvytby2ratvxq9": {
+  "name": "Александр Пирогов",
+  "company": "JetBrains",
+  "bio": "Провел увлекательные 8 лет в геймдеве, но не выдержал, и пошел в JetBrains делать IDE для геймдева, Rider for Unreal Engine.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/15v5Hl2jjOkMVq2gsr6alO/102864-1796642797-aleksandr-pirogov-razgovor-v-studii-o-s-v-gamedev-.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002495"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002991"
+   }
+  ],
+  "hash": "1kls866udvytby2ratvxq9",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/1kls866udvytby2ratvxq9/",
+  "edition": "2020 Moscow",
+  "name_en": "Alexander Pirogov",
+  "company_en": "JetBrains",
+  "bio_en": "Spent marvelous 8 years in game development industry, but enough is enough. Currently working at JetBrains, on IDE for Game Developers, Rider for Unreal Engine."
+ },
+ "1p4jxol4aojef72btah3ik": {
+  "name": "Вадим Винник",
+  "company": "N-able Technology",
+  "bio": "Technical lead developer, кандидат физико-математических наук, автор книг и научных публикаций по теории программирования, переводчик книг по программированию, преподаватель программирования и сопутствующих разделов математики. Любимые языки: C++ и Haskell.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/BqPEGFIZf7A4VLejYG2wx/vinnik.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003651"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004168"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20004435"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001876"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000054"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005134"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005235"
+   }
+  ],
+  "hash": "1p4jxol4aojef72btah3ik",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/1p4jxol4aojef72btah3ik/",
+  "edition": "2020 Moscow",
+  "name_en": "Vadim Vinnik",
+  "company_en": "N-able Technology",
+  "bio_en": "Technical lead developer, Ph.D. in physical and mathematical sciences, author of books and scientific publications on theory of programming; translator of books on programming; university lecturer on programming and some supporting areas of mathematics. Favourite programming languages: C++ and Haskell."
+ },
+ "1z1bs14prgapqegefcpr0t": {
+  "name": "Сергей Козлов",
+  "company": "Лаборатория Касперского",
+  "bio": "Пишет на С++ уже почти четверть века. За это время довелось заниматься многими разноплановыми проектами: видеонаблюдением, IP-телефонией, видео-конференциями. Последние 10 лет посвящены работе в Лаборатории. Не прочь покопаться в crash дампах или взять в руки дизассемблер. В свободное время предпочитает путешествовать с семьёй или мучать ардуинки.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/4blhqYdyDTAsiyOj1g1ocb/sergey-kozlov.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004646"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "10008798"
+   }
+  ],
+  "hash": "1z1bs14prgapqegefcpr0t",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/1z1bs14prgapqegefcpr0t/",
+  "edition": "2020 Moscow",
+  "name_en": "Sergey Kozlov",
+  "company_en": "Kaspersky Lab",
+  "bio_en": "He has been writing in C++ for almost a quarter of a century. During this time he was involved in many diverse projects: video surveillance, IP-telephony, video-conferencing. The last 10 years are devoted to work in the Lab. He doesn't mind rummaging through crash dumps or taking disassembler in his hands. In his spare time he prefers traveling with his family or tinkering with arduino."
+ },
+ "26otrjtx3unpbw4mshxlnx": {
+  "name": "Антон Квятковский",
+  "company": "DINS",
+  "bio": "Software Engineer в компании Dins, в свободное время занимается метапрограммированием и развитием С++ сообщества в СПб.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/47phVzVeGWLQmbK1Aak9U2/102810-227927069-anton-kvyatkovskiy-ice-cold-connection.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003346"
+   }
+  ],
+  "hash": "26otrjtx3unpbw4mshxlnx",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/26otrjtx3unpbw4mshxlnx/",
+  "edition": "2020 Moscow",
+  "name_en": "Anton Kvyatkovsky",
+  "company_en": "DINS",
+  "bio_en": "Software Engineer at Dins. has passion for metaprogramming and stuff described as \"hardcore\". Active member of SPb C++ community."
+ },
+ "28roqrjmtqyvv9ontnt71k": {
+  "name": "Victor Zverovich",
+  "company": "Facebook",
+  "bio": "Victor Zverovich is a software engineer at Facebook working on the Thrift RPC framework. Before joining Facebook in 2016, he worked for several years on modeling systems for mathematical optimization. He is an active contributor to open-source projects, an author of the {fmt} library and the C++20 formatting library.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/469lgnkmLMNFNPg9JqqR0D/victor-zverovich.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003124"
+   }
+  ],
+  "hash": "28roqrjmtqyvv9ontnt71k",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/28roqrjmtqyvv9ontnt71k/",
+  "edition": "2020 Moscow",
+  "name_en": "Victor Zverovich",
+  "company_en": "Facebook",
+  "bio_en": "Victor Zverovich is a software engineer at Facebook working on the Thrift RPC framework. Before joining Facebook in 2016, he worked for several years on modeling systems for mathematical optimization. He is an active contributor to open-source projects, an author of the {fmt} library and the C++20 formatting library."
+ },
+ "2a0txsbqahphe3nzcvo67o": {
+  "name": "Вячеслав Борилин",
+  "company": "Лаборатория Касперского",
+  "bio": "Стремится, чтобы каждая программа была не только свободна от ошибок, но и защищена от злоумышленников. 25 лет занимается развитием ИТ-продуктов (компьютерное зрение, офисный софт, аналитические системы, ВКС, обучающие платформы и т.д.). Программист, переквалифицировавшийся в продакта. Участвует в работах по стандартизации в IETF, ITU, NIST, ISA.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/4AVWMcdqxh9jTV98FhZ7La/photo-2020-06-26-09.24.55.jpeg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004647"
+   }
+  ],
+  "hash": "2a0txsbqahphe3nzcvo67o",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/2a0txsbqahphe3nzcvo67o/",
+  "edition": "2020 Moscow",
+  "name_en": "Vyacheslav Borilin",
+  "company_en": "Kaspersky Lab",
+  "bio_en": "Стремится, чтобы каждая программа была не только свободна от ошибок, но и защищена от злоумышленников. 25 лет занимается развитием ИТ-продуктов (компьютерное зрение, офисный софт, аналитические системы, ВКС, обучающие платформы и т.д.). Программист, переквалифицировавшийся в продакта. Участвует в работах по стандартизации в IETF, ITU, NIST, ISA."
+ },
+ "2hyvhnq7pqmcglud1pktso": {
+  "name": "Jason McGuiness",
+  "company": "Count-Zero Ltd",
+  "bio": "Jason is a contract programmer in C++ on Linux. His 15 years experience spans: initially a nuclear physicist then programming prototype super-computers, but now in finance; focussing on low-latency and HFT software, their architectures and the issues arising from them. He is also actively involved with the ISO/UK C++ Panel and the ACCU to maintain his skill-set.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/68SN3ySplMmyyQ0XWseuAw/jason-mcguiness.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002511"
+   }
+  ],
+  "hash": "2hyvhnq7pqmcglud1pktso",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/2hyvhnq7pqmcglud1pktso/",
+  "edition": "2020 Moscow",
+  "name_en": "Jason McGuiness",
+  "company_en": "Count-Zero Ltd",
+  "bio_en": "Jason is a contract programmer in C++ on Linux. His 15 years experience spans: initially a nuclear physicist then programming prototype super-computers, but now in finance; focussing on low-latency and HFT software, their architectures and the issues arising from them. He is also actively involved with the ISO/UK C++ Panel and the ACCU to maintain his skill-set."
+ },
+ "2llrjuhrngyqei0s6uq6is": {
+  "name": "Алексей Миловидов",
+  "company": "ClickHouse Inc.",
+  "bio": "Окончил МГУ им. Ломоносова. Работал в Яндексе. Сейчас руководит группой разработки СУБД ClickHouse.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/Rgofpowbsc6V4KWKUEp8f/milovidov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003650"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007825"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000794"
+   }
+  ],
+  "hash": "2llrjuhrngyqei0s6uq6is",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/2llrjuhrngyqei0s6uq6is/",
+  "edition": "2020 Moscow",
+  "name_en": "Alexey Milovidov",
+  "company_en": "ClickHouse Inc.",
+  "bio_en": "Education: Moscow State University, department of Mechanics and Mathematics — specialist degree, mathematician (2003-2008);\n\nWork:"
+ },
+ "2lqen2eqg5un43fqkq6myw": {
+  "name": "Карина Дорожкина",
+  "company": "Лаборатория Касперского",
+  "bio": "Любит С++ и красивый код. В ЛК занималась разработкой базовых компонент для флагманских продуктов, потом софтом в области безопасности транспортного сектора. Сейчас automotive-специфику разбавляет написанием и поддержкой различных сервисов для обработки больших потоков данных.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/N8WSC7eoRqnrPm7uwJjnM/dorozhkina.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002397"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000223"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10002061"
+   }
+  ],
+  "hash": "2lqen2eqg5un43fqkq6myw",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/2lqen2eqg5un43fqkq6myw/",
+  "edition": "2020 Moscow",
+  "name_en": "Karina Dorozhkina",
+  "company_en": "Kaspersky Lab",
+  "bio_en": "She loves C++ and beautiful code. In LC she was engaged in development of basic components for flagship products, then software in the field of transport sector security. Now she dilutes her automotive specificity by writing and supporting different services for processing large data flows."
+ },
+ "2nhlcsmxu0smosaduwtzpc": {
+  "name": "Михаил Матросов",
+  "company": "",
+  "bio": "В настоящий момент разрабатывает систему высокочастотной торговли в Aim High Tech. Развивал специализированную 3D CAD-систему для дизайна ортодонтических алайнеров в Align Technology. Занимался обработкой изображений, компьютерным зрением и теорией цвета в лаборатории компьютерной графики и мультимедиа ВМК МГУ. Постоянный докладчик на конференциях: CppCon, C++ Russia, SECR, CoreHard, SECON. Соавтор курсов «Основы разработки на С++: коричневый пояс» и «Основы разработки на С++ : чёрный пояс» на курсере, разработанных совместно с Яндексом. Преподавал в ВШЭ на ФКН.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/aXMirse7hkAaN1aTvyxlu/matrosov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003734"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007829"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10002445"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000716"
+   }
+  ],
+  "hash": "2nhlcsmxu0smosaduwtzpc",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/2nhlcsmxu0smosaduwtzpc/",
+  "edition": "2020 Moscow",
+  "name_en": "Mikhail Matrosov",
+  "company_en": "",
+  "bio_en": "Currently developing a high-frequency trading system at Aim High Tech. Developed a specialized 3D CAD system for the design of orthodontic aligners at Align Technology. Worked on image processing, computer vision and color theory in the laboratory of computer graphics and multimedia at the Moscow State University Graduate School of Computer Graphics. A frequent speaker at conferences: CppCon, C++ Russia, SECR, CoreHard, SECON. Co-author of the following courses: \"Fundamentals of C++ development: brown belt\" and \"C++ development basics: black belt\". \"Basics of C++ development: black belt\" on the course developed in collaboration with Yandex. Taught at the Higher School of Economics at FKN."
+ },
+ "2uicg8gilaeqixfxiwxcl3": {
+  "name": "Павел Тылецкий",
+  "company": "SolarWinds",
+  "bio": "Серийный разработчик широкого профиля, магистрант БГУ. Увлекается высокопроизводительной обработкой данных от сбора до предсказаний. В свободное время преподает студентам программирование и операционные системы. Уверен, что образование должно быть глубоким и разнообразным одновременно.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/4zYldJOsK9JqXLWS1WE6gv/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004168"
+   }
+  ],
+  "hash": "2uicg8gilaeqixfxiwxcl3",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/2uicg8gilaeqixfxiwxcl3/",
+  "edition": "2020 Moscow",
+  "name_en": "Pavel Tyletsky",
+  "company_en": "SolarWinds",
+  "bio_en": "Serial developer of a wide profile, undergraduate of BSU. Pavel is fond of high-performance data processing from collection to predictions. In his free time he teaches students programming and operating systems. He's sure that education should be deep and diverse at the same time."
+ },
+ "3atto27gs0y500mixsvq5j": {
+  "name": "Herb Sutter",
+  "company": "Microsoft",
+  "bio": "Herb Sutter is an author, chair of the C++ standards committee, and a programming language architect at Microsoft.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/2sR16ldIo95VnGluRtQYXp/herb-large-1.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004166"
+   }
+  ],
+  "hash": "3atto27gs0y500mixsvq5j",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/3atto27gs0y500mixsvq5j/",
+  "edition": "2020 Moscow",
+  "name_en": "Herb Sutter",
+  "company_en": "Microsoft",
+  "bio_en": "Herb Sutter is an author, chair of the C++ standards committee, and a programming language architect at Microsoft."
+ },
+ "3bf4uqq1lgjhnv78uavjyt": {
+  "name": "Mateusz Pusz",
+  "company": "EPAM Systems",
+  "bio": "Software architect, chief engineer, and security champion with more than 14 years of experience in designing, writing and maintaining C++ code for fun and living. C++ consultant, trainer, and evangelist focused on Modern C++. His main areas of interest and expertise are code performance, low latency, stability, and security.\n\nMateusz worked at Intel for 13 years and now he leads C++ Community at EPAM Systems. He is also a founder of Train IT that provides C++ trainings to corporations. Mateusz is an active voting member of the ISO C++ Committee (WG21) where, together with the best C++ experts in the world, he shapes the next official version of the C++ language. He is also a member of WG21 Study Group 14 (SG14) responsible for driving performance and low latency subjects in the Committee. In 2013 Mateusz won “Bench Games 2013” – worldwide competition in the C++ language knowledge.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1dvE3cfEvZ14i7UNpYrPnA/pusz.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002897"
+   }
+  ],
+  "hash": "3bf4uqq1lgjhnv78uavjyt",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/3bf4uqq1lgjhnv78uavjyt/",
+  "edition": "2020 Moscow",
+  "name_en": "Mateusz Pusz",
+  "company_en": "EPAM Systems",
+  "bio_en": "Software architect, chief engineer, and security champion with more than 14 years of experience in designing, writing and maintaining C++ code for fun and living. C++ consultant, trainer, and evangelist focused on Modern C++. His main areas of interest and expertise are code performance, low latency, stability, and security.\n\nMateusz worked at Intel for 13 years and now he leads C++ Community at EPAM Systems. He is also a founder of Train IT that provides C++ trainings to corporations. Mateusz is an active voting member of the ISO C++ Committee (WG21) where, together with the best C++ experts in the world, he shapes the next official version of the C++ language. He is also a member of WG21 Study Group 14 (SG14) responsible for driving performance and low latency subjects in the Committee. In 2013 Mateusz won “Bench Games 2013” – worldwide competition in the C++ language knowledge."
+ },
+ "3bukkyfedbxr0tukkvap3l": {
+  "name": "Георгий Грибков",
+  "company": "PVS-Studio",
+  "bio": "C++ программист. Является одним из разработчиков статического анализатора PVS-Studio, занимается разработкой ядра, новых диагностических правил, а также поддержкой пользователей. Внедрил PVS-Studio в онлайн-компилятор godbolt.org. Автор нескольких статей на Habr.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3PvQHgUc4r6OF3VVT3ktoQ/400x400.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004551"
+   }
+  ],
+  "hash": "3bukkyfedbxr0tukkvap3l",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/3bukkyfedbxr0tukkvap3l/",
+  "edition": "2020 Moscow",
+  "name_en": "Georgiy Gribkov",
+  "company_en": "PVS-Studio",
+  "bio_en": "C++ программист. Является одним из разработчиков статического анализатора PVS-Studio, занимается разработкой ядра, новых диагностических правил, а также поддержкой пользователей. Внедрил PVS-Studio в онлайн-компилятор godbolt.org. Автор нескольких статей на Habr."
+ },
+ "3mcduuiyhw4ffj52d061bn": {
+  "name": "Sergey Nepomnyachiy",
+  "company": "Bloomberg L.P.",
+  "bio": "Sergey has been writing code for some time. Occasionally for money. Wrote it for Intel, then for IBM. After that, he wrote code for Ph.D. research which yielded a dissertation. Now he's writing code for Bloomberg, and a different code on weekends for fun.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/58AgeKCvQVcY8a7tb02oAX/nepomnyashiy.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003547"
+   }
+  ],
+  "hash": "3mcduuiyhw4ffj52d061bn",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/3mcduuiyhw4ffj52d061bn/",
+  "edition": "2020 Moscow",
+  "name_en": "Sergey Nepomnyachiy",
+  "company_en": "Bloomberg L.P.",
+  "bio_en": "Sergey has been writing code for some time. Occasionally for money. Wrote it for Intel, then for IBM. After that, he wrote code for Ph.D. research which yielded a dissertation. Now he's writing code for Bloomberg, and a different code on weekends for fun."
+ },
+ "3nonyfv2nuc1qbgkxbdbsb": {
+  "name": "Роман Русяев",
+  "company": "Samsung",
+  "bio": "Занимается разработкой компилятора нейронных сетей для NPU (Neural Processing Unit) в российском центре Samsung R&D. Скомпилированные нейронные сети поставляются в составе флагманских телефонов Samsung, таких как Galaxy Note 10. Имеется опыт разработки оптимизирующего компилятора под VLIW-архитектуру «Эльбрус» и архитектуру SPARC с языков C, C++, Fortran. В процессе разработки оптимизирующего компилятора, занимался реализацией:",
+  "photo": "https://squidex.jugru.team/api/assets/srm/57UihMzfP4a6Xn9mUkJOmQ/rusyaev.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003302"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003804"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000303"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005312"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10002526"
+   }
+  ],
+  "hash": "3nonyfv2nuc1qbgkxbdbsb",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/3nonyfv2nuc1qbgkxbdbsb/",
+  "edition": "2020 Moscow",
+  "name_en": "Roman Rusyaev",
+  "company_en": "Samsung",
+  "bio_en": "Roman is a developer of compiler for neural networks in Russian Samsung R&D center. That compiler generates code for NPU (Neural Processing Unit). Compiled neural networks are deployed in flagship phones as such Galaxy Note 10. Also he worked as a developer of optimizing compiler for Elbrus and SPARC microprocessors from C, C++ and Fortran input languages. He has implemented:"
+ },
+ "3p6x5molmax90qcx2mlhwu": {
+  "name": "Evgeny Pats",
+  "company": "GitLab (Previously Fuzzit)",
+  "bio": "Security enthusiast. Israeli cyber-security intelligence veteran. Polyglot (Computer) & Serial entrepreneur. Apart from that he loves extreme sports — snowboarding/surfing/wind-surfing/kite-surfing/mtb.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6OHJ04Jh2SxpoNfaXWge4u/pats.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002495"
+   }
+  ],
+  "hash": "3p6x5molmax90qcx2mlhwu",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/3p6x5molmax90qcx2mlhwu/",
+  "edition": "2020 Moscow",
+  "name_en": "Evgeny Pats",
+  "company_en": "GitLab (Previously Fuzzit)",
+  "bio_en": "Security enthusiast. Israeli cyber-security intelligence veteran. Polyglot (Computer) & Serial entrepreneur. Apart from that he loves extreme sports — snowboarding/surfing/wind-surfing/kite-surfing/mtb."
+ },
+ "3z8pgjquc6lotnszlknbgg": {
+  "name": "Руслан Манаев",
+  "company": "Яндекс",
+  "bio": "Руслан Манаев работает в Яндексе разработчиком в группе инфраструктуры качества поиска. Ранее работал в группе бэкенда Яндекс браузера. Успешно применяет шаблонную магию в работе. Любитель олимпиадного программирования.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/7ItnzBDeIWqOVXVHAdpBwc/ruslan-manayev.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003472"
+   }
+  ],
+  "hash": "3z8pgjquc6lotnszlknbgg",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/3z8pgjquc6lotnszlknbgg/",
+  "edition": "2020 Moscow",
+  "name_en": "Ruslan Manaev",
+  "company_en": "Yandex",
+  "bio_en": "Ruslan Manaev works at Yandex as a software engineer in the Search Quality Infrastructure Group. He previously worked in the Yandex browser backend group. He successfully uses template magic at work. He is a fan of competitive programming."
+ },
+ "410gr9fxk6t5xaesisfv5b": {
+  "name": "Евгений Захаров",
+  "company": "Wargaming",
+  "bio": "Опыт работы в игровой сфере — 7 лет, участвовал в качестве спикера в конференции CoreHard Autumn 2019. В компании Wargaming занимается разработкой кросс-платформенного ММО-экшена World of Tanks Blitz.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5JTdNXog8eFJBzlWXSdgF3/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004476"
+   }
+  ],
+  "hash": "410gr9fxk6t5xaesisfv5b",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/410gr9fxk6t5xaesisfv5b/",
+  "edition": "2020 Moscow",
+  "name_en": "Evgeny Zaharov",
+  "company_en": "Wargaming",
+  "bio_en": "Опыт работы в игровой сфере — 7 лет, участвовал в качестве спикера в конференции CoreHard Autumn 2019. В компании Wargaming занимается разработкой кросс-платформенного ММО-экшена World of Tanks Blitz."
+ },
+ "4cj8hybnj9dvmmalk2getx": {
+  "name": "Алексей Ткаченко",
+  "company": "Пеленг",
+  "bio": "12 лет в разработке программного обеспечения для проведения автоматизированного тестирования аппаратуры изделий космической техники.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/65itf9Db9lmMjACMfNu9LB/aleksey-tkachenko.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002752"
+   }
+  ],
+  "hash": "4cj8hybnj9dvmmalk2getx",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4cj8hybnj9dvmmalk2getx/",
+  "edition": "2020 Moscow",
+  "name_en": "Alexey Tkachenko",
+  "company_en": "Peleng",
+  "bio_en": "12 years in the software development for automated testing of equipment for space technology products."
+ },
+ "4fpw6efzw6i3aqepyhiuq6": {
+  "name": "Danila Kutenin",
+  "company": "Google",
+  "bio": "Danila Kutenin is a Software Engineer aiming at high performance distributed systems. Danila's main priorities are performance and design issues in search engines, file systems, storage systems, data bases with single or multiple nodes. Danila also has side projects in C++ library and compiler teams at Google helping improving the performance of main libraries.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/663tnegQVyGgh0wdFhLl85/danila-kutenin.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002871"
+   }
+  ],
+  "hash": "4fpw6efzw6i3aqepyhiuq6",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4fpw6efzw6i3aqepyhiuq6/",
+  "edition": "2020 Moscow",
+  "name_en": "Danila Kutenin",
+  "company_en": "Google",
+  "bio_en": "Danila Kutenin is a Software Engineer aiming at high performance distributed systems. Danila's main priorities are performance and design issues in search engines, file systems, storage systems, data bases with single or multiple nodes. Danila also has side projects in C++ library and compiler teams at Google helping improving the performance of main libraries."
+ },
+ "4igferlzkobyclxpkvpevw": {
+  "name": "C++ Russia team",
+  "company": "",
+  "bio": "TBD",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1KIB3L1NpZVj9nrU61H8mc/c-.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004168"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005500"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005501"
+   }
+  ],
+  "hash": "4igferlzkobyclxpkvpevw",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4igferlzkobyclxpkvpevw/",
+  "edition": "2020 Moscow",
+  "name_en": "C++ Russia team",
+  "company_en": "",
+  "bio_en": "TBD"
+ },
+ "4lwxgjjqzr71admf73daqe": {
+  "name": "Guy Davidson",
+  "company": "Creative Assembly",
+  "bio": "Guy has been writing games for 40 years. He still loves it. He is the Head of Engineering Practice at Creative Assembly, which he first joined in 1999.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5GqxJ4S9w1IUxv3WbJ2myP/davidson.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002991"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004750"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001332"
+   }
+  ],
+  "hash": "4lwxgjjqzr71admf73daqe",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4lwxgjjqzr71admf73daqe/",
+  "edition": "2020 Moscow",
+  "name_en": "Guy Davidson",
+  "company_en": "Creative Assembly",
+  "bio_en": "Guy Davidson is the Principal Coding Manager at Creative Assembly. He has been writing games for about 40 years and show no sign of stopping. He is a voting member of the C++ committee, and interested in graphics, audio, IO and all things game related. He plays piano, sings for the Brighton Festival Chorus, teaches Tai Chi, raises teenagers and promotes diversity and inclusion in the C++ community."
+ },
+ "4otv2ggxwosshm2gvneepw": {
+  "name": "Максим Звягинцев",
+  "company": "PVS-Studio",
+  "bio": "C++ программист. Участвует в разработке статического анализатора PVS-Studio, а точнее, его ядра и диагностических правил. Помимо программирования увлекается философией и музыкой.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6M11RLGdOELFjDkoMKAfaI/400-400.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004550"
+   }
+  ],
+  "hash": "4otv2ggxwosshm2gvneepw",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4otv2ggxwosshm2gvneepw/",
+  "edition": "2020 Moscow",
+  "name_en": "Maksim Zvyagintsev",
+  "company_en": "PVS-Studio",
+  "bio_en": "C++ программист. Участвует в разработке статического анализатора PVS-Studio, а точнее, его ядра и диагностических правил. Помимо программирования увлекается философией и музыкой."
+ },
+ "4ovhf3jjmtdyue1tuwflq1": {
+  "name": "Евгений Горбачев",
+  "company": "EPAM",
+  "bio": "Евгений — Senior Software Engineer, фокусирующийся на высокопроизводительных распределенных системах. Любит решать вопросы производительности и дизайна, и делиться своими знаниями в технических докладах. Продвигает лучшие практики C++.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/79Ho3WMUHt96IIBhl4cOAa/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002871"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002897"
+   }
+  ],
+  "hash": "4ovhf3jjmtdyue1tuwflq1",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4ovhf3jjmtdyue1tuwflq1/",
+  "edition": "2020 Moscow",
+  "name_en": "Evgeniy Gorbachov",
+  "company_en": "EPAM",
+  "bio_en": "Evgeniy is a Senior Software Engineer focused on high-performance distributed systems. Enjoys solving performance and design issues. Loves sharing his knowledge by giving tech talks and promoting C++ best practices."
+ },
+ "4q2ro3gv2eodbpvviavqqk": {
+  "name": "Bjarne Stroustrup",
+  "company": "Morgan Stanley",
+  "bio": "Bjarne Stroustrup is the designer and original implementer of C++ as well as the author of The C++ Programming Language (Fourth Edition), A Tour of C++ (Second edition), Programming: Principles and Practice using C++ (Second Edition), and many popular and academic publications. Dr. Stroustrup is a Technical Fellow and a Managing Director in the technology division of Morgan Stanley in New York City as well as a visiting professor at Columbia University. He is a member of the US National Academy of Engineering, and an IEEE, ACM, and CHM fellow. He received the 2018 Charles Stark Draper Prize, the IEEE Computer Society's 2018 Computer Pioneer Award, and the 2017 IET Faraday Medal. His research interests include distributed systems, design, programming techniques, software development tools, and programming languages. He is actively involved in the ISO standardization of C++. He holds a masters in Mathematics from Aarhus University, where he is an honorary professor, and a PhD in Computer Science from Cambridge University, where he is an honorary fellow of Churchill College.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1ARAax8Vuc5pynRBj2JGql/dr-stroustrup-10941-.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004169"
+   }
+  ],
+  "hash": "4q2ro3gv2eodbpvviavqqk",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4q2ro3gv2eodbpvviavqqk/",
+  "edition": "2020 Moscow",
+  "name_en": "Bjarne Stroustrup",
+  "company_en": "Morgan Stanley",
+  "bio_en": "Bjarne Stroustrup is the designer and original implementer of C++ as well as the author of The C++ Programming Language (Fourth Edition), A Tour of C++ (Second edition), Programming: Principles and Practice using C++ (Second Edition), and many popular and academic publications. Dr. Stroustrup is a Technical Fellow and a Managing Director in the technology division of Morgan Stanley in New York City as well as a visiting professor at Columbia University. He is a member of the US National Academy of Engineering, and an IEEE, ACM, and CHM fellow. He received the 2018 Charles Stark Draper Prize, the IEEE Computer Society's 2018 Computer Pioneer Award, and the 2017 IET Faraday Medal. His research interests include distributed systems, design, programming techniques, software development tools, and programming languages. He is actively involved in the ISO standardization of C++. He holds a masters in Mathematics from Aarhus University, where he is an honorary professor, and a PhD in Computer Science from Cambridge University, where he is an honorary fellow of Churchill College."
+ },
+ "4rrld2lqae38geytep2dud": {
+  "name": "Алексей Веселовский",
+  "company": "Align Technology",
+  "bio": "Старший С++ разработчик в Align Technology. Занимается разработкой общих системных компонентов и фреймворка специализированной 3D CAD-системы.\n\nРанее разработал систему реалтайм-мониторинга пациентов, а также систему сбора и обработки данных для self driving car. Участвовал в проекте Squid-proxy.\n\nВ область интересов входят вопросы надежности ПО, компиляторостроения, системного программирования.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/RsPJjd7HYaupPfDGX0wEy/aleksey-veselovskiy.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003380"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003837"
+   },
+   {
+    "year_slug": "2026",
+    "talk_id": "20009892"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20006556"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20004703"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10006830"
+   }
+  ],
+  "hash": "4rrld2lqae38geytep2dud",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4rrld2lqae38geytep2dud/",
+  "edition": "2020 Moscow",
+  "name_en": "Alexey Veselovsky",
+  "company_en": "Align Technology",
+  "bio_en": "Senior C++ developer at Align Technology. Develops general system components and the framework of a specialized 3D CAD system.\n\nPreviously developed a real-time patient monitoring system, as well as a data collection and processing system for self driving cars. Took part in the Squid-proxy project.\n\nHis area of interest includes software reliability, compiler engineering, and system programming.\n\nAlways trying to get to the bottom of things."
+ },
+ "4wtgaancyoi2m2woioauo8": {
+  "name": "Олег Чирухин",
+  "company": "JetBrains",
+  "bio": "Олег работает над веб-приложениями на Java в течение 10 лет, основная специализация — E-Government информационные системы. В данный момент работает в компании JUG Ru Group и занимается развитием информационных ресурсов (Java/C++/C#/JS/DevOps). Ранее в Сбербанк-Технологиях занимался разработкой архитектуры систем автоматизированного управления бизнес-процессами, а ещё раньше — принимал участие в разработке множества вещей: портала Госуслуг, Интегрированной Электронной Медицинской Карты, информационной системы профсоюзов США IUPAT, MMORPG-игр в компании Playtox, видеостримингового сервера Flussonic, инфраструктуры для языков программирования на основе JVM для платформы StarView и так далее.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/W4uPYuiRk2ueca0q0Y4e8/sr1a1816.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003547"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004235"
+   }
+  ],
+  "hash": "4wtgaancyoi2m2woioauo8",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4wtgaancyoi2m2woioauo8/",
+  "edition": "2020 Moscow",
+  "name_en": "Oleg Chirukhin",
+  "company_en": "JetBrains",
+  "bio_en": "Oleg works on enterprise Java web apps for 10 years already, his primary specialization is E-Government information systems in Public Administration. Today he is employed by JUG Ru Group. Prior to joining JRG Oleg was working at Sberbank Technology where he was solving architectural problems and research in the field of automated business process management systems. And many things prior to STB like gosuslugi.ru (central e-government portal in Russia), Integrated Electronic Medical Record (central medical portal), information analysis and emergency calls system for Russian citizens, The IUPAT Integrated Member Services information system in the USA, MMORPG games at Playtox, Flussonic streaming media server and StarView Operational Intelligence platform (JVM-based programming language and IDE)."
+ },
+ "4wyj0ezbynpjg6nd66ok1o": {
+  "name": "Егор Суворов",
+  "company": "НИУ ВШЭ — Санкт-Петербург",
+  "bio": "Ведёт годовой курс по C++ для первокурсников бакалавриата НИУ ВШЭ — Санкт-Петербург. Интересуется компиляторами, диплом посвящён типобезопасному FFI между C++ и JavaScript. Стажировался на C++ в Google и think-cell. Победитель чемпионата мира ACM ICPC 2014 в составе команды СПбГУ. Закончил Санкт-Петербургский Академический Университет, Computer Science Center и магистратуру в НИУ ВШЭ — Санкт-Петербург.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/711F18lvw4KZ28NeDPAzl5/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004168"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000125"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007854"
+   }
+  ],
+  "hash": "4wyj0ezbynpjg6nd66ok1o",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/4wyj0ezbynpjg6nd66ok1o/",
+  "edition": "2020 Moscow",
+  "name_en": "Egor Suvorov",
+  "company_en": "HSE University — Saint Petersburg",
+  "bio_en": "Teaches a one-year C ++ course for bachelors at the HSE. Interested in compilers, the diploma focuses on type-safe FFI between C ++ and JavaScript. Trained on C ++ at Google and think-cell. Winner of the ACM ICPC 2014 World Cup as part of the St. Petersburg State University team. Graduated from St. Petersburg Academic University, Computer Science Center, and graduate studies at the Higher School of Economics."
+ },
+ "55u2pduy5qz53nseqshwrw": {
+  "name": "Александр Боргардт",
+  "company": "ВКонтакте",
+  "bio": "Более 10 лет занимается исследованием новых подходов и созданием решений в областях рекламы, финтеха и ML.\n\nВ область интересов входят вопросы разработки распределенных систем, параллельной и конкурентной обработки информации.\n\nУлучшает мир посредством опенсорса.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5Y8u58kH2hxiIqwHfxnIYI/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003283"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003398"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003650"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003831"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007520"
+   }
+  ],
+  "hash": "55u2pduy5qz53nseqshwrw",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/55u2pduy5qz53nseqshwrw/",
+  "edition": "2020 Moscow",
+  "name_en": "Alexander Borgardt",
+  "company_en": "VK",
+  "bio_en": "More than 10 years researches new approaches and creates solutions for advertisements, fintech and ML.\n\nAmong fields of interests there are questions of developing distributed systems, parallel and concurrent handle of information.\n\nMakes the world better by opensource ."
+ },
+ "5igfufqiu2pa6awo0ciql3": {
+  "name": "Игорь Садченко",
+  "company": "Wargaming",
+  "bio": "Разработчик в проекте World of Tanks в компании Wargaming. Участвовал в разработке как CAD-системы, так и SCADA для системы производственного контроля. Сейчас разрабатывает клиент для World of Tanks. В свободное время занимается компьютерным зрением и машинным обучением.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3FE8ayU6lXJyefywJ54lDQ/sadchenko.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003798"
+   }
+  ],
+  "hash": "5igfufqiu2pa6awo0ciql3",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/5igfufqiu2pa6awo0ciql3/",
+  "edition": "2020 Moscow",
+  "name_en": "Igor Sadchenko",
+  "company_en": "Wargaming",
+  "bio_en": "Developer in a World of Tanks division of Wargaming company. Participated in CAD system development, as well as SCADA for an industrial control system. Now develops World of Tanks game client. In his spare time, deals with computer vision and machine learning."
+ },
+ "5rr9obr3nwbnvm1degjx6e": {
+  "name": "Павел Новиков",
+  "company": "Align Technology",
+  "bio": "Выпускник МГТУ имени Н. Э. Баумана (ракетостроение).\n\nЛюбит C++ и умеет его готовить.\n\nЛюбитель метапрограммирования, многопоточного и асинхронного программирования. Энтузиаст распространения корутин.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3vmY3osfl69aCUnVHT4BLk/pavel-novikov-insights.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002397"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007526"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007038"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20003674"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001458"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "10008003"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10006446"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004831"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001323"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000683"
+   }
+  ],
+  "hash": "5rr9obr3nwbnvm1degjx6e",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/5rr9obr3nwbnvm1degjx6e/",
+  "edition": "2020 Moscow",
+  "name_en": "Pavel Novikov",
+  "company_en": "Align Technology",
+  "bio_en": "Got an engineering degree in missilery at BMSTU.\n\nLoves C++ and knows how to cook it.\n\nLikes metaprogramming, multithreading and asynchronous programming. Coroutine adoption enthusiast."
+ },
+ "5ye7m1xfgu3uc2xq0ujcpv": {
+  "name": "Илья Шишков",
+  "company": "Яндекс",
+  "bio": "Старший разработчик компании Яндекс, соавтор онлайн-специализации «Искусство разработки на современном C++» и онлайн-курса «Алгоритмический фундамент программиста».",
+  "photo": "https://squidex.jugru.team/api/assets/srm/vOpM9VbXAi3X9V3ligXAU/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004168"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20005041"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001966"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007854"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005312"
+   }
+  ],
+  "hash": "5ye7m1xfgu3uc2xq0ujcpv",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/5ye7m1xfgu3uc2xq0ujcpv/",
+  "edition": "2020 Moscow",
+  "name_en": "Ilya Shishkov",
+  "company_en": "Yandex",
+  "bio_en": "Senior developer at Yandex, co-author of the online specialization \"The Art of Development in Modern C++\" and the online course \"Programmer's Algorithmic Foundation\"."
+ },
+ "6cgytpyrnvyjjrevn8w3qi": {
+  "name": "Александр Зайцев",
+  "company": "",
+  "bio": "С++ разработчик. Любит и уважает open source. В свободное время пытается сделать так, чтобы С++ можно было пользоваться проще в повседневной жизни (в том числе и через написание предложений в С++ комитет). Считает, что начинать новые проекты на С++ в настоящее время — абсолютно нормальная практика.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1OFHzv4WLqw8VqUkxGZumP/zaitsev.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002752"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003472"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003651"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003734"
+   }
+  ],
+  "hash": "6cgytpyrnvyjjrevn8w3qi",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/6cgytpyrnvyjjrevn8w3qi/",
+  "edition": "2020 Moscow",
+  "name_en": "Alexander Zaitsev",
+  "company_en": "",
+  "bio_en": "C ++ developer. Loves and respects open source. In his spare time, he tries to make C ++ easier to use in everyday life (including through writing proposals to the C ++ committee). He believes that starting new projects in C ++ at present is an absolutely normal practice."
+ },
+ "6prjkm4c9246ceqgaa4eo0": {
+  "name": "Андрей Карпов",
+  "company": "PVS-Studio",
+  "bio": "Андрей Карпов — один из основателей проекта PVS-Studio, технический директор компании «Системы программной верификации». Microsoft MVP в номинации «Developer Technologies». Является автором большого количества статей, посвященных качеству кода и рассказывающих о различных паттернах ошибок, которые допускают программисты C++. Популяризирует методологию статического и динамического анализа кода.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/Kho0ievvywqWc2GM2c4g2/karpov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004644"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001556"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000292"
+   }
+  ],
+  "hash": "6prjkm4c9246ceqgaa4eo0",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/6prjkm4c9246ceqgaa4eo0/",
+  "edition": "2020 Moscow",
+  "name_en": "Andrey Karpov",
+  "company_en": "PVS-Studio",
+  "bio_en": "Andrey is a co-founder of PVS-Studio project and CTO at Program Verification Systems. He is Microsoft MVP in the nomination \"Developer Technologies\". He is an author of large number of articles dedicated to the code quality and error patterns that C++ developers make. He promotes methodology of static and dynamic code analysis."
+ },
+ "6sveyap8qhup4oterrelby": {
+  "name": "Александр Бычук",
+  "company": "Лаборатория Касперского",
+  "bio": "Александр — Head of Kaspersky Security Center. Основная его работа заключается в развитии систем управления корпоративной защитой. Александр очень любит интеграции, микросервисы и С++ и всегда рад обсудить C++ Enterprise Edition.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/37oscX0UVe9VKweVTlVRuq/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003302"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003346"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20002156"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001601"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001212"
+   }
+  ],
+  "hash": "6sveyap8qhup4oterrelby",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/6sveyap8qhup4oterrelby/",
+  "edition": "2020 Moscow",
+  "name_en": "Alexander Bychuk",
+  "company_en": "Kaspersky Lab",
+  "bio_en": "Alexander is the Head of Kaspersky Security Center. His main job is to develop corporate security management systems. Alexander loves integrations, microservices and C++ and is always happy to discuss C++ Enterprise Edition."
+ },
+ "6v5yrrucennqkqqvdseyq1": {
+  "name": "Сергей Платонов",
+  "company": "gapfruit",
+  "bio": "C++ программист, член ПК C++ Russia, организатор C++ Siberia",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6z0lypoMDKrwPjUG0Rjs5l/100316-763061077-sergey-platonov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002511"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003124"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003804"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004169"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007488"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20005091"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000122"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007211"
+   }
+  ],
+  "hash": "6v5yrrucennqkqqvdseyq1",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/6v5yrrucennqkqqvdseyq1/",
+  "edition": "2020 Moscow",
+  "name_en": "Sergey Platonov",
+  "company_en": "gapfruit",
+  "bio_en": "C++ программист, член ПК C++ Russia, организатор C++ Siberia"
+ },
+ "6y1rrn2nn6riuzjr9avlgu": {
+  "name": "Евгений Строков",
+  "company": "Wargaming",
+  "bio": "Опыт работы в геймдеве — с начала 2000-х. До того как попасть в Wargaming, работал как в небольших, так и в достаточно крупных компаниях (Crytek или Snapchat). Некоторое время жил в Лондоне, Берлине, Сиднее. Занимался разработкой шутеров и MMO-игр (в их число входит один из проектов компании Mail.ru), нескольких игровых движков (графика, core-системы, tools, network) и игрового бэкенда для PC, консолей и мобильных платформ. Особая страсть — компьютерные игры: стратегии, RPG, а также настольные RPG.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3j1Sxc1Hy8A54OfQPPjP8G/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004475"
+   }
+  ],
+  "hash": "6y1rrn2nn6riuzjr9avlgu",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/6y1rrn2nn6riuzjr9avlgu/",
+  "edition": "2020 Moscow",
+  "name_en": "Evgeny Strokov",
+  "company_en": "Wargaming",
+  "bio_en": "Опыт работы в геймдеве — с начала 2000-х. До того как попасть в Wargaming, работал как в небольших, так и в достаточно крупных компаниях (Crytek или Snapchat). Некоторое время жил в Лондоне, Берлине, Сиднее. Занимался разработкой шутеров и MMO-игр (в их число входит один из проектов компании Mail.ru), нескольких игровых движков (графика, core-системы, tools, network) и игрового бэкенда для PC, консолей и мобильных платформ. Особая страсть — компьютерные игры: стратегии, RPG, а также настольные RPG."
+ },
+ "76trrmwqcyokdejzsbifja": {
+  "name": "Евгений Алексеев",
+  "company": "Лаборатория Касперского",
+  "bio": "Работает в ЛК десять с лишним лет. Начинал будучи еще стажером. Задачи бывали разные, но в основном разрабатывал базовые компоненты для продуктов, естественно, на C++.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/4Aq9z92DvYZvFwJflAb4UI/2020-06-24-11.50.11-.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004646"
+   }
+  ],
+  "hash": "76trrmwqcyokdejzsbifja",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/76trrmwqcyokdejzsbifja/",
+  "edition": "2020 Moscow",
+  "name_en": "Evgeny Alekseev",
+  "company_en": "Kaspersky Lab",
+  "bio_en": "Работает в ЛК десять с лишним лет. Начинал будучи еще стажером. Задачи бывали разные, но в основном разрабатывал базовые компоненты для продуктов, естественно, на C++."
+ },
+ "7qm1pdtav3yejkn30vxnjk": {
+  "name": "JeanHeyd Meneide",
+  "company": "Shepherd's Oasis",
+  "bio": "JeanHeyd \"ThePhD\" is a Software Engineer at Columbia University in New York. His largest open-source contribution — sol2 — is used across many industries. He is currently working towards earning his own nickname, climbing the academic ladder while spending as much time as possible contributing to C++ standardization and development.\n\nHe very much loves dogs and hopes to have his own in a year or so. He also likes Vulf's \"Tee Time\" from the album Mr. Finish Line, as well as represents Shepherd's Oasis.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/mvEgY2HSzvdbeNeIdslWW/jeanheyd-meneide.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003151"
+   }
+  ],
+  "hash": "7qm1pdtav3yejkn30vxnjk",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/7qm1pdtav3yejkn30vxnjk/",
+  "edition": "2020 Moscow",
+  "name_en": "JeanHeyd Meneide",
+  "company_en": "Shepherd's Oasis",
+  "bio_en": "JeanHeyd \"ThePhD\" is a Software Engineer at Columbia University in New York. His largest open-source contribution — sol2 — is used across many industries. He is currently working towards earning his own nickname, climbing the academic ladder while spending as much time as possible contributing to C++ standardization and development.\n\nHe very much loves dogs and hopes to have his own in a year or so. He also likes Vulf's \"Tee Time\" from the album Mr. Finish Line, as well as represents Shepherd's Oasis."
+ },
+ "7wbuex59p6smjxiheiy0iw": {
+  "name": "Дмитрий Шебордаев",
+  "company": "Ivi",
+  "bio": "Прикладная математика. 25 лет в IT. Пишет на C++/Golang/Python. Авторский курс по разработке на C++ в otus.ru. За плечами Rambler, сейчас Ivi.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6KiIZ8R63akim7lC6B0AlC/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004168"
+   }
+  ],
+  "hash": "7wbuex59p6smjxiheiy0iw",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/7wbuex59p6smjxiheiy0iw/",
+  "edition": "2020 Moscow",
+  "name_en": "Dmitry Shebordaev",
+  "company_en": "Ivi",
+  "bio_en": "Applied mathematics. 25 years in IT. Writes on C++/Golang/Python. His own C++ course is on otus.ru. Worked at Rambler, for now — Ivi."
+ },
+ "ffbevpccdcq7ojj5ib08x": {
+  "name": "Денис Кормалев",
+  "company": "Amazon Robotics",
+  "bio": "Разработчик на С++ уже более 10 лет. Основными интересами в разработке последние годы являются метапрограммирование и прагматичное применение парадигм функционального программирования в C++.\n\nВ настоящее время Денис работает в Amazon Robotics.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3AteCkY9oVLbOGfoGcViw/denis-kormalev.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003398"
+   }
+  ],
+  "hash": "ffbevpccdcq7ojj5ib08x",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/ffbevpccdcq7ojj5ib08x/",
+  "edition": "2020 Moscow",
+  "name_en": "Denis Kormalev",
+  "company_en": "Amazon Robotics",
+  "bio_en": "Denis Kormalev is a C++ Software Engineer with 10+ years of experience, passion for metaprogramming and extra curiosity for pragmatic application of functional programming paradigms in C++ world.\n\nDenis now works in Amazon Robotics as a Senior Software Engineer."
+ },
+ "fhmewhsg2ewz3okfovwd5": {
+  "name": "Евгений Ерохин",
+  "company": "Huawei",
+  "bio": "Старший инженер по компиляторам в Huawei. Занимается разработкой компиляторов и тулчейна для Harmony OS. Основатель стартапа HyperIntegrate. Создал продукт, позволяющий подключать Android как файловую систему на macOS. Больше двух лет был старшим разработчиком в компании DINO Systems. Занимался разработкой сервиса передачи видео в реальном времени. За плечами более 10 лет опыта работы в Paragon Software на позиции ведущего разработчика. Разрабатывал драйвера файловых систем под macOS, занимался имплементацией файловых систем, системы снепшотинга блочных (дисковых) устройств, boot-загрузчика, реверс-инженирингом и другими низкоуровневыми задачами. В свободное время занимается изучением устройства операционных систем и процессорных архитектур.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6mcUmvGiFohaiK9XBGC1dS/101245-1514156041-yevgeniy-yerokhin-variable-length-array-tak-li-strashen-chert-kak-yego-malyuyut.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003798"
+   },
+   {
+    "year_slug": "2026",
+    "talk_id": "20009810"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20006726"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20003872"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001816"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007385"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005212"
+   }
+  ],
+  "hash": "fhmewhsg2ewz3okfovwd5",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/fhmewhsg2ewz3okfovwd5/",
+  "edition": "2020 Moscow",
+  "name_en": "Evgeny Erokhin",
+  "company_en": "Huawei",
+  "bio_en": "Senior engineer on compilers at Huawei. Takes part in the development of compilers and toolchains for Harmony OS. Founder of startup HyperIntegrate. Evgeny created the product that allows you to connect Android as a filesystem on macOS. Was more than 2 years the Senior Software Developer in DINO Systems. Took part in the development of a real-time video service. And behind are more than 10 years in Paragon Software on the position of a Team Lead. He developed filesystem drivers for macOS, worked on filesystem implementation, snapshot system for block-devices (disk subsystem), boot loader, reverse-engineering, and many low-level things. In his free time, he researches operation-systems internals and microprocessor architectures."
+ },
+ "im5uwnuy4ln33gpns4aar": {
+  "name": "Елена Степанова",
+  "company": "Nokia",
+  "bio": "С++ разработчик и Product Owner в Nokia.\n\n10 лет опыта коммерческой разработки в авионике и телекоммуникациях. Последние 7 лет пишет код для опорных сетей LTE/5G. Ментор и евангелист современных подходов в разработке. Фанат линуксового ядра и хорошо написанных спецификаций.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1bBNBoHagcCMY8OKsG8AVS/yelena-stepanova.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003804"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007503"
+   }
+  ],
+  "hash": "im5uwnuy4ln33gpns4aar",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/im5uwnuy4ln33gpns4aar/",
+  "edition": "2020 Moscow",
+  "name_en": "Elena Stepanova",
+  "company_en": "Nokia",
+  "bio_en": "C++ developer and Product Owner at Nokia.\n\n10 years of commercial development experience in avionics and telecommunications. Spent the last 7 years writing code for LTE/5G core networks. Mentor and evangelist of modern development approaches. A fan of Linux kernel and well-written specs."
+ },
+ "lmy9qvjpfhfgeqxs2yntm": {
+  "name": "Михаил Кашкаров",
+  "company": "Samsung R&D Russia",
+  "bio": "Разработчик в отделе компиляторов для нейросетей в московском исследовательском центре Самсунга. Также работал в качестве разработчика тулчейна для операционных систем.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3r9z3ZkF4DRSHEyZXh8R1H/mikhail-kashkarov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003831"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005073"
+   }
+  ],
+  "hash": "lmy9qvjpfhfgeqxs2yntm",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/lmy9qvjpfhfgeqxs2yntm/",
+  "edition": "2020 Moscow",
+  "name_en": "Mikhail Kashkarov",
+  "company_en": "Samsung R&D Russia",
+  "bio_en": "The developer of a compiler for neural networks in the Russian Samsung R&D center. He also worked as a toolchain developer for OS."
+ },
+ "m7dhuwzms71by1xryfv47": {
+  "name": "Тимур Думлер",
+  "company": "JetBrains",
+  "bio": "Developer Advocate в JetBrains, активный член комитета по стандартизации ISO C++. Специалист по аудио и low-latency программированию, соучредитель стартапа Cradle, разрабатывающего музыкальную технологию.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/7JOKwYMMK4TYgHPtbhyXPx/doumler.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003151"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20003620"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "10008557"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001637"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000396"
+   }
+  ],
+  "hash": "m7dhuwzms71by1xryfv47",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/m7dhuwzms71by1xryfv47/",
+  "edition": "2020 Moscow",
+  "name_en": "Timur Doumler",
+  "company_en": "JetBrains",
+  "bio_en": "Timur Doumler is C++ Developer Advocate at JetBrains and an active member of the ISO C++ standard committee. As a developer, he worked many years in the audio and music technology industry and co-founded the music tech startup Cradle."
+ },
+ "mrej4bqvnyvvowpde79wo": {
+  "name": "Тимур Сафин",
+  "company": "Tarantool Core Team",
+  "bio": "Начал программировать еще в прошлом столетии и никак не может остановиться. Занимался разными «пост-реляционными» базами данных, симуляторами процессоров, бекендом такси и даже симулятором транспортной системы. Сейчас делает Тарантул great again.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/4wkGokdJoCxlmfRhO3oiYk/safin.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003345"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003380"
+   }
+  ],
+  "hash": "mrej4bqvnyvvowpde79wo",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/mrej4bqvnyvvowpde79wo/",
+  "edition": "2020 Moscow",
+  "name_en": "Timur Safin",
+  "company_en": "Tarantool Core Team",
+  "bio_en": "He started programming back in the last century and cannot stop at all. Timur was engaged in various \"post-relational\" databases, processor simulators, a taxi backend, and even transport and even a transport system simulator. Now he makes Tarantool great again."
+ },
+ "vlrlz97z1pttzjndw5y8q": {
+  "name": "Анастасия Казакова",
+  "company": "JetBrains",
+  "bio": "Более 8 лет в коммерческой разработке на C и C++. В прошлом занималась встроенными система и задачами управления сетевым трафиком, стажировалась в лаборатории Microsoft Research по направлению Сетевой трафик и участвовала в запуске сетей поколения 4G в компании Yota. Анастасия уверена в том, что разработка — процесс творческий, а рутинные задачи должны быть переданы «умным» инструментам. Поэтому сейчас она является частью команды JetBrains и работает менеджером по продуктовому маркетингу продуктов для разработки на C++ и .NET. Уже несколько лет занимается организацией встреч питерского сообщества C++ разработчиков (St. Petersburg C++ User Group).",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1nTRqaLOzESBQ57RubQvPz/kazakova.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003837"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003546"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004166"
+   }
+  ],
+  "hash": "vlrlz97z1pttzjndw5y8q",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/vlrlz97z1pttzjndw5y8q/",
+  "edition": "2020 Moscow",
+  "name_en": "Anastasia Kazakova",
+  "company_en": "JetBrains",
+  "bio_en": "As a C and C++ software developer, Anastasia Kazakova created real-time *nix-based systems and pushed them to production for 8 years. She worked as an intern in Microsoft Research, Networking department, and launched the first 4G network in Russia being a part of the Yota operator team. She has a passion for networking algorithms and embedded programming and believes in good tooling. With all her love for C++, she is now the Product Marketing Manager on the JetBrains C++ tools and .NET marketing teams. Besides, Anastasia runs a C++ user group in Saint-Petersburg, Russia (https://www.meetup.com/St-Petersburg-CPP-User-Group/)."
+ },
+ "zynnqky9smoy0fdz6s9vl": {
+  "name": "John Lakos",
+  "company": "Bloomberg LP",
+  "bio": "John Lakos, author of Large-Scale C++ Software Design, serves at Bloomberg LP in New York City as a senior architect and mentor for C++ Software Development world-wide. He is also an active voting member of the C++ Standards Committee's Evolution Working Group.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6ivx1oCpRKeaWBN2d1Z3Fe/lakos.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003546"
+   }
+  ],
+  "hash": "zynnqky9smoy0fdz6s9vl",
+  "url": "https://cppconf.ru/archive/2020%20Moscow/persons/zynnqky9smoy0fdz6s9vl/",
+  "edition": "2020 Moscow",
+  "name_en": "John Lakos",
+  "company_en": "Bloomberg LP",
+  "bio_en": "John Lakos, author of Large-Scale C++ Software Design, serves at Bloomberg LP in New York City as a senior architect and mentor for C++ Software Development world-wide. He is also an active voting member of the C++ Standards Committee's Evolution Working Group."
+ }
+}

@@ -1,0 +1,546 @@
+[
+ {
+  "date": "2025-03-13T09:00:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Трек 1",
+    "en": "Track 1"
+   },
+   {
+    "n": 2,
+    "ru": "Трек 2",
+    "en": "Track 2"
+   },
+   {
+    "n": 3,
+    "ru": "Трек 3",
+    "en": "Track 3 "
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Track 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20007310",
+    "start": "2025-03-13T09:00:00Z",
+    "end": "2025-03-13T09:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие конференции С++ Russia 2025",
+     "en": "Opening of C++ Russia 2025 Conference"
+    }
+   },
+   {
+    "id": "20006556",
+    "start": "2025-03-13T09:15:00Z",
+    "end": "2025-03-13T10:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "LLVM MemProf и методы профилирования памяти",
+     "en": "Memory Profiling Techniques and LLVM MemProf Tool"
+    }
+   },
+   {
+    "id": "20007300",
+    "start": "2025-03-13T09:15:00Z",
+    "end": "2025-03-13T10:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "LLVM шиворот-навыворот: от дизассемблера к моделированию производительности",
+     "en": "LLVM Upside Down: From Disassembler to Performance Modeling"
+    }
+   },
+   {
+    "id": "20007049",
+    "start": "2025-03-13T09:15:00Z",
+    "end": "2025-03-13T10:15:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Шардирование: оптимизируем синхронизацию в системах с частой записью",
+     "en": "Unlocking Efficiency: Sharded Synchronization in High-Frequency Write-Heavy Systems"
+    }
+   },
+   {
+    "id": "20007526",
+    "start": "2025-03-13T10:15:00Z",
+    "end": "2025-03-13T10:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Чему C++ может научиться?",
+     "en": "What Can C++ Learn?"
+    }
+   },
+   {
+    "id": "20006722",
+    "start": "2025-03-13T10:45:00Z",
+    "end": "2025-03-13T11:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Вкалывает робот: как повысить эффективность защиты кода при помощи кастомизации SAST-анализаторов",
+     "en": "The Hard-Working Robot: Improving Code Security with Custom SAST Analysis Rules"
+    }
+   },
+   {
+    "id": "20006659",
+    "start": "2025-03-13T10:45:00Z",
+    "end": "2025-03-13T11:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Power of Small Optimizations",
+     "en": "Power of Small Optimizations"
+    }
+   },
+   {
+    "id": "20007112",
+    "start": "2025-03-13T10:45:00Z",
+    "end": "2025-03-13T11:45:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Entity Component System вместо классического ООП в C++",
+     "en": "Entity Component System vs Classic OOP in C++"
+    }
+   },
+   {
+    "id": "20007488",
+    "start": "2025-03-13T11:45:00Z",
+    "end": "2025-03-13T12:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Сергеем Платоновым",
+     "en": "Interview with Sergey Platonov"
+    }
+   },
+   {
+    "id": "20006966",
+    "start": "2025-03-13T12:15:00Z",
+    "end": "2025-03-13T13:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Секреты отладки производительности и ускорения YDB — распределенной СУБД на С++",
+     "en": "Secrets of Debugging Performance and Acceleration of YDB, Distributed DBMS in C++"
+    }
+   },
+   {
+    "id": "20007012",
+    "start": "2025-03-13T12:15:00Z",
+    "end": "2025-03-13T13:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Parallel Range Algorithms",
+     "en": "Parallel Range Algorithms "
+    }
+   },
+   {
+    "id": "20006588",
+    "start": "2025-03-13T12:15:00Z",
+    "end": "2025-03-13T13:15:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Нетривиальные SIMD-алгоритмы (в картинках)",
+     "en": "Advanced SIMD Algorithms in Pictures"
+    }
+   },
+   {
+    "id": "20007311",
+    "start": "2025-03-13T13:15:00Z",
+    "end": "2025-03-13T13:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Подведение итогов online-части конференции С++ Russia 2025",
+     "en": "Summing up Online Part of С++ Russia 2025"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2025-03-20T07:00:00Z",
+  "format": "offline_online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Зал 1",
+    "en": "Room 1"
+   },
+   {
+    "n": 2,
+    "ru": "Зал 2",
+    "en": "Room 2"
+   },
+   {
+    "n": 3,
+    "ru": "Зал 3",
+    "en": "Room 3"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20007202",
+    "start": "2025-03-20T07:00:00Z",
+    "end": "2025-03-20T07:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие офлайн-части конференции С++ Russia 2025",
+     "en": "Opening of the Offline Part of the C++ Russia 2025 Conference"
+    }
+   },
+   {
+    "id": "20006678",
+    "start": "2025-03-20T07:20:00Z",
+    "end": "2025-03-20T08:20:00Z",
+    "track": 1,
+    "title": {
+     "ru": "[Не]очевидные оптимизации и паттерны из userver",
+     "en": "[Non]Obvious Optimizations and Patterns from userver"
+    }
+   },
+   {
+    "id": "20006690",
+    "start": "2025-03-20T08:45:00Z",
+    "end": "2025-03-20T09:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Системы сборки для C++ проектов",
+     "en": "Build Systems for C++ Projects"
+    }
+   },
+   {
+    "id": "20006770",
+    "start": "2025-03-20T08:45:00Z",
+    "end": "2025-03-20T09:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Как компиляторы на основе LLVM моделируют неопределенное поведение и извлекают из него пользу",
+     "en": "How LLVM-based Compilers Model Undefined Behavior and Benefit from It"
+    }
+   },
+   {
+    "id": "20006942",
+    "start": "2025-03-20T08:45:00Z",
+    "end": "2025-03-20T09:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Замеряем производительность для высоконагруженных проектов с Google Benchmark",
+     "en": "Measuring Performance for High-load Projects with Google Benchmark"
+    }
+   },
+   {
+    "id": "20006587",
+    "start": "2025-03-20T10:30:00Z",
+    "end": "2025-03-20T11:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Алгоритм массово-параллельной работы с сокетами для C++",
+     "en": "Algorithm of Massively Parallel Networking in C++"
+    }
+   },
+   {
+    "id": "20006725",
+    "start": "2025-03-20T10:30:00Z",
+    "end": "2025-03-20T11:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Уроки кодогенерации JSON Schema",
+     "en": "JSON Schema Coding Lessons"
+    }
+   },
+   {
+    "id": "20006549",
+    "start": "2025-03-20T10:30:00Z",
+    "end": "2025-03-20T11:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Использование Conan на практике: неочевидные проблемы и решения",
+     "en": "Using Conan in Practice: Non-obvious Problems and Solutions"
+    }
+   },
+   {
+    "id": "20006675",
+    "start": "2025-03-20T12:15:00Z",
+    "end": "2025-03-20T13:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Как мы работаем над производительностью мобильного приложения в 2ГИС",
+     "en": "How We Work on Mobile Application Performance at 2GIS"
+    }
+   },
+   {
+    "id": "20006543",
+    "start": "2025-03-20T12:15:00Z",
+    "end": "2025-03-20T13:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "PGO: как профиль используется для оптимизации",
+     "en": "PGO: How the profile is used for optimization"
+    }
+   },
+   {
+    "id": "20006877",
+    "start": "2025-03-20T12:15:00Z",
+    "end": "2025-03-20T13:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Оптимизации Unreal Engine под Oculus Quest",
+     "en": "Unreal Engine Optimisations for Oculus Quest"
+    }
+   },
+   {
+    "id": "20006599",
+    "start": "2025-03-20T13:45:00Z",
+    "end": "2025-03-20T14:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "В Asio за корутинами",
+     "en": "To Asio for Coroutines"
+    }
+   },
+   {
+    "id": "20006867",
+    "start": "2025-03-20T13:45:00Z",
+    "end": "2025-03-20T14:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Вам точно нужно многопоточное программирование? ",
+     "en": "Are You Sure You Need Multi-threaded Programming? "
+    }
+   },
+   {
+    "id": "20006998",
+    "start": "2025-03-20T13:45:00Z",
+    "end": "2025-03-20T14:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Video Games Profiling and Beyond",
+     "en": "Video Games Profiling and Beyond"
+    }
+   },
+   {
+    "id": "20006939",
+    "start": "2025-03-20T15:15:00Z",
+    "end": "2025-03-20T16:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Range views: детали реализации, неочевидное поведение и влияние на производительность",
+     "en": "Range Views: Implementation Details, Non-obvious Behaviour and Performance Impact"
+    }
+   },
+   {
+    "id": "20006754",
+    "start": "2025-03-20T15:15:00Z",
+    "end": "2025-03-20T16:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Лицензии ПО: теория, которая спасает от финансовых катастроф",
+     "en": "Software Licenses: The Theory That Saves You From Financial Disasters"
+    }
+   },
+   {
+    "id": "20006551",
+    "start": "2025-03-20T15:15:00Z",
+    "end": "2025-03-20T16:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Code reordering для compute-bound задач на примере CUDA: ограничения и обходные пути",
+     "en": "Code Reordering for Compute-bound Tasks Using CUDA as an Example: Limitations and Workarounds"
+    }
+   },
+   {
+    "id": "20007537",
+    "start": "2025-03-20T16:45:00Z",
+    "end": "2025-03-20T18:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Yandex Multitrack на афтерпати C++ Russia",
+     "en": "Yandex Multitrack for С++ Russia Afterparty"
+    }
+   },
+   {
+    "id": "20007205",
+    "start": "2025-03-20T16:45:00Z",
+    "end": "2025-03-20T17:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Преподавание компиляторов: взгляд в прошлое и будущее",
+     "en": "Teaching Сompilers: a Look at the Past and the Future"
+    }
+   },
+   {
+    "id": "20007204",
+    "start": "2025-03-20T17:00:00Z",
+    "end": "2025-03-20T19:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Lightning Talks",
+     "en": "Lightning Talks"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2025-03-21T07:30:00Z",
+  "format": "offline_online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Зал 1",
+    "en": "Room 1"
+   },
+   {
+    "n": 2,
+    "ru": "Зал 2",
+    "en": "Room 2"
+   },
+   {
+    "n": 3,
+    "ru": "Зал 3",
+    "en": "Room 3"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20007000",
+    "start": "2025-03-21T07:30:00Z",
+    "end": "2025-03-21T08:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Объединяем алгоритмы mutex и refcount для динамических объектов в общей памяти",
+     "en": "Joint Lifetime and Access Synchronization Algorithm for Shared Dynamic Objects"
+    }
+   },
+   {
+    "id": "20007121",
+    "start": "2025-03-21T07:30:00Z",
+    "end": "2025-03-21T08:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Ржавеющие плюсы: как внедрять современные проверки С++ в промышленных масштабах",
+     "en": "Rusty С++: How to Implement Modern C++ Checks on an Industrial Scale"
+    }
+   },
+   {
+    "id": "20006943",
+    "start": "2025-03-21T07:30:00Z",
+    "end": "2025-03-21T08:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Еще один \"LRU\" кэш",
+     "en": "Yet Аnother Оne \"LRU\" Сache"
+    }
+   },
+   {
+    "id": "20006886",
+    "start": "2025-03-21T09:00:00Z",
+    "end": "2025-03-21T10:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Как заставить шаблоны компилироваться быстро и выглядеть опрятно",
+     "en": "How to Make Templates Compile Fast and Look Tidy"
+    }
+   },
+   {
+    "id": "20006993",
+    "start": "2025-03-21T09:00:00Z",
+    "end": "2025-03-21T10:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Как улучшить сервис, не поменяв ни одной строки исходного кода, или Роль ML в компиляторах",
+     "en": "How to Improve a Service without Changing a Single Line of Source Code, or The Role of ML in Compilers"
+    }
+   },
+   {
+    "id": "20006920",
+    "start": "2025-03-21T09:00:00Z",
+    "end": "2025-03-21T10:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Сборка C++ библиотеки визуализации для использования в вебе",
+     "en": "Building a C++ Visualisation Library for Web"
+    }
+   },
+   {
+    "id": "20006726",
+    "start": "2025-03-21T10:45:00Z",
+    "end": "2025-03-21T11:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Branch prediction, или Откуда процессор берет производительность (Часть 1)",
+     "en": "Branch Prediction, or Where the Processor Gets Its Performance From (Part 1)"
+    }
+   },
+   {
+    "id": "20007123",
+    "start": "2025-03-21T10:45:00Z",
+    "end": "2025-03-21T11:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Файберы: чудо-технология или нано-костыль, или Как ускорить легаси-код, (почти) не меняя его",
+     "en": "Fibers: Miracle technology or Nano-crutch, or How to Speed Up Legacy Code While (Almost) not Changing it"
+    }
+   },
+   {
+    "id": "20006601",
+    "start": "2025-03-21T10:45:00Z",
+    "end": "2025-03-21T11:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Университетский курс Compiler Construction: задачи, философия, структура, опыт",
+     "en": "University Course Compiler Construction: Objectives, Philosophy, Structure, Experience"
+    }
+   },
+   {
+    "id": "20007038",
+    "start": "2025-03-21T12:30:00Z",
+    "end": "2025-03-21T13:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Веселье с type erasure: делаем обертку с семантикой значения для полиморфных типов",
+     "en": "Fun with Type Erasure: Implementing a Value Wrapper for Polymorphic Types"
+    }
+   },
+   {
+    "id": "20006609",
+    "start": "2025-03-21T12:30:00Z",
+    "end": "2025-03-21T13:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Роль C++ в архитектуре современных платформ машинного обучения",
+     "en": "The role of C++ in the Architecture of Modern ML Platforms"
+    }
+   },
+   {
+    "id": "20006742",
+    "start": "2025-03-21T12:30:00Z",
+    "end": "2025-03-21T13:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Семантика C++ изнутри компилятора",
+     "en": "C++ Semantics Inside the Compiler"
+    }
+   },
+   {
+    "id": "20006805",
+    "start": "2025-03-21T14:00:00Z",
+    "end": "2025-03-21T15:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Каша из топора: модули в C++, проблемы и решения",
+     "en": "Modules in C++, Problems and Solutions"
+    }
+   },
+   {
+    "id": "20007203",
+    "start": "2025-03-21T15:05:00Z",
+    "end": "2025-03-21T15:20:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Закрытие конференции С++ Russia 2025",
+     "en": "C++ Russia 2025 Сlosing"
+    }
+   }
+  ]
+ }
+]

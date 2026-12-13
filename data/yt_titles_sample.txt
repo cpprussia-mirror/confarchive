@@ -1,0 +1,105 @@
+== yt2015.json | C++ Russia 2015 | 14
+   dr9sxBNrEGc | 2:03:56 | Sean Parent | Keynote talk at C++ Russia, 2015
+   -3TOGyTsI8s | 1:02:58 | Андрей Карпов | Цена ошибки
+   tGnfh9_5BQs | 34:54 | Денис Кормалёв | Метаобъектная система Qt
+   IwaCOTRRr1E | 52:41 | Ivan Čukić | Natural Task Scheduling Using Futures and Continuations
+   0GONPPWMODU | 25:53 | Антон Полухин | Библиотека Boost с нуля на примере Boost.DLL
+   k_QQLwx4DPk | 58:56 | Guntram Berti | Generic programming
+== yt2016.json | C++ Russia 2016 | 25
+   4TbZquEXTkI | 55:34 | Антон Полухин, Немного о Boost
+   vf9wE9fIb0A | 51:21 | Joel Falcou, Boost.SIMD
+   EZ98Hx3qIXA | 50:01 | Дмитрий Демчук. Кроссплатформенный краш-репорт
+   AiZlmEZcfns | 44:55 | Антон Наумович, Система автоматической крэш-аналитики своими средствами
+   ACW-7dktyDk | 55:16 | Дмитрий Кашицын, Троллейбус из буханки: алиасинг и векторизация в LLVM
+   bEaQD5dn8FE | 1:19:55 | Никита Глушков, К вопросу о реализации кроссплатформенных фреймворков
+== yt2017.json | C++ Russia 2017 | 26
+   DyLwdl_6vmU | 1:45:06 | C++ Russia 2017: Сергей Зубков, C++ Core Guidelines
+   ihpfu0TV3Q8 | 1:01:08 | C++ Russia 2017: Антон Бикинеев, Reflection in C++Next
+   oz5BAFnqDP4 | 54:38 | C++ Russia 2017: Rainer Grimm, Programming at compile time
+   x6DN6DrgSDc | 46:59 | C++ Russia 2017: Сергей Шамбир, Адаптация Promise/A+ для взаимодействия между C++ и Javascript
+   75MMWFqIkRg | 56:59 | C++ Russia 2017: Ivan Cukic, Going functional
+   apEQiZuPX8o | 59:11 | C++ Russia 2017: Андрей Карпов, Евгений Рыжков, Как потратить 10 лет на разработку анализатора кода
+== yt2018.json | C++ Russia 2018 | 34
+   aI64OFHJDc4 | 1:38:35 | C++ Russia 2018: Jon Kalb,  C++ Today: The Beast is Back
+   OI0YFgEscGQ | 55:45 | C++ Russia 2018: Arno Schödl,  From Iterators To Ranges
+   tO_drboJfxs | 56:48 | C++ Russia 2018: Jonathan Boccara,  105 STL Algorithms in Less Than an Hour
+   dY9CFugqXmo | 35:54 | C++ Russia 2018:  Viktor Kirilov,  Interactive C++ Compilation (REPL): The Lean Way
+   RKjvIZQO71c | 46:47 | C++ Russia 2018:  Victor Ciura,  Enough string_view to hang ourselves
+   CGwk3i1bGQI | 1:20:24 | C++ Russia 2018:  Andrei Alexandrescu, Expect the expected
+== yt2019.json | C++ Russia 2019: лучшее | 24
+   QOJ2hsop6hM | 59:04 | Alexander Titov — Know your hardware: CPU memory hierarchy
+   _1Nuae9EvhY | 55:53 | Андрей Карпов — На что нужно обратить внимание при обзоре кода разрабатываемой библиотеки
+   ZUmc45Njs9U | 51:29 | Олег Фатхиев — Эволюция метапрограммирования: как правильно работать со списками типов
+   h-zy1hBqT74 | 1:32:53 | Nicolai Josuttis — C++17 — the biggest traps
+   PGOvl0dH8lM | 1:00:39 | Михаил Матросов, Александр Воронков — Как апгрейдили компилятор и поддерживали кроссплатформенность
+   2jJumNzcp6Y | 1:00:16 | Timur Doumler — Initialisation in modern C++
+== yt2019piter.json | C++ Russia 2019 Piter: открытый плейлист | 28
+   Xtk_JXDqmxo | 1:07:28 | Sean Parent — Better code: Relationships
+   zzkpTbJiFPM | 59:42 | Arno Schoedl — The C++ rvalue lifetime disaster
+   FuRtboUjCag | 58:26 | Кирилл Тихонов — Автоматизируй это
+   ItemByR4PRg | 51:29 | Роман Русяев — Исключения C++ через призму компиляторных оптимизаций
+   LLCgPUYLkSE | 58:53 | Guy Davidson — Teaching geometry to C++
+   woqF70Gjhlc | 53:55 | Денис Панин — Как мы начали использовать vcpkg
+== yt2020moscow.json | C++ Russia 2020 Moscow: открытый плейлист | 32
+   hPlEN_UtJSI | 1:14:35 | Guy Davidson — Teaching linear algebra to C++
+   TsHDECQ6jYw | 1:15:21 | Bjarne Stroustrup — Interview and Q&A with Bjarne Stroustrup
+   GPAGiXNVED4 | 1:13:10 | Михаил Матросов — Как объявить константу в С++?
+   n1Ufg-gTYYw | 1:13:04 | Алексей Ткаченко — Имитация регистровых интерфейсов в embedded с помощью исключений
+   m77B1qsg444 | 14:44 | Вячеслав Борилин — Поговорим про KasperskyOS
+   Bq-GDDfCNB4 | 20:00 | Андрей Карпов — Статический анализ кода в 2020 году
+== yt2020piter.json | C++ Russia 2020 Piter | 25
+   7Ww_vH9y_Mc | 1:16:03 | Михаил Кашкаров — Аннотирование ELF-файлов compile-time информацией для последующего анализа
+   vOgyn1jcKGY | 1:11:54 | Conor Hoekstra — ITM: My least favorite anti-pattern
+   wAyh62VCUKk | 1:13:30 | Александр Ганюхин — С++: До и после концептов
+   7CxvXt-EbJQ | 1:10:36 | Matt Godbolt — Interview and Q&A: Reluctantly a Verb
+   c3ZFg0-M1WA | 1:11:51 | Роман Русяев, Илья Шишков, Павел Филонов — Дискуссия: Собеседование С++
+   GnFRjjVWNCk | 1:15:37 | Андрей Аксенов — Про память
+== yt2020piter_partner.json | C++ Russia 2020 Piter: партнерские доклады | 1
+   XOQytgF7mO0 | 25:48 | Игорь Воробцов — Введение в гетерогенное программирование с Data Parallel C++
+== yt2021.json | C++ Russia 2021 | 40
+   ne75sTJx61Q | 14:32 | Открытие конференции
+   t7WFXqqKVaM | 55:23 | Владимир Вишневский, Игнат Ворошилов, Кирилл Тихонов — Разговор о С++ в Embedded
+   QmtZ1hBcfiI | 58:16 | Алексей Веселовский, Евгений Зуев, Павел Косов — Разговор в студии о С++ в компиляторах
+   Wx9nzYTUd-c | 59:06 | Titus Winters — Designing for the long term: Invariants, knobs, extensions, and Hyrum's Law
+   bSJp3lRjU7k | 56:06 | Антон Полухин — Анатомия асинхронных движков
+   qs_VnaInh-s | 59:41 | Михаил Лукин — Программируем видеокарты: введение в основные виды GPGPU-оптимизаций
+== yt2021_community.json | C++ Russia 2021: Community Day & активности из главной студии | 15
+   2jy1oMg7hRE | 1:00:36 | Андрей Давыдов — Фоновыe задачи: Управления ресурсами и отмена
+   HH_kDjN-7yI | 1:03:33 | Greg Law, Mark Williamson — Getting the most out of GDB
+   p2VJMoQRhIU | 13:34 | Елена Степанова — (ab)using enum
+   XSUy0wsWsGM | 59:52 | Павел Филонов, Александр Гранин — Техническое интервью, архитектурная секция
+   TUnonqlbZII | 57:20 | Александр Воронков — Почему vcpkg не Conan
+   u4_JAn83FJQ | 57:33 | Павел Новиков — Веселье с type erasure
+== yt2022.json | C++ Russia 2022 | 42
+   W6hEAx7blHc | 20:02 | Открытие конференции C++ Russia 2022
+   0bTdplAlGYg | 1:06:20 | Петр Советов — Автоматизация программирования в СССР: обзор забытых теоретических результатов
+   gO_bVvIN7HM | 38:24 | Разговор в студии про C++ в ML
+   P_OlqsohKyM | 54:33 | Денис Легезо — Взгляд с обратной стороны: как смотрит на код реверсер
+   RQfp-8DyxLQ | 59:44 | Иван Макаров — Платформонезависимая библиотека публикации-подписки для встраиваемых систем
+   Wmhui5GV8Z8 | 1:04:04 | Техническое интервью: Алгоритмическая секция
+== yt2022_community.json | C++ Russia 2022: Community Day & активности из главной студии | 6
+   hu7netBtS2U | 58:56 | Сергей Талантов — Безопасный дизайн на С++
+   SZx930kAKCg | 47:00 | Кристина Михайленко, Михаил Лукин — Доклад про декомпилятор GPGPU
+   zNbmFRaetTA | 55:32 | Arno Schödl — A Practical Approach to Error Handling
+   dIY8wxysIuI | 58:58 | Роман Проскуряков — Голый Rust
+   7l-vGhbllf0 | 59:48 | Сергей Козлов — Украшаем молоток: как автоматизировать разбор проблем в дебаггере
+   3o0pCww4fQw | 1:01:33 | Sandor Dargo — Why Сlean Сode is not the Norm?
+== yt2022_partner.json | C++ Russia 2022: партнерские доклады | 2
+   gTnd_l75938 | 16:20 | Сергей Ларин (PVS-Studio) — Pattern matching для бедных, или Пишем свой `std::visit` для AST.
+   tWj0ZdnBL2o | 12:59 | Владислав Столяров (PVS-Studio) — Есть ли жизнь без RTTI, или Пишем свой dynamic_cast
+== yt2023.json | C++ Russia 2023 | 60
+   kJYKWtrg75U | 13:56 | Открытие конференции C++ Russia 2023
+   lyNiAJ4HJFQ | 54:24 | Александр Фокин — Designing Robust APIs: C++ Code that's Safe, Extensible, Efficient & Easy to Use
+   -qWA7zBjIsc | 47:22 | Нужны ли профсоюзы в IT?
+   p_MOybFbVhU | 52:02 | Антон Потапов, Антон Малахов — Учим Кукушку Летать, или ConcurrentHashMap with Seqlocks
+   cBR8Asd_1uU | 34:05 | Сергей Ларин, Владислав Столяров — Как сделать фронтенд компилятора в домашних условиях
+   gl_Ikc_tOe4 | 54:48 | Александр Кухаренко — Демосцена: в погоне за wow-фактором
+== yt2024_partner.json | C++ Russia 2024: партнерские доклады | 1
+   0vfyhbTWGcI | 48:08 | Алексей Алешкин (ИнфоТеКС) — Эффективное использование памяти во встраиваемых системах
+== yt2025.json | C++ Russia 2025 | 44
+   Ec5pc0bUNvQ | 14:37 | Открытие конференции С++ Russia 2025
+   wtaprDiy2Kc | 1:01:35 | Алексей Веселовский — LLVM MemProf и методы профилирования памяти
+   v6iLefdZ6CA | 43:33 | Захар Матвеев, Роман Беленов — LLVM: от дизассемблера к моделированию производительности
+   UiUwbrhwask | 55:38 | Александр Исхаков — Шардирование: оптимизируем синхронизацию в системах с частой записью
+   hISccla0C0s | 28:36 | Антон Полухин, Павел Новиков — Чему C++ может научиться?
+   sghvqbU-IOU | 48:49 | Сергей Ларин, Владислав Столяров — Эффективная защита кода с кастомизацией SAST-анализаторов

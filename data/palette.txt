@@ -1,0 +1,68 @@
+--background-color => var(--color-bunker) (12), var(--color-gray--241) (12), var(--color-shark) (10)
+--background-image => url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000 (1)
+--badge-backgroundColor => var(--color-white) (3), var(--color-shark) (3), var(--topic-color) (1)
+--badge-color => var(--color-white) (5), var(--color-ebony) (4), var(--color-ebony--a60) (1)
+--border-color => var(--color-gray--211-a28) (8), var(--color-shark) (8), var(--color-gray--224) (4)
+--button-background-color => var(--color-cinnabar) (2), var(--color-gray--241) (2), var(--color-charcoal--a80) (1)
+--button-border-color => transparent (2), var(--color-secondary) (1)
+--button-color => var(--color-white) (6), "inherit" (4), var(--color-secondary) (2)
+--color => var(--color-white) (31), var(--color-ebony) (14), var(--color-ebony--a60) (9)
+--color-banner => var(--color-charcoal) (4)
+--color-gradient => var(--color-main) (2)
+--color-rgb => 255 255 255 (24), 170 170 170 (2), 209 209 209 (1)
+--dialog-background-color => transparent (1)
+--dialog-default-background-color => var(--color-white) (1), var(--color-charcoal) (1)
+--dialog-default-border-color => var(--color-gray--227) (1), var(--color-gray--62) (1)
+--heading-color => var(--color-secondary) (2)
+--heading-text-align => center (2)
+--hero-label-color => var(--color-secondary) (1), inherit (1)
+--jugru-accent-color => var(--color-main) (2)
+--jugru-theme-color-surface-variant => var(--color-white) (1)
+--progress-bar-background-color => var(--color-jewel) (1), var(--color-mariner) (1)
+--select-color => transparent (1)
+--stroke-color => rgb(var(--color-rgb) / var(--stroke-opacity)) (2)
+--textfield-font-size => 20px (1)
+--textfield-padding => 8px 8px 8px 48px (1)
+--topic-color => #e1e5ee (1), #ffd6d6 (1), #e4d6fa (1)
+
+TOP HEX:
+#0000 22
+#ffa4af 2
+#fff200 2
+#fbf6a3 2
+#fff 2
+#b5f2b7 2
+#e4d6fa 2
+#c4eefd 2
+#fccff8 2
+#a8f5e3 2
+#ffd980 2
+#1b1b1b 1
+#ffffff26 1
+#010a12bf 1
+#c7d4e5 1
+#edecec 1
+#e1e1e1 1
+#f7f3a1 1
+#f0a83d 1
+#ffea9e 1
+#fabda7 1
+#aeffdd 1
+#a3f1fe 1
+#2674d9 1
+#e1e5ee 1
+#ffd6d6 1
+#fff38a 1
+#dbd2cc 1
+#d5e2f6 1
+#d6f98b 1
+#c3e0c2 1
+#badcfd 1
+#f7f8f9 1
+#21262c 1
+#1e4903 1
+#d2f98b 1
+#314904 1
+#ffe6bd 1
+#4d2f00 1
+#ffcccd 1

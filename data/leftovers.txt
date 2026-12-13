@@ -1,0 +1,85 @@
+leftover 84
+ScsrMXdTS-I |  | Илья Мещерин — Back to basics: неочевидные факты о базовых возможностях языка
+KfdZtwue0sY |  | Рене ван Беверн — Эластичность в распределенных системах обработки потоковых данных
+wZ86SsFB3Ro |  | Илья Кокорин, Кирилл Гарманов — Верификация конкурентных структур данных на C++
+lkklIY4580o |  | Владислав Белов — Алиасинг памяти в C++: прошлое, настоящее и будущее
+M58nlv0lJr4 |  | Александр Романов — Почти прикладная рефлексия: формализуем паттерны программирования на C++26
+Zrwe4vCzvbM |  | Векторизация в C++: от ассемблерных вставок к переносимой производительности со std::simd
+XNaLYM2Dr0w |  | Евгений Ерохин — Branch prediction, или Откуда процессор берет производительность (Часть 2)
+98Z-ylpClsE |  | Алексей Веселовский — LLVM MemProf + TCMalloc hot/cold на практике
+jeX96GPYSlI |  | Интервью с Константином Владимировым
+ebyXav1JAEQ |  | Константин Владимиров — Перегрузка и вывод: проблемы жизни вместе
+r6BrYS6eMps |  | Константин Осипов — Стратегии слияния (compaction strategies) в LSM-деревьях
+g9mjctBfo5c |  | Юрий Грибов, Захар Акимов — Производительность языка Rust
+h7-pdJfDd6k |  | C++ Russia — Конференция для C++ разработчиков
+zD3FKnyB5T8 |  | Олег Лысый (PVS-Studio) — Прокачиваем LLDB, или LLDB formatters
+1H63tUXGh7o |  | Артур Лаздин — Компиляторы не только для программирования
+EWyoFDGVj5M |  | Петр Шумилов — Time to reflect: to save or not to save type information
+lr1xHf7VlPQ |  | Pure Virtual Cast / C++ Russia: как готовят конференцию
+fNWXYle4MiY |  | Иван Тюляндин — TypeScript Standard Library: a dynamic journey to the static world
+Q6-h6R_e-04 |  | Петр Советов — Аппаратная компиляция: синтез специализированных ускорителей
+LgxD-Kcasy8 |  | Круглый стол: Проблемы портирования тулчейна LLVM на новую платформу
+vw6pZd8wamw |  | Павел Степанов — Разработка портабельного ассемблера для новой инфраструктуры JIT
+rRRyd4pYHRE |  | C++ Siberia 2021: Павел Филонов, Евгений Медведев, Собеседование онлайн
+tNqzCPe3g4E |  | C++ Siberia 2021: Алексей Миловидов, Фазинг: практические кейсы в ClickHouse
+bwbA-AvTBk0 |  | C++ Siberia 2021: Анастасия Казакова, Статический анализ кода++
+VdXk0nJsXgI |  | C++ Siberia 2021: Иван Афанасьев, Compile time: Profile. Visualize. Speedup.
+xsRKIipwegE |  | C++ Siberia 2021: Первухин Дмитрий, Бесшовное внедрение сетевых приложений
+S5hZdXRPBRE |  | C++ Siberia 2021: Павел Новиков, Делаем стейт машины из шаблонов и корутин
+RxfiW6bBIvA |  | C++ Siberia 2021: Алексей Кутумов, Небольшая модификация ASAN для Kaspersky OS
+Rf10K1azb9w |  | C++ Siberia 2021: Александр Ляпунов, Small: Specialized Memory ALLocators
+KnvnaIBqlNg |  | C++ Siberia 2021: Филипп Хандельянц, Юрий Минаев C++ puzzlers
+3afor3O102A |  | C++ Siberia 2021, Руслан Манаев, Compile-time journey
+6u46H57BYUg |  | C++ Siberia 2021: Антон Полухин, Read me!
+s4gJRXKrVXE |  | Айтяпница: IT иммиграция продолжение
+V_caqgeB6O8 |  | Айтяпница: IT иммиграция
+hC9a8F8qojc |  | Утро с C++ Russia / Программный комитет / 12.06.2020
+jUQe6-60smI |  | Утро с C++ Russia / Алексей Веселовский  // 05.06.2020
+wMUrE1iqFls |  | C++ Siberia 2020: Павел Филонов - Защищая C++
+tL44rnyLQ9Y |  | C++ Siberia 2020: Павел Новиков - std::initializer_list — б̶ы̶л̶и̶н̶н̶ы̶й̶ отказ проектирования
+KOIbecndhE0 |  | C++ Siberia 2020: Руслан Манаев - Рефлексия настоящего и будущего
+Qfo_6AuOnWQ |  | C++ Siberia 2020: Филипп Хандельянц - Обзор C++ кода глазами параноика
+6fcEIPCa64c |  | C++ Siberia 2020: Виталий Брагилевский - Управление ресурсами: линейные типы спешат на помощь
+E9-scyUdmeI |  | C++ Siberia 2020: Антон Полухин - Незаменимый С++
+09wygiy-ONs |  | C++ Siberia 2020: Иван Афанасьев - std::to_string(int)faster than light
+CeVlAPtPZ5s |  | C++ Siberia 2020: Тимур Думлер -- Как С++20 меняет подход к написанию кода
+8pO5F8dP5sk |  | C++ Russia — Павел Филонов
+D3GC0iNSMJo |  | C++ Russia — Анастасия Казакова
+k17Q08nAXJI |  | C++ Russia — Сергей Платонов.
+g2iyNH2Gh1k |  | C++ Siberia 2019: Антон Полухин, C++ на практике
+aczfcRhXrzI |  | C++ Siberia 2019: Максим Хижинский, Hazard Pointer внутри и снаружи
+IF51Gsu3Cec |  | C++ Siberia 2019: Олег Фатхиев, Эволюция метапрограммирования: списки типов
+-AsZPAfV93Q |  | C++ Павел Филонов: Обучаем на Python, применяем на C++
+dig9jrcCmLU |  | C++ Siberia 2019: Сергей Видюк, Нестандартный future/promise
+BEmwnPGfcTU |  | C++ Siberia 2019: Александр Гранин, Настоящее и будущее функционального программирования на C++
+TcukGes8ViA |  | C++ Siberia 2019: Алексей Кутумов, Опыт управления 3rd-party библиотеками
+qScWEAi0yXw |  | C++ Siberia 2019: Ivan Čukić, New C++ features for writing DSLs
+ugBE79lcuP8 |  | C++ Siberia 2019: Александр Титов, Знай свое "железо": иерархия памяти
+lm7stsgkNqs |  | C++ Siberia 2019: Игорь Лобанчиков, Многопоточность в играх
+0JYJDYTwNAM |  | C++ Siberia 2019: Евгений Рыжков, Современные технологии статического анализа кода
+2MQVKHMn7vw |  | C++ Siberia 2019: Игнат Ворошилов, Возможности С++ для программирования микроконтроллеров
+fFyN_NLVL-o |  | Встреча C++ User Group в Москве: Василий Куликов, Умри, но обработай: пишем отказоустойчивый сервис
+8ihLJFkrZvU |  | Денис Панин, Практическое метапрограммирование: пишем гетерогенную хэш-таблицу
+ZyANpBUybDs |  | Интервью с Григорием Демченко
+OkKOiAesnaY |  | Interview with Sean Parent
+I0oerm0MYQY |  | Александр Фокин, C++17, который мы заслужили
+EoX82TEz2sQ |  | Алексей Миловидов, Как устроены хэш-таблицы в ClickHouse
+8A0HKZ4cvMQ |  | Сергей Шамбир, Как построить сетевую подсистему для RESTful API на CURL
+fdt2zJpjk9Y |  | Виталий Минко, Автоматическая генерация исходных текстов
+YCthpT3cF1U |  | Кирилл Плешивцев, PGO: уход и кормление
+fs6KV9iNi_U |  | Денис Панин, C++14 консоль для сетевого оборудования
+udifvhJ-3B0 |  | Ivan Cukic, Keynote
+QhwPSRiPmUA |  | Алексей Малов, Как современные возможности C++ облегчают повседневную разработку
+nkXw2A9YoM0 |  | Дмитрий Кашицын | Вывод типов в динамических и не очень языках | Часть II
+FUdFYYK14yw |  | Дмитрий Кашицын | Вывод типов в динамических и не очень языках | Часть I
+FctAtkj3yrs |  | Лев Казаркин | Удивительные приключения регистров SSE или в поисках одного бага
+K_YkyXeZ8tU |  | Иван Афанасьев | C++ performance testing tool. Анализ и практика
+XWi8WNM4PHQ |  | Григорий Демченко | Асинхронность и неблокирующая синхронизация
+W9DBJunyZyQ |  | Павел Филонов | Разделяй и управляй вместе с Conan.io
+JkhiQ9_0BRY |  | Денис Кандров, Пушкова Евгения | QSpec: тестирование графических приложений на Qt
+GK9gtIrJaBk |  | Полухин Антон | C++17
+U6n08FZqLQw |  | Алексей Кутумов | Coroutines everywhere
+7wOs9XRTJnc |  | Павел Беликов | Как избежать ошибок, используя современный C++
+37SX3ydVoR0 |  | Игорь Гусаров, Александр Леденев | Оптимизация трассирования с использованием Expression templates.
+XFpg7puOqfc |  | Антон Бикинеев | Writing good std::future
+GN5IV8mQtMY |  | Bartosz Milewski | Categories for the working cpp programmer

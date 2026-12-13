@@ -1,0 +1,1166 @@
+{
+ "104cpxs2okakgct8parwlg": {
+  "name": "Юлия Головчанская",
+  "company": "Системы компьютерного зрения",
+  "bio": "С++ разработчик в области компьютерного зрения. Участвовала в разработке ПО для 3D реконструкции городов, контроля качества производства на заводах, алгоритмов анализа дорожной обстановки для систем контроля ПДД. Ведет практику С++ для первокурсников бакалавриата НИУ ВШЭ — Санкт-Петербург.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/0jmcgecpJn32iFfvA1h85/golovchanskaya.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005134"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005235"
+   }
+  ],
+  "hash": "104cpxs2okakgct8parwlg",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/104cpxs2okakgct8parwlg/",
+  "edition": "2020 Piter",
+  "name_en": "Yulia Golovchanskaya",
+  "company_en": "Computer Vision Systems",
+  "bio_en": "C++ developer in the field of computer vision. Participated in the development of software for 3D reconstruction of cities, quality control of production at factories, algorithms for traffic situation analysis for traffic control systems. She leads C++ practice for the first-year undergraduate students of the National Research University HSE - St. Petersburg."
+ },
+ "12l56tn5ozzqbzfqvtyagb": {
+  "name": "Filipp Gelman",
+  "company": "Bloomberg LP",
+  "bio": "At Bloomberg LP since 2016, Filipp enjoys exploring the obscure, arcane, and esoteric corners of the C++ language. He is known among his coworkers for heavy use of templates, emphasis on compile time computation, and abusing language features for nefarious purposes.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/q4JQYNqvIKyiNoeVBGDSJ/101293-998407286-filipp-gelman-unique-pseudofunction-n-overloads-for-the-price-of-one-1-.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005202"
+   }
+  ],
+  "hash": "12l56tn5ozzqbzfqvtyagb",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/12l56tn5ozzqbzfqvtyagb/",
+  "edition": "2020 Piter",
+  "name_en": "Filipp Gelman",
+  "company_en": "Bloomberg LP",
+  "bio_en": "At Bloomberg LP since 2016, Filipp enjoys exploring the obscure, arcane, and esoteric corners of the C++ language. He is known among his coworkers for heavy use of templates, emphasis on compile time computation, and abusing language features for nefarious purposes."
+ },
+ "196lwrhpfviiuf9mou5pfw": {
+  "name": "Павел Филонов",
+  "company": "Независимый консультант",
+  "bio": "Занимается онлайн образованием в области C++ и ML.\n\nВ роли руководителя развивал Data Science команду в Kaspersky, которая предоставляет для продуктов и сервисов компании функционал на основе машинного обучения.\n\nВ роли Data Scientist участвовал в разработке Kaspersky MLAD и MDR AI Analyst.\n\nВ роли разработчика C++ участвовал в создании MaxPatrol SIEM.\n\nВ течение многих лет преподает computer science дисциплины в МГТУ ГА.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/NHKbjtA607USLuG5VqsnN/100326-516706191-pavel-filonov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005312"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005264"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007488"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20002199"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001804"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20002128"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007855"
+   }
+  ],
+  "hash": "196lwrhpfviiuf9mou5pfw",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/196lwrhpfviiuf9mou5pfw/",
+  "edition": "2020 Piter",
+  "name_en": "Pavel Filonov",
+  "company_en": "Independent consultant",
+  "bio_en": "Pavel is engaged in online education in the field of C ++ and ML.\n\nAs a leader, he developed the Data Science team at Kaspersky, which provides functionality based on machine learning for the company's products and services.\n\nIn the role of Data Scientist, he participated in the development of Kaspersky MLAD and MDR AI Analyst.\n\nAs a C ++ developer, he participated in the creation of MaxPatrol SIEM.\n\nFor many years Pavel has been teaching computer science disciplines at MSTU GA."
+ },
+ "1kls866udvytby2ratvxq9": {
+  "name": "Александр Пирогов",
+  "company": "JetBrains",
+  "bio": "Провел увлекательные 8 лет в геймдеве, но не выдержал, и пошел в JetBrains делать IDE для геймдева, Rider for Unreal Engine.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/15v5Hl2jjOkMVq2gsr6alO/102864-1796642797-aleksandr-pirogov-razgovor-v-studii-o-s-v-gamedev-.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004750"
+   }
+  ],
+  "hash": "1kls866udvytby2ratvxq9",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/1kls866udvytby2ratvxq9/",
+  "edition": "2020 Piter",
+  "name_en": "Alexander Pirogov",
+  "company_en": "JetBrains",
+  "bio_en": "Spent marvelous 8 years in game development industry, but enough is enough. Currently working at JetBrains, on IDE for Game Developers, Rider for Unreal Engine."
+ },
+ "1p4jxol4aojef72btah3ik": {
+  "name": "Вадим Винник",
+  "company": "N-able Technology",
+  "bio": "Technical lead developer, кандидат физико-математических наук, автор книг и научных публикаций по теории программирования, переводчик книг по программированию, преподаватель программирования и сопутствующих разделов математики. Любимые языки: C++ и Haskell.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/BqPEGFIZf7A4VLejYG2wx/vinnik.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005134"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005235"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20004435"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001876"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000054"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003651"
+   }
+  ],
+  "hash": "1p4jxol4aojef72btah3ik",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/1p4jxol4aojef72btah3ik/",
+  "edition": "2020 Piter",
+  "name_en": "Vadim Vinnik",
+  "company_en": "N-able Technology",
+  "bio_en": "Technical lead developer, Ph.D. in physical and mathematical sciences, author of books and scientific publications on theory of programming; translator of books on programming; university lecturer on programming and some supporting areas of mathematics. Favourite programming languages: C++ and Haskell."
+ },
+ "1vcgw5znrj9ncrzhnerbcc": {
+  "name": "Андрей Аксенов",
+  "company": "Авито && Sphinx",
+  "bio": "Пишет код на всём подряд, показывает другим как. В удачные дни код удается сносить, это обязательно показывает другим и заставляет «точно так же» втрое сильнее. Всю сознательную жизнь из этого выходят разные движки, прямо проклятие какое-то.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1RzIEzgXkCu74UVP8GwwDZ/101301-396956818-andrey-aksenov-pro-pamyat.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005259"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001948"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007825"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007827"
+   }
+  ],
+  "hash": "1vcgw5znrj9ncrzhnerbcc",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/1vcgw5znrj9ncrzhnerbcc/",
+  "edition": "2020 Piter",
+  "name_en": "Andrey Aksenov",
+  "company_en": "Avito && Sphinx",
+  "bio_en": "Writes code on everything shows others how. On good days, the code can be demolished, Andrei necessarily shows others and makes \"the same\" three times stronger. Throughout all life, different engines have come out of this, like some kind of curse."
+ },
+ "21gpgkxcetlgv9s5gm2huj": {
+  "name": "Игорь Воробцов",
+  "company": "Intel",
+  "bio": "Игорь Воробцов имеет более чем 12-летний опыт работы в области высокооптимизированных компиляторов C/C++ и Fortran, оптимизации производительности приложений и поддержки разработчиков. Игорь получил степень магистра прикладной математики. С момента прихода в Intel в 2008 году Игорь работал инженером-консультантом по поддержке разработчиков программного обеспечения в Европе и мире. Он имеет большой опыт в оптимизации HPC и enterprise-приложений.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6BP98ucKlbHgG56ny4HNa9/.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005495"
+   }
+  ],
+  "hash": "21gpgkxcetlgv9s5gm2huj",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/21gpgkxcetlgv9s5gm2huj/",
+  "edition": "2020 Piter",
+  "name_en": "Igor Vorobtsov",
+  "company_en": "Intel",
+  "bio_en": "Igor Vorobtsov has more than 12 years of experience in the areas of C/C++ and Fortran compilers, application tuning, and developer support. Igor got a Master of Science degree in Applied Mathematics. Since joining Intel in 2008, Igor has worked as a Technical Consulting Engineer supporting software developers throughout EMEA region. Igor has a broad array of application experience, including enterprise applications and high-performance computing environments."
+ },
+ "2c0cl1uh3rxc9kibigdbs0": {
+  "name": "Алексей Веселовский",
+  "company": "Align Technology",
+  "bio": "Старший С++ разработчик в Align Technology. Занимается разработкой общих системных компонентов и фреймворка специализированной 3D CAD-системы.\n\nРанее разработал систему реалтайм мониторинга пациентов, а также систему сбора и обработки данных для self driving car. Участвовал в проекте Squid-proxy.\n\nВ область интересов входят вопросы надежности ПО, компиляторостроения, системного программирования.\n\nВсегда старается докопаться до инстины.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/RsPJjd7HYaupPfDGX0wEy/aleksey-veselovskiy.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005020"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005259"
+   },
+   {
+    "year_slug": "2026",
+    "talk_id": "20009892"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20006556"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20004703"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10006830"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003380"
+   }
+  ],
+  "hash": "2c0cl1uh3rxc9kibigdbs0",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2c0cl1uh3rxc9kibigdbs0/",
+  "edition": "2020 Piter",
+  "name_en": "Alexey Veselovsky",
+  "company_en": "Align Technology",
+  "bio_en": "Senior C++ developer at Align Technology. Alexey is engaged in the development of common system components and the framework of the specialized 3D CAD system.\n\nPreviously he developed a realtime patient monitoring system as well as data collection and processing system for self-driving car. Participated in Squid-proxy project.\n\nAlexey is interested in software reliability, compiler engineering and system programming.\n\nAlways trying to get to the bottom of things."
+ },
+ "2cacrrz18m7wrii2mnl1yv": {
+  "name": "C++ Russia team",
+  "company": "С++ Russia",
+  "bio": "Сергей Платонов C++ программист. Организатор C++ Siberia.\n\nАлексей Веселовский Старший С++ разработчик в Align Technology. Занимается разработкой общих системных компонентов и фреймворка специализированной 3D CAD-системы.\n\nПавел Филонов Более 5 лет занимается разработкой ПО в области информационной безопасности. Более 3 лет активно использует методы анализа данных для разработки и внедрения методов машинного обучения в ИБ.\n\nАнтон Наумович Старший менеджер в компании SolarWinds. Организатор С++ сообщества CoreHard и сообщества тестировщиков-автоматизаторов COMAQA.\n\nАнастасия Казакова Более 8 лет в коммерческой разработке на C и C++. В прошлом занималась встроенными системами и задачами управления сетевым трафиком, стажировалась в лаборатории Microsoft Research по направлению Сетевой трафик и участвовала в запуске сетей поколения 4G в компании Yota.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1KIB3L1NpZVj9nrU61H8mc/c-.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005500"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005501"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10004168"
+   }
+  ],
+  "hash": "2cacrrz18m7wrii2mnl1yv",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2cacrrz18m7wrii2mnl1yv/",
+  "edition": "2020 Piter",
+  "name_en": "C++ Russia team",
+  "company_en": "С++ Russia",
+  "bio_en": "Sergey Platonov C++ developer, organizer of C++ Siberia.\n\nAlexey Veselovsky Senior C++ developer at Align Technology. Alexey is engaged in the development of common system components and the framework of the specialized 3D CAD system.\n\nPavel Filonov For more than 5 years Pavel is developing software in the IT security area. For more than 3 years he is actively using data analysis methods to develop and implement machine learning techniques in IT security.\n\nAnton Naumovich Senior manager in SolarWinds company. Organizer of C++ community CoreHard and QA community COMAQA.\n\nAnastasia Kazakova As a C and C++ software developer, Anastasia Kazakova created real-time nix-based systems and pushed them to production for 8 years. She worked as an intern in Microsoft Research, Networking department, and launched the first 4G network in Russia being a part of the Yota operator team."
+ },
+ "2dzlgrjgw2mhrklsarfriz": {
+  "name": "Александр Ганюхин",
+  "company": "Orion Innovation",
+  "bio": "Работает C++ программистом более 11 лет, по большей части в таких сферах как: сотовая связь, автомобильная индустрии и СКУД. Увлечён метапрограммированием и разработкой инструментов на C++.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1Gtai2G5Z3lGf16CVFurUO/ganyukhin.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005054"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001884"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "10008765"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007507"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10002487"
+   }
+  ],
+  "hash": "2dzlgrjgw2mhrklsarfriz",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2dzlgrjgw2mhrklsarfriz/",
+  "edition": "2020 Piter",
+  "name_en": "Alexander Ganyukhin",
+  "company_en": "Orion Innovation (formerly MERA)",
+  "bio_en": "Works as a C++ developer for more than 11 years, mostly in mobile communication, automotive industry and access control. Currently is fond of metaprogramming and developing tools in C++ to make the life of his colleagues a bit easier."
+ },
+ "2gxabtuqb9hbxnyfqe5e3i": {
+  "name": "Анастасия Казакова",
+  "company": "JetBrains",
+  "bio": "Более 8 лет в коммерческой разработке на C и C++. В прошлом занималась встроенными системами и задачами управления сетевым трафиком, стажировалась в лаборатории Microsoft Research по направлению Сетевой трафик и участвовала в запуске сетей поколения 4G в компании Yota. Анастасия уверена в том, что разработка — процесс творческий, а рутинные задачи должны быть переданы «умным» инструментам. Поэтому сейчас она является частью команды JetBrains и работает менеджером по продуктовому маркетингу для разработки на C++ и .NET. Уже несколько лет занимается организацией встреч питерского сообщества C++ разработчиков (St. Petersburg C++ User Group).",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1nTRqaLOzESBQ57RubQvPz/kazakova.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005006"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005275"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003837"
+   }
+  ],
+  "hash": "2gxabtuqb9hbxnyfqe5e3i",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2gxabtuqb9hbxnyfqe5e3i/",
+  "edition": "2020 Piter",
+  "name_en": "Anastasia Kazakova",
+  "company_en": "JetBrains",
+  "bio_en": "As a C and C++ software developer, Anastasia Kazakova created real-time *nix-based systems and pushed them to production for 8 years. She worked as an intern in Microsoft Research, Networking department, and launched the first 4G network in Russia being a part of the Yota operator team. She has a passion for networking algorithms and embedded programming and believes in good tooling. With all her love for C++, she is now the Product Marketing Manager on the JetBrains C++ tools and .NET marketing teams. Besides, Anastasia runs a C++ user group in Saint-Petersburg, Russia (https://www.meetup.com/St-Petersburg-CPP-User-Group/)."
+ },
+ "2juz5jhjzxrmsgopr8xlus": {
+  "name": "Patricia Aas",
+  "company": "TurtleSec",
+  "bio": "Patricia is a programmer who has worked mostly in C++ and Java. She has spent her career continuously delivering from the same code-base to a large user base, from working on two browsers (Opera and Vivaldi) to working on embedded telepresence endpoints for Cisco. She is focused on the maintainability and flexibility of software architecture, and how to extend it to provide cutting edge user experiences.\n\nHer focus on the end-users has led her to work more and more toward privacy and security, and she has recently started her own company, TurtleSec, hoping to contribute positively to the infosec and C++ communities. She is also involved in the #include organization hoping to improve diversity and inclusion in the C++ community.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5BLhRJfMBby36NcPZUM7BG/101274-1842564806-patricia-aas-trying-to-build-an-open-source-browser-in-2020.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005275"
+   }
+  ],
+  "hash": "2juz5jhjzxrmsgopr8xlus",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2juz5jhjzxrmsgopr8xlus/",
+  "edition": "2020 Piter",
+  "name_en": "Patricia Aas",
+  "company_en": "TurtleSec",
+  "bio_en": "Patricia is a programmer who has worked mostly in C++ and Java. She has spent her career continuously delivering from the same code-base to a large user base, from working on two browsers (Opera and Vivaldi) to working on embedded telepresence endpoints for Cisco. She is focused on the maintainability and flexibility of software architecture, and how to extend it to provide cutting edge user experiences.\n\nHer focus on the end-users has led her to work more and more toward privacy and security, and she has recently started her own company, TurtleSec, hoping to contribute positively to the infosec and C++ communities. She is also involved in the #include organization hoping to improve diversity and inclusion in the C++ community."
+ },
+ "2lqen2eqg5un43fqkq6myw": {
+  "name": "Карина Дорожкина",
+  "company": "Лаборатория Касперского",
+  "bio": "Любит С++ и красивый код. В ЛК занималась разработкой базовых компонент для флагманских продуктов, потом софтом в области безопасности транспортного сектора. Сейчас automotive-специфику разбавляет написанием и поддержкой различных сервисов для обработки больших потоков данных.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/N8WSC7eoRqnrPm7uwJjnM/dorozhkina.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004831"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000223"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10002061"
+   }
+  ],
+  "hash": "2lqen2eqg5un43fqkq6myw",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2lqen2eqg5un43fqkq6myw/",
+  "edition": "2020 Piter",
+  "name_en": "Karina Dorozhkina",
+  "company_en": "Kaspersky Lab",
+  "bio_en": "She loves C++ and beautiful code. In LC she was engaged in development of basic components for flagship products, then software in the field of transport sector security. Now she dilutes her automotive specificity by writing and supporting different services for processing large data flows."
+ },
+ "2nhlcsmxu0smosaduwtzpc": {
+  "name": "Михаил Матросов",
+  "company": "",
+  "bio": "В настоящий момент разрабатывает систему высокочастотной торговли в Aim High Tech. Развивал специализированную 3D CAD-систему для дизайна ортодонтических алайнеров в Align Technology. Занимался обработкой изображений, компьютерным зрением и теорией цвета в лаборатории компьютерной графики и мультимедиа ВМК МГУ. Постоянный докладчик на конференциях: CppCon, C++ Russia, SECR, CoreHard, SECON. Соавтор курсов «Основы разработки на С++: коричневый пояс» и «Основы разработки на С++ : чёрный пояс» на курсере, разработанных совместно с Яндексом. Преподавал в ВШЭ на ФКН.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/aXMirse7hkAaN1aTvyxlu/matrosov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004214"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005212"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007829"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003734"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10002445"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000716"
+   }
+  ],
+  "hash": "2nhlcsmxu0smosaduwtzpc",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2nhlcsmxu0smosaduwtzpc/",
+  "edition": "2020 Piter",
+  "name_en": "Mikhail Matrosov",
+  "company_en": "",
+  "bio_en": "Currently developing a high-frequency trading system at Aim High Tech. Developed a specialized 3D CAD system for the design of orthodontic aligners at Align Technology. Worked on image processing, computer vision and color theory in the laboratory of computer graphics and multimedia at the Moscow State University Graduate School of Computer Graphics. A frequent speaker at conferences: CppCon, C++ Russia, SECR, CoreHard, SECON. Co-author of the following courses: \"Fundamentals of C++ development: brown belt\" and \"C++ development basics: black belt\". \"Basics of C++ development: black belt\" on the course developed in collaboration with Yandex. Taught at the Higher School of Economics at FKN."
+ },
+ "2sheelz6xah8ztzvibwbr0": {
+  "name": "Денис Ярошевский",
+  "company": "Bloomberg",
+  "bio": "Работает в Bloomberg. Активничает в С++ сообществе. В основном увлекается быстрыми алгоритмами и низкоуровневыми оптимизациями. Немного кода Дениса можно найти в libc++ и в Chromium base library.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/hK8nguSnleX61unUncjER/101276-1814596911-denis-denis-yaroshevskiy-yaroshevskiy-pervyye-shagi-v-simd.-realizatsiya-stl-algoritmov-s-pomoshchyu-avx2-.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005219"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20006588"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10006907"
+   }
+  ],
+  "hash": "2sheelz6xah8ztzvibwbr0",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/2sheelz6xah8ztzvibwbr0/",
+  "edition": "2020 Piter",
+  "name_en": "Denis Yaroshevskiy",
+  "company_en": "Bloomberg",
+  "bio_en": "Works at Bloomberg. Semi-active in the C++ community. Mostly interested in fast algorithms and low-level optimizations. You can find a bit of Denis' code in libc++ and Chromium base library."
+ },
+ "3bje8u4snmmbhfex7gkrnw": {
+  "name": "Ашот Варданян",
+  "company": "UNUM",
+  "bio": "Ашот вырос в Санкт-Петербурге, изучал астрофизику в СПБГПУ, программирует примерно с 2005 года. С 2015 года занимается дизайном новых алгоритмов и их высокопроизводительной реализацией в рамках проекта Unum.am.\n\nОбласти интересов: нейро-символьные модели машинного обучения, низкоуровневый софт и формальные языки.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5ZljNPZ0vgOFK9oFnsCy66/101176-149597481-ashot-vardanian-simd.-proizvoditelnost-za-kotoruyu-vy-uzhe-zaplatili.-i-zabyli.-1-.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004926"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001931"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000208"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001838"
+   }
+  ],
+  "hash": "3bje8u4snmmbhfex7gkrnw",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/3bje8u4snmmbhfex7gkrnw/",
+  "edition": "2020 Piter",
+  "name_en": "Ashot Vardanian",
+  "company_en": "UNUM",
+  "bio_en": "Ashot grew up in St. Petersburg, studied astrophysics at SPbSTU, and has been programming since about 2005. Since 2015 he has been designing new algorithms and their high-performance implementation within the Unum.am project.\n\nAreas of interest: neuro-symbolic machine learning models, low-level software and formal languages."
+ },
+ "3fezbyxj2oexvfvwgbh6ts": {
+  "name": "Константин Серебряный",
+  "company": "Google",
+  "bio": "Константин работает инженером-программистом в Google. Его команда разрабатывает и развертывает динамические инструменты тестирования, такие как AddressSanitizer и ThreadSanitizer.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/2ARdN6NXQABJzEtZRHXW1c/101168-2137799126-konstantin-serebryanyy-crowdsourced-bug-detection-in-production-gwp-asan-and-beyond.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005020"
+   }
+  ],
+  "hash": "3fezbyxj2oexvfvwgbh6ts",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/3fezbyxj2oexvfvwgbh6ts/",
+  "edition": "2020 Piter",
+  "name_en": "Konstantine Serebryaniy",
+  "company_en": "Google",
+  "bio_en": "Konstantine works as a software engineer at Google. His team develops and deploys dynamic testing tools such as AddressSanitizer and ThreadSanitizer."
+ },
+ "3ik3po7w164w2qlsjsx4yr": {
+  "name": "Sebastian Theophil",
+  "company": "think-cell",
+  "bio": "Sebastian Theophil studied Computer Science in Berlin and Toulouse and holds a Ph.D. in Computer Science from the Humboldt University of Berlin. He has been working at think-cell Software since its founding in 2002 and has recently been working on porting think-cell to the Mac.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/2j6Is51496Qi6nlGBxcApG/sebastian-theophil.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004214"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "10008774"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10006465"
+   }
+  ],
+  "hash": "3ik3po7w164w2qlsjsx4yr",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/3ik3po7w164w2qlsjsx4yr/",
+  "edition": "2020 Piter",
+  "name_en": "Sebastian Theophil",
+  "company_en": "think-cell",
+  "bio_en": "Sebastian Theophil studied Computer Science in Berlin and Toulouse and holds a Ph.D. in Computer Science from the Humboldt University of Berlin. He has been working at think-cell Software since its founding in 2002 and has recently been working on porting think-cell to the Mac."
+ },
+ "3nonyfv2nuc1qbgkxbdbsb": {
+  "name": "Роман Русяев",
+  "company": "Samsung",
+  "bio": "Занимается разработкой компилятора нейронных сетей для NPU (Neural Processing Unit) в российском центре Samsung R&D. Скомпилированные нейронные сети поставляются в составе флагманских телефонов Samsung, таких как Galaxy Note 10. Имеется опыт разработки оптимизирующего компилятора под VLIW-архитектуру «Эльбрус» и архитектуру SPARC с языков C, C++, Fortran. В процессе разработки оптимизирующего компилятора, занимался реализацией:",
+  "photo": "https://squidex.jugru.team/api/assets/srm/57UihMzfP4a6Xn9mUkJOmQ/rusyaev.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005312"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000303"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003302"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10002526"
+   }
+  ],
+  "hash": "3nonyfv2nuc1qbgkxbdbsb",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/3nonyfv2nuc1qbgkxbdbsb/",
+  "edition": "2020 Piter",
+  "name_en": "Roman Rusyaev",
+  "company_en": "Samsung",
+  "bio_en": "Roman is a developer of compiler for neural networks in Russian Samsung R&D center. That compiler generates code for NPU (Neural Processing Unit). Compiled neural networks are deployed in flagship phones as such Galaxy Note 10. Also he worked as a developer of optimizing compiler for Elbrus and SPARC microprocessors from C, C++ and Fortran input languages. He has implemented:"
+ },
+ "3t2lqvtal380tmxmfyhqth": {
+  "name": "Елизавета Шаманина",
+  "company": "JUG Ru Group",
+  "bio": "Программный координатор.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5NkCaU6kXMPc5JBLBgS4OI/shamanina.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005448"
+   }
+  ],
+  "hash": "3t2lqvtal380tmxmfyhqth",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/3t2lqvtal380tmxmfyhqth/",
+  "edition": "2020 Piter",
+  "name_en": "Elizaveta Shamanina",
+  "company_en": "JUG Ru Group",
+  "bio_en": "TBD"
+ },
+ "47uiguvqw4uuocme6cwcqs": {
+  "name": "Ivan Čukić",
+  "company": "KDAB and KDE",
+  "bio": "dr Ivan Čukić is a senior software engineer at KDAB and is the author of “Functional Programming in C++” published by Manning.\n\nHe is also one of the core developers in KDE, the largest free/libre open source C++ project.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3vgJ8bcquS5C1yvgn9kX34/c-ukic-.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004945"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001685"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000243"
+   }
+  ],
+  "hash": "47uiguvqw4uuocme6cwcqs",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/47uiguvqw4uuocme6cwcqs/",
+  "edition": "2020 Piter",
+  "name_en": "Ivan Čukić",
+  "company_en": "KDAB and KDE",
+  "bio_en": "dr Ivan Čukić is a senior software engineer at KDAB and is the author of “Functional Programming in C++” published by Manning.\n\nHe is also one of the core developers in KDE, the largest free/libre open source C++ project."
+ },
+ "4ovhf3jjmtdyue1tuwflq1": {
+  "name": "Евгений Горбачев",
+  "company": "EPAM",
+  "bio": "Евгений — Senior Software Engineer, фокусирующийся на высокопроизводительных распределенных системах. Любит решать вопросы производительности и дизайна, и делиться своими знаниями в технических докладах. Продвигает лучшие практики C++.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/79Ho3WMUHt96IIBhl4cOAa/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005197"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005219"
+   }
+  ],
+  "hash": "4ovhf3jjmtdyue1tuwflq1",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/4ovhf3jjmtdyue1tuwflq1/",
+  "edition": "2020 Piter",
+  "name_en": "Evgeniy Gorbachov",
+  "company_en": "EPAM",
+  "bio_en": "Evgeniy is a Senior Software Engineer focused on high-performance distributed systems. Enjoys solving performance and design issues. Loves sharing his knowledge by giving tech talks and promoting C++ best practices."
+ },
+ "4t0vula1nasmosf72ofqyf": {
+  "name": "Titus Winters",
+  "company": "Google",
+  "bio": "Titus is a Senior Staff Software Engineer at Google, where he has worked since 2010. He founded Abseil, Google's open source C++ library that underpins more than 250M lines of Google code with 12K+ active internal users. He is one of the four arbiters for Google's official C++ style guidelines. For the last 9 years, Titus has been organizing, maintaining, and evolving the foundational components of Google's C++ codebase using modern automation and tooling. Titus is the former chair for the Library Evolution Working Group (LEWG) in WG21. He is also the lead author for the book \"Software Engineering at Google.\"",
+  "photo": "https://squidex.jugru.team/api/assets/srm/4tvQJhcenuAezbVzRzhmQ2/1-7zfubp4gfar-king2w4lxw.jpeg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005201"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007475"
+   }
+  ],
+  "hash": "4t0vula1nasmosf72ofqyf",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/4t0vula1nasmosf72ofqyf/",
+  "edition": "2020 Piter",
+  "name_en": "Titus Winters",
+  "company_en": "Google",
+  "bio_en": "Titus is a Senior Staff Software Engineer at Google, where he has worked since 2010. He founded Abseil, Google's open source C++ library that underpins more than 250M lines of Google code with 12K+ active internal users. He is one of the four arbiters for Google's official C++ style guidelines. For the last 9 years, Titus has been organizing, maintaining, and evolving the foundational components of Google's C++ codebase using modern automation and tooling. Titus is the former chair for the Library Evolution Working Group (LEWG) in WG21. He is also the lead author for the book \"Software Engineering at Google.\""
+ },
+ "4valqollsfsz1skx6mp1jn": {
+  "name": "Глеб Смирнов",
+  "company": "",
+  "bio": "Всякое бывало.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/2ySlpfYkJvqCDetGiu50I/smirnov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005449"
+   }
+  ],
+  "hash": "4valqollsfsz1skx6mp1jn",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/4valqollsfsz1skx6mp1jn/",
+  "edition": "2020 Piter",
+  "name_en": "Gleb Smirnov",
+  "company_en": "",
+  "bio_en": "Gleb has seen some things."
+ },
+ "4wyj0ezbynpjg6nd66ok1o": {
+  "name": "Егор Суворов",
+  "company": "НИУ ВШЭ — Санкт-Петербург",
+  "bio": "Ведёт годовой курс по C++ для первокурсников бакалавриата НИУ ВШЭ — Санкт-Петербург. Интересуется компиляторами, диплом посвящён типобезопасному FFI между C++ и JavaScript. Стажировался на C++ в Google и think-cell. Победитель чемпионата мира ACM ICPC 2014 в составе команды СПбГУ. Закончил Санкт-Петербургский Академический Университет, Computer Science Center и магистратуру в НИУ ВШЭ — Санкт-Петербург.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/711F18lvw4KZ28NeDPAzl5/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005202"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000125"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007854"
+   }
+  ],
+  "hash": "4wyj0ezbynpjg6nd66ok1o",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/4wyj0ezbynpjg6nd66ok1o/",
+  "edition": "2020 Piter",
+  "name_en": "Egor Suvorov",
+  "company_en": "HSE University — Saint Petersburg",
+  "bio_en": "Teaches a one-year C ++ course for bachelors at the HSE. Interested in compilers, the diploma focuses on type-safe FFI between C ++ and JavaScript. Trained on C ++ at Google and think-cell. Winner of the ACM ICPC 2014 World Cup as part of the St. Petersburg State University team. Graduated from St. Petersburg Academic University, Computer Science Center, and graduate studies at the Higher School of Economics."
+ },
+ "5f8hmx3xwm8csyy0as6imo": {
+  "name": "Руслан Ахметзянов",
+  "company": "JUG Ru Group",
+  "bio": "tbd",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5rRTLxZJssMuiE6a8Mye6S/ahmetzyanov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005449"
+   }
+  ],
+  "hash": "5f8hmx3xwm8csyy0as6imo",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/5f8hmx3xwm8csyy0as6imo/",
+  "edition": "2020 Piter",
+  "name_en": "Ruslan Akhmetzianov",
+  "company_en": "JUG Ru Group",
+  "bio_en": "tbd"
+ },
+ "5fwuzxs40bz5dfrujbkfhn": {
+  "name": "Conor Hoekstra",
+  "company": "NVIDIA",
+  "bio": "Conor is a Senior Library Software Engineer at NVIDIA working on the RAPIDS team. He is extremely passionate about programming languages, algorithms and beautiful code.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5fgNmuzcvRtUtfKiMUtGvl/0-2?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005197"
+   }
+  ],
+  "hash": "5fwuzxs40bz5dfrujbkfhn",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/5fwuzxs40bz5dfrujbkfhn/",
+  "edition": "2020 Piter",
+  "name_en": "Conor Hoekstra",
+  "company_en": "NVIDIA",
+  "bio_en": "Conor is a Senior Library Software Engineer at NVIDIA working on the RAPIDS team. He is extremely passionate about programming languages, algorithms and beautiful code."
+ },
+ "5r131m77fjfuk1r8i1ursl": {
+  "name": "Евгений Зуев",
+  "company": "Университет Иннополис",
+  "bio": "Выпускник Факультета Вычислительной Математики и Кибернетики МГУ им. М. В. Ломоносова. Там же получил степень кандидата физико-математических наук (1999). Работал в оборонных научно-исследовательских центрах, в НИВЦ МГУ. Преподавал и проводил исследования в МГУ и в престижных технических университетах Европы — ETH Zurich (с 2000 по 2006 годы) и EPFL Lausanne (с 2009 по 2010 годы). Руководил несколькими успешными исследовательскими и промышленными проектами по разработке ПО: языки и системы имитационного моделирования, компиляторы С++ и Zonnon и др. В настоящее время — профессор университета Иннополис (Россия). Область исследований — семантика языков программирования, проектирование и разработка компиляторов ЯП.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3Wu8tbboUENGUAcfNyYh13/zouev.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005264"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007205"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20006601"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001833"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007828"
+   }
+  ],
+  "hash": "5r131m77fjfuk1r8i1ursl",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/5r131m77fjfuk1r8i1ursl/",
+  "edition": "2020 Piter",
+  "name_en": "Evgeny Zouev",
+  "company_en": "Innopolis University",
+  "bio_en": "Eugene Zouev has graduated from the Computer Science Department, Moscow State University, and got the PhD degree there in 1999. He has been working in a defence research center in Russia, in Moscow State University and in a number of technical universities in Europe including ETH Zurich and EPFL Lausanne. Among his major achievements are the full ISO-compliant C++ front end compiler, the Zonnon language compiler and many others. The area of his research interests is programming languages' semantics and compiler construction."
+ },
+ "5rr9obr3nwbnvm1degjx6e": {
+  "name": "Павел Новиков",
+  "company": "Align Technology",
+  "bio": "Выпускник МГТУ имени Н. Э. Баумана (ракетостроение).\n\nЛюбит C++ и умеет его готовить.\n\nЛюбитель метапрограммирования, многопоточного и асинхронного программирования. Энтузиаст распространения корутин.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3vmY3osfl69aCUnVHT4BLk/pavel-novikov-insights.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004831"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007526"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007038"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20003674"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001458"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "10008003"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10006446"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002397"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001323"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000683"
+   }
+  ],
+  "hash": "5rr9obr3nwbnvm1degjx6e",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/5rr9obr3nwbnvm1degjx6e/",
+  "edition": "2020 Piter",
+  "name_en": "Pavel Novikov",
+  "company_en": "Align Technology",
+  "bio_en": "Got an engineering degree in missilery at BMSTU.\n\nLoves C++ and knows how to cook it.\n\nLikes metaprogramming, multithreading and asynchronous programming. Coroutine adoption enthusiast."
+ },
+ "5ye7m1xfgu3uc2xq0ujcpv": {
+  "name": "Илья Шишков",
+  "company": "Яндекс",
+  "bio": "Старший разработчик компании Яндекс, соавтор онлайн-специализации «Искусство разработки на современном C++» и онлайн-курса «Алгоритмический фундамент программиста».",
+  "photo": "https://squidex.jugru.team/api/assets/srm/vOpM9VbXAi3X9V3ligXAU/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005312"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20005041"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001966"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007854"
+   }
+  ],
+  "hash": "5ye7m1xfgu3uc2xq0ujcpv",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/5ye7m1xfgu3uc2xq0ujcpv/",
+  "edition": "2020 Piter",
+  "name_en": "Ilya Shishkov",
+  "company_en": "Yandex",
+  "bio_en": "Senior developer at Yandex, co-author of the online specialization \"The Art of Development in Modern C++\" and the online course \"Programmer's Algorithmic Foundation\"."
+ },
+ "6shsqt0fa88qyxpvvh6pul": {
+  "name": "Михаил Беляев",
+  "company": "Прософт-Системы",
+  "bio": "Руководитель группы в Прософт-Системы, более 8 лет занимается разработкой встроенного программного обеспечения для промышленных контроллеров ARIS, которые работают под управлением QNX OS и применяются для автоматизации энергосистем и подстанций. В настоящий момент курирует разработку подсистемы устройства сбора и передачи данных, и является ведущим разработчиком системы резервирования и встраиваемого кроссплатформенного модуля информационной безопасности. Более 15 лет использует C и C++.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/144Miv4Yt1e5DKSvdbqPwu/101252-1511125989-mikhail-belyayev-problemy-embedded-ili-kak-my-ot-sqlite-ushli.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004997"
+   },
+   {
+    "year_slug": "2026",
+    "talk_id": "20009897"
+   }
+  ],
+  "hash": "6shsqt0fa88qyxpvvh6pul",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/6shsqt0fa88qyxpvvh6pul/",
+  "edition": "2020 Piter",
+  "name_en": "Mikhail Belyaev",
+  "company_en": "Prosoft-Systems",
+  "bio_en": "Mikhail is a team leader at Prosoft-Systems. He has been developing embedded software for industrial controllers (ARIS) for over 8 years. The controllers work under the control of QNX OS and are used to monitoring and control power systems and substations. He controls the development of a metering subsystem and he is the main developer of a redundancy system and an embedded cross-platform information security module. He has been using C and C++ for more than 15 years."
+ },
+ "6sveyap8qhup4oterrelby": {
+  "name": "Александр Бычук",
+  "company": "Лаборатория Касперского",
+  "bio": "Александр — Head of Kaspersky Security Center. Основная его работа заключается в развитии систем управления корпоративной защитой. Александр очень любит интеграции, микросервисы и С++ и всегда рад обсудить C++ Enterprise Edition.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/37oscX0UVe9VKweVTlVRuq/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004997"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20002156"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001601"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001212"
+   }
+  ],
+  "hash": "6sveyap8qhup4oterrelby",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/6sveyap8qhup4oterrelby/",
+  "edition": "2020 Piter",
+  "name_en": "Alexander Bychuk",
+  "company_en": "Kaspersky Lab",
+  "bio_en": "Alexander is the Head of Kaspersky Security Center. His main job is to develop corporate security management systems. Alexander loves integrations, microservices and C++ and is always happy to discuss C++ Enterprise Edition."
+ },
+ "6v5yrrucennqkqqvdseyq1": {
+  "name": "Сергей Платонов",
+  "company": "gapfruit",
+  "bio": "C++ программист, член ПК C++ Russia, организатор C++ Siberia",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6z0lypoMDKrwPjUG0Rjs5l/100316-763061077-sergey-platonov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004945"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005073"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005201"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005448"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20007488"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20005091"
+   },
+   {
+    "year_slug": "2022",
+    "talk_id": "20000122"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007211"
+   }
+  ],
+  "hash": "6v5yrrucennqkqqvdseyq1",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/6v5yrrucennqkqqvdseyq1/",
+  "edition": "2020 Piter",
+  "name_en": "Sergey Platonov",
+  "company_en": "gapfruit",
+  "bio_en": "C++ программист, член ПК C++ Russia, организатор C++ Siberia"
+ },
+ "70lcxvstfxg3lav7qeou57": {
+  "name": "Matt Godbolt",
+  "company": "Aquatic Capital Management",
+  "bio": "Matt is a C++ programmer and occasional verb. He loves writing efficient code and sharing his passion about how computers work under the hood. An engineer at Aquatic, he has previously worked on low-latency trading, on mobile apps at Google, run a C++ tools company and spent more than a decade making console games. When not tinkering on Compiler Explorer, Matt enjoys working on emulators for old 8-bit computer hardware.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3ILXVpqx6OJ4NLmtLbN1Ym/godbolt.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005006"
+   }
+  ],
+  "hash": "70lcxvstfxg3lav7qeou57",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/70lcxvstfxg3lav7qeou57/",
+  "edition": "2020 Piter",
+  "name_en": "Matt Godbolt",
+  "company_en": "Aquatic Capital Management",
+  "bio_en": "Matt is a C++ programmer and occasional verb. He loves writing efficient code and sharing his passion about how computers work under the hood. An engineer at Aquatic, he has previously worked on low-latency trading, on mobile apps at Google, run a C++ tools company and spent more than a decade making console games. When not tinkering on Compiler Explorer, Matt enjoys working on emulators for old 8-bit computer hardware."
+ },
+ "7g4qodos8exqtwffqijbdo": {
+  "name": "Kevlin Henney",
+  "company": "Curbralan",
+  "bio": "Kevlin is an independent consultant, speaker, writer, and trainer. His development interests include programming languages, software architecture, and programming practices, with a particular emphasis on unit testing and reasoning about practices at the team level.\n\nKevlin loves to help and inspire others, share ideas, and ask questions. He has helped many teams with their code, culture, and practices, contributing code to companies and open source. He blogs on code and other things and has been a columnist for several magazines and sites and has been on far too many committees (it has been said that \"a committee is a cul-de-sac down which ideas are lured and then quietly strangled\"). He is co-author of two volumes in the Pattern-Oriented Software Architecture series, editor of 97 Things Every Programmer Should Know, and co-editor of 97 Things Every Java Programmer Should Know.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3xA8QaAgFhX9vjY7MTexUU/kevlin.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004945"
+   }
+  ],
+  "hash": "7g4qodos8exqtwffqijbdo",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/7g4qodos8exqtwffqijbdo/",
+  "edition": "2020 Piter",
+  "name_en": "Kevlin Henney",
+  "company_en": "Curbralan",
+  "bio_en": "Kevlin is an independent consultant, speaker, writer, and trainer. His development interests include programming languages, software architecture, and programming practices, with a particular emphasis on unit testing and reasoning about practices at the team level.\n\nKevlin loves to help and inspire others, share ideas, and ask questions. He has helped many teams with their code, culture, and practices, contributing code to companies and open source. He blogs on code and other things and has been a columnist for several magazines and sites and has been on far too many committees (it has been said that \"a committee is a cul-de-sac down which ideas are lured and then quietly strangled\"). He is co-author of two volumes in the Pattern-Oriented Software Architecture series, editor of 97 Things Every Programmer Should Know, and co-editor of 97 Things Every Java Programmer Should Know."
+ },
+ "7wgbhgr6n4comgh3ras99v": {
+  "name": "Secret person",
+  "company": "",
+  "bio": "Secret bio",
+  "photo": "https://squidex.jugru.team/api/assets/srm/1KIB3L1NpZVj9nrU61H8mc/c-.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005507"
+   }
+  ],
+  "hash": "7wgbhgr6n4comgh3ras99v",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/7wgbhgr6n4comgh3ras99v/",
+  "edition": "2020 Piter",
+  "name_en": "Secret person",
+  "company_en": "",
+  "bio_en": "Secret bio"
+ },
+ "afc80505deb341558cf97d7f86064029": {
+  "name": "Guy Davidson",
+  "company": "Creative Assembly",
+  "bio": "Guy has been writing games for 40 years. He still loves it. He is the Head of Engineering Practice at Creative Assembly, which he first joined in 1999.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/5GqxJ4S9w1IUxv3WbJ2myP/davidson.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004750"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10002991"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001332"
+   }
+  ],
+  "hash": "afc80505deb341558cf97d7f86064029",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/afc80505deb341558cf97d7f86064029/",
+  "edition": "2020 Piter",
+  "name_en": "Guy Davidson",
+  "company_en": "Creative Assembly",
+  "bio_en": "Guy Davidson is the Principal Coding Manager at Creative Assembly. He has been writing games for about 40 years and show no sign of stopping. He is a voting member of the C++ committee, and interested in graphics, audio, IO and all things game related. He plays piano, sings for the Brighton Festival Chorus, teaches Tai Chi, raises teenagers and promotes diversity and inclusion in the C++ community."
+ },
+ "b0bnt9gfeapw0eymlmu1g": {
+  "name": "Александр Громцев",
+  "company": "B2Broker",
+  "bio": "Пока друзья резались в контру, в школе учил Паскаль. Начинал С++ в теплом ламповом Qt. Потом работал с чистым Linux, пришлось писать POSIX на плюсах, было весело.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3MEYjzgyz1Be4oUiq5ZM2O/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005054"
+   }
+  ],
+  "hash": "b0bnt9gfeapw0eymlmu1g",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/b0bnt9gfeapw0eymlmu1g/",
+  "edition": "2020 Piter",
+  "name_en": "Aleksandr Gromtsev",
+  "company_en": "B2Broker",
+  "bio_en": "While friends were playing CS, Sasha taught Pascal at school. Started C++ in Qt. Then he worked with pure Linux, had to write POSIX on the С++, it was fun."
+ },
+ "b7f13gmrupatahhfhxcs2": {
+  "name": "Антон Токарь",
+  "company": "Align Technology",
+  "bio": "Выпускник механико-математического факультета МГУ. Эксперт-разработчик в компании Align Technology.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3xT83TbDfSGY2RNPYCr9Cy/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004923"
+   }
+  ],
+  "hash": "b7f13gmrupatahhfhxcs2",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/b7f13gmrupatahhfhxcs2/",
+  "edition": "2020 Piter",
+  "name_en": "Anton Tokar",
+  "company_en": "Align Technology",
+  "bio_en": "Graduate of the Faculty of Mechanics and Mathematics of Moscow State University. Expert developer at Align Technology."
+ },
+ "fhmewhsg2ewz3okfovwd5": {
+  "name": "Евгений Ерохин",
+  "company": "Huawei",
+  "bio": "Старший инженер по компиляторам в Huawei. Занимается разработкой компиляторов и тулчейна для Harmony OS. Основатель стартапа HyperIntegrate. Создал продукт, позволяющий подключать Android как файловую систему на macOS. Больше двух лет был старшим разработчиком в компании DINO Systems. Занимался разработкой сервиса передачи видео в реальном времени. За плечами более 10 лет опыта работы в Paragon Software на позиции ведущего разработчика. Разрабатывал драйвера файловых систем под macOS, занимался имплементацией файловых систем, системы снепшотинга блочных (дисковых) устройств, boot-загрузчика, реверс-инженирингом и другими низкоуровневыми задачами. В свободное время занимается изучением устройства операционных систем и процессорных архитектур.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/6mcUmvGiFohaiK9XBGC1dS/101245-1514156041-yevgeniy-yerokhin-variable-length-array-tak-li-strashen-chert-kak-yego-malyuyut.png?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005212"
+   },
+   {
+    "year_slug": "2026",
+    "talk_id": "20009810"
+   },
+   {
+    "year_slug": "2025",
+    "talk_id": "20006726"
+   },
+   {
+    "year_slug": "2024",
+    "talk_id": "20003872"
+   },
+   {
+    "year_slug": "2023",
+    "talk_id": "20001816"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007385"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003798"
+   }
+  ],
+  "hash": "fhmewhsg2ewz3okfovwd5",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/fhmewhsg2ewz3okfovwd5/",
+  "edition": "2020 Piter",
+  "name_en": "Evgeny Erokhin",
+  "company_en": "Huawei",
+  "bio_en": "Senior engineer on compilers at Huawei. Takes part in the development of compilers and toolchains for Harmony OS. Founder of startup HyperIntegrate. Evgeny created the product that allows you to connect Android as a filesystem on macOS. Was more than 2 years the Senior Software Developer in DINO Systems. Took part in the development of a real-time video service. And behind are more than 10 years in Paragon Software on the position of a Team Lead. He developed filesystem drivers for macOS, worked on filesystem implementation, snapshot system for block-devices (disk subsystem), boot loader, reverse-engineering, and many low-level things. In his free time, he researches operation-systems internals and microprocessor architectures."
+ },
+ "j806pf6mvq40cjb5c3s1p": {
+  "name": "Надежда Чурикова",
+  "company": "B2Broker",
+  "bio": "Работает в компании B2Broker с 2019. Занималась программированием микроконтроллеров, писала систему управления реакторов для электроподстанции. Затем попала в мир С++. Принимала участие в разработке беспилотного локомотива.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/TIbIVIebBfzlPzvpf3QNy/.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004923"
+   },
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005054"
+   }
+  ],
+  "hash": "j806pf6mvq40cjb5c3s1p",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/j806pf6mvq40cjb5c3s1p/",
+  "edition": "2020 Piter",
+  "name_en": "Nadezhda Churikova",
+  "company_en": "B2Broker",
+  "bio_en": "Works at B2Broker since 2019. Nadezhda was engaged in programming microcontrollers, wrote a reactor control system for an electrical substation. Then she got into the world of C++. She also took part in the development of an unmanned locomotive."
+ },
+ "lmy9qvjpfhfgeqxs2yntm": {
+  "name": "Михаил Кашкаров",
+  "company": "Samsung R&D Russia",
+  "bio": "Разработчик в отделе компиляторов для нейросетей в московском исследовательском центре Самсунга. Также работал в качестве разработчика тулчейна для операционных систем.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/3r9z3ZkF4DRSHEyZXh8R1H/mikhail-kashkarov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10005073"
+   },
+   {
+    "year_slug": "2020%20Moscow",
+    "talk_id": "10003831"
+   }
+  ],
+  "hash": "lmy9qvjpfhfgeqxs2yntm",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/lmy9qvjpfhfgeqxs2yntm/",
+  "edition": "2020 Piter",
+  "name_en": "Mikhail Kashkarov",
+  "company_en": "Samsung R&D Russia",
+  "bio_en": "The developer of a compiler for neural networks in the Russian Samsung R&D center. He also worked as a toolchain developer for OS."
+ },
+ "qktkfxo3cfza2b4kcwnrq": {
+  "name": "Александр Масленников",
+  "company": "Intel",
+  "bio": "Человек-оркестр. Занимается превращением мощного профайлера в облачный сервис, начиная от графического интерфейса и заканчивая новыми способами сбора данных о производительности с удаленных машин.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/7epdV35i2aCsdryTJr7VdU/100551-1143332539-aleksandr-maslennikov-algoritmicheskaya-i-mikroarkhitekturnaya-optimizatsiya-c-prilozheniy.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004926"
+   },
+   {
+    "year_slug": "2019%20Piter",
+    "talk_id": "10001690"
+   }
+  ],
+  "hash": "qktkfxo3cfza2b4kcwnrq",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/qktkfxo3cfza2b4kcwnrq/",
+  "edition": "2020 Piter",
+  "name_en": "Alexander Maslennikov",
+  "company_en": "Intel",
+  "bio_en": "One-man army. Transforms the powerful performance profiler into a cloud service starting with the GUI and ending with the new ways of collecting performance data from remote targets."
+ },
+ "x8w7oy2eez9dksabl9g9q": {
+  "name": "Александр Воронков",
+  "company": "Align Technology Inc.",
+  "bio": "Выпускник МАИ, факультет «Системы управления».\n\nЗанимался разработкой систем вибрационной диагностики авиационных газотурбинных двигателей, затем в течение десяти лет — разработкой серверного ПО системы бронирования авиаперевозок «Сирена-Трэвел».\n\nВ настоящее время — ведущий разработчик в московском R&D-офисе компании Align Technology. Развивает ядро специализированной 3D CAD-системы для дизайна ортодонтических приспособлений.\n\nЦенитель и пропагандист кроссплатформенных решений, использует C++ более 20 лет.",
+  "photo": "https://squidex.jugru.team/api/assets/srm/7zuWBtHWKLRskiqbz97JT2/voronkov.jpg?cache=3600&auto=true&width=322&height=322&mode=CropUpsize",
+  "talks": [
+   {
+    "year_slug": "2020%20Piter",
+    "talk_id": "10004923"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007488"
+   },
+   {
+    "year_slug": "2021",
+    "talk_id": "10007504"
+   },
+   {
+    "year_slug": "2019",
+    "talk_id": "10000716"
+   }
+  ],
+  "hash": "x8w7oy2eez9dksabl9g9q",
+  "url": "https://cppconf.ru/archive/2020%20Piter/persons/x8w7oy2eez9dksabl9g9q/",
+  "edition": "2020 Piter",
+  "name_en": "Alexander Voronkov",
+  "company_en": "Align Technology Inc.",
+  "bio_en": "Alexander graduated from Control Systems School of Moscow Aviation Institute.\n\nHe was developing gas-turbine engines vibration diagnostics system, then, for 10 years — server software for Sirena Travel, a flight booking system.\n\nCurrently Alexander is an expert software developer in Moscow R&D office of Align Technology. He develops core of specialized 3D CAD system for designing orthodontic appliances.\n\nAlexander is passionate about cross-platform solutions. He's been working with C++ for more than 20 years."
+ }
+}

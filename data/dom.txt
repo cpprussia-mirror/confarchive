@@ -1,0 +1,82 @@
+<div> .TalkContent-module-scss-module__zCNnNW__talkContent TalkContent-module-scss-module__zCNnNW :: Если у вас есть билет, авторизуйтесь для просмотра видеоВойтиДокладДата: 20.03 / Начало: 0
+  <div> .TalkContent-module-scss-module__zCNnNW__talkContent__container :: Если у вас есть билет, авторизуйтесь для просмотра видеоВойтиДокладДата: 20.03 / Начало: 0
+    <div> .TalkContent-module-scss-module__zCNnNW__talkContent__states :: Если у вас есть билет, авторизуйтесь для просмотра видеоВойти
+      <div> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: Если у вас есть билет, авторизуйтесь для просмотра видеоВойти
+        <svg> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: 
+          <use> . :: 
+        <p> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: Если у вас есть билет, авторизуйтесь для просмотра видео
+        <a> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: Войти
+    <div> .TalkContent-module-scss-module__zCNnNW__talkContent__header :: ДокладДата: 20.03 / Начало: 00:00 – Конец: 00:00PGO: как профиль используется для оптимиза
+      <div> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo :: ДокладДата: 20.03 / Начало: 00:00 – Конец: 00:00PGO: как профиль используется для оптимиза
+        <span> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo__type :: Доклад
+        <time> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo__dateTime TalkDateTime-module- :: Дата: 20.03 / Начало: 00:00 – Конец: 00:00
+          <span> . :: Дата: 20.03 /
+            <span> .TalkDateTime-module-scss-module__wPrlzq__talkDateTime__label :: Дата:
+          <span> . :: Начало: 00:00 – Конец: 00:00
+            <span> .TalkDateTime-module-scss-module__wPrlzq__talkDateTime__label :: Начало:
+            <span> .TalkDateTime-module-scss-module__wPrlzq__talkDateTime__label :: Конец:
+        <h1> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo__heading Heading-module-scss-m :: PGO: как профиль используется для оптимизации
+        <ul> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo__topics TalkTopicsList-module- :: Компиляторы
+          <li> . :: Компиляторы
+            <span> .TalkTopic-module-scss-module__TARSla__talkTopic :: Компиляторы
+        <div> .TalkInfo-module-scss-module__K_loja__talkInfo :: Сложность -
+          <span> .TalkInfo-module-scss-module__K_loja__talkInfo__item TalkComplexity-module-scss-module__69l :: Сложность -
+            <span> .TalkComplexity-module-scss-module__69lLSq__talkComplexity__label :: Сложность -
+            <img> .TalkComplexity-module-scss-module__69lLSq__talkComplexity__image :: 
+      <div> .TalkContentActions-module-scss-module__wphEeW__talkContentActions :: Презентация pdfДобавить в сохраненное
+        <a> .TalkContentActions-module-scss-module__wphEeW__talkContentActions__materials LinkButton-mo :: Презентация pdf
+          <span> . :: Презентация
+          <span> .TalkMaterialsLink-module-scss-module__UK2ipG__talkMaterialsLink__fileType :: pdf
+        <button> .TalkContentActions-module-scss-module__wphEeW__talkContentActions__favoritesButton Favorit :: Добавить в сохраненное
+          <svg> .FavoritesButton-module-scss-module__6H7xea__favoritesButton__icon :: 
+            <use> .FavoritesButton-module-scss-module__6H7xea__favoritesButton__inactive :: 
+            <use> .FavoritesButton-module-scss-module__6H7xea__favoritesButton__active :: 
+          <span> . :: Добавить в сохраненное
+    <div> .TalkContent-module-scss-module__zCNnNW__talkContent__columns :: PGO: как профиль используется для оптимизацииPGO — мощная техника улучшения оптимизации, х
+      <div> . :: PGO: как профиль используется для оптимизацииPGO — мощная техника улучшения оптимизации, х
+        <p> .TalkContent-module-scss-module__zCNnNW__talkContent__heading Heading-module-scss-module__K :: PGO: как профиль используется для оптимизации
+        <div> .TalkContent-module-scss-module__zCNnNW__talkContent__text :: PGO — мощная техника улучшения оптимизации, хотя зачастую и трудоемкая для программиста. П
+          <div> .TalkContent-module-scss-module__zCNnNW__talkContent__description :: PGO — мощная техника улучшения оптимизации, хотя зачастую и трудоемкая для программиста. П
+            <p> . :: PGO — мощная техника улучшения оптимизации, хотя зачастую и трудоемкая для программиста. П
+      <div> . :: СпикерыВиктор ШампаровМЦСТПриглашенные экспертыЕвгений СтифеевМЦСТ
+        <div> .TalkContent-module-scss-module__zCNnNW__talkContent__persons :: СпикерыВиктор ШампаровМЦСТ
+          <h2> .TalkContent-module-scss-module__zCNnNW__talkContent__subheading Heading-module-scss-module :: Спикеры
+          <ul> .PersonList-module-scss-module__mMilHq__personList :: Виктор ШампаровМЦСТ
+            <li> . :: Виктор ШампаровМЦСТ
+              <article> .PersonList-module-scss-module__mMilHq__personList__card PersonCard-module-scss-module__9sO :: Виктор ШампаровМЦСТ
+                <div> .PersonCard-module-scss-module__9sOovW__personCard__avatar Avatar-module-scss-module__JAPvc :: 
+                <div> . :: Виктор ШампаровМЦСТ
+        <div> .TalkContent-module-scss-module__zCNnNW__talkContent__persons :: Приглашенные экспертыЕвгений СтифеевМЦСТ
+          <h2> .TalkContent-module-scss-module__zCNnNW__talkContent__subheading Heading-module-scss-module :: Приглашенные эксперты
+          <ul> .PersonList-module-scss-module__mMilHq__personList :: Евгений СтифеевМЦСТ
+            <li> . :: Евгений СтифеевМЦСТ
+              <article> .PersonList-module-scss-module__mMilHq__personList__card PersonCard-module-scss-module__9sO :: Евгений СтифеевМЦСТ
+                <div> .PersonCard-module-scss-module__9sOovW__personCard__avatar Avatar-module-scss-module__JAPvc :: 
+                <div> . :: Евгений СтифеевМЦСТ
+    <ul> .TalkContent-module-scss-module__zCNnNW__talkContent__related TalkRelated-module-scss-modul :: Другие доклады по теме «Компиляторы»Смотреть записьУниверситетский курс Compiler Construct
+      <li> .TalkRelated-module-scss-module__JPJwlW__talkRelated__item :: Другие доклады по теме «Компиляторы»Смотреть записьУниверситетский курс Compiler Construct
+        <div> . :: Другие доклады по теме «Компиляторы»Смотреть записьУниверситетский курс Compiler Construct
+          <div> .TalksGroup-module-scss-module__ItiPxq__talksGroup__header :: Другие доклады по теме «Компиляторы»
+            <h2> .TalksGroup-module-scss-module__ItiPxq__talksGroup__heading Heading-module-scss-module__KFr :: Другие доклады по теме «Компиляторы»
+          <ul> .TalksList-module-scss-module__E7umya__talksList :: Смотреть записьУниверситетский курс Compiler Construction: задачи, философия, структура, о
+            <li> .TalksList-module-scss-module__E7umya__talksList__item :: Смотреть записьУниверситетский курс Compiler Construction: задачи, философия, структура, о
+              <article> .TalksList-module-scss-module__E7umya__talksList__card TalkCard-module-scss-module__sDcySW_ :: Смотреть записьУниверситетский курс Compiler Construction: задачи, философия, структура, о
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Университетский курс Compiler Construction: задачи, философия, структура, опытЕвгений Зуев
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Зал 3Сложность -
+            <li> .TalksList-module-scss-module__E7umya__talksList__item :: Смотреть записьСемантика C++ изнутри компилятораЮрий МинаевPVS-StudioЗал 3Сложность -
+              <article> .TalksList-module-scss-module__E7umya__talksList__card TalkCard-module-scss-module__sDcySW_ :: Смотреть записьСемантика C++ изнутри компилятораЮрий МинаевPVS-StudioЗал 3Сложность -
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Семантика C++ изнутри компилятораЮрий МинаевPVS-Studio
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Зал 3Сложность -
+            <li> .TalksList-module-scss-module__E7umya__talksList__item :: Смотреть записьКак компиляторы на основе LLVM моделируют неопределенное поведение и извлек
+              <article> .TalksList-module-scss-module__E7umya__talksList__card TalkCard-module-scss-module__sDcySW_ :: Смотреть записьКак компиляторы на основе LLVM моделируют неопределенное поведение и извлек
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Как компиляторы на основе LLVM моделируют неопределенное поведение и извлекают из него пол
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Зал 2Сложность -
+            <li> .TalksList-module-scss-module__E7umya__talksList__item :: Смотреть записьКак улучшить сервис, не поменяв ни одной строки исходного кода, или Роль ML
+              <article> .TalksList-module-scss-module__E7umya__talksList__card TalkCard-module-scss-module__sDcySW_ :: Смотреть записьКак улучшить сервис, не поменяв ни одной строки исходного кода, или Роль ML
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Как улучшить сервис, не поменяв ни одной строки исходного кода, или Роль ML в компиляторах
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Зал 2Сложность -
+    <a> .LinkButton-module-scss-module__zbc7na__linkButton LinkButton-module-scss-module__zbc7na__l :: Расписание

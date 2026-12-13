@@ -1,0 +1,1199 @@
+{
+ "edition": "2020 Moscow",
+ "index_url": "https://cppconf.ru/archive/2020%20Moscow/talks/",
+ "candidates": [
+  "2020%20Moscow/talks/"
+ ],
+ "talks": [
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/favorites/",
+   "path": "/archive/2020%20Moscow/talks/favorites/",
+   "title": "Доклады",
+   "type": "",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "",
+   "speakers": [],
+   "materials": [],
+   "video_state": "",
+   "lang": "RU",
+   "site_has_recording": null
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10002397-understanding-c-coroutines-by-example/",
+   "path": "/archive/2020%20Moscow/talks/10002397-understanding-c-coroutines-by-example/",
+   "title": "Учимся готовить C++ корутины на практике",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#coroutines",
+    "#с++20"
+   ],
+   "description": "В С++20 появился мощный инструмент — корутины. Однако в данный момент в стандартной библиотеке C++ практически нет средств для удобной работы с корутинами «из коробки». Поэтому нужно научиться их готовить, чтобы использовать этот инструмент с пользой и эффективно. Этим мы и займёмся.\n\nРазберёмся, как использовать корутины с нуля для работы с асинхронными задачами.",
+   "speakers": [
+    {
+     "name": "Павел Новиков",
+     "company": "Align Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Карина Дорожкина",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4kVoTkxYBiVM9lPBZiG2HO/pavel-novikov-uchimsya-gotovit-c-korutiny-na-praktike-2020-06-28-18-49-49.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10002495-effective-continuous-fuzzing-c/",
+   "path": "/archive/2020%20Moscow/talks/10002495-effective-continuous-fuzzing-c/",
+   "title": "Effective continuous fuzzing — C++",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#fuzzing"
+   ],
+   "description": "Fuzzing or fuzz testing is an automated software testing technique that involves providing semi-random data as input to test programs. Fuzzing helps with security, stability, and performance. Integrating fuzz testing into the development workflow and CI is a great addition to code quality but also involves new challenges due to the special nature of fuzzing. We will share our experience of running continuous fuzzing for both open source and close-source C/C++/Golang and Rust projects (systems between theme). We will discuss challenges, possible solutions, and other best-practices in continuous fuzzing.",
+   "speakers": [
+    {
+     "name": "Evgeny Pats",
+     "company": "GitLab (Previously Fuzzit)",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Пирогов",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/3W2AfCw4whbINj4UbV8WsS/yevgeny-pats-effective-continuous-fuzzing-cpp-2019-12-24-15-02-40-1-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10002511-a-detailed-performance-analysis-of-a-simple-low-latency-trading-system/",
+   "path": "/archive/2020%20Moscow/talks/10002511-a-detailed-performance-analysis-of-a-simple-low-latency-trading-system/",
+   "title": "A detailed performance analysis of a simple low-latency trading system",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#hft",
+    "#microoptimization"
+   ],
+   "description": "Target audience: intermediate-to-expert. Purpose of the talk: High-Frequency Trading (HFT) and low-latency trading are a major preserve of C++.\n\nThe fact that it is amenable to extensive optimization, including micro-optimizations, has made it highly effective. Also, the impact of hardware and O/S upon such performance-critical systems are other major factors that C++ can build upon. The talk will cover, amongst other items: an analysis of some micro-optimization techniques with particular focus on the quirks in generated assembler due to different compiler versions. Exactly what is static branch-prediction, and how is it (ab)used? Followed by the \"curious case of the switch-statement\". All of these, and more, have been successfully implemented in a simple FIX-to-MIT/BIT trading system, for which the performance will be analyzed. Moreover, the impact of selected O/Ss upon performance will be discussed. Much has been written and speculated upon the mitigations for Spectre and Meltdown upon performance. Jason will present results that appear to contradict the currently-propounded beliefs of some major organizations.",
+   "speakers": [
+    {
+     "name": "Jason McGuiness",
+     "company": "Count-Zero Ltd",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/5FlAwyEazsbLQ61bwN8zx9/jason-mcguiness-a-detailed-performance-analysis-of-a-simple-low-latency-trading-system.-2020-06-24-14-30-58.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10002752-embedded-registers-interfaces-mocking-with-exeptions/",
+   "path": "/archive/2020%20Moscow/talks/10002752-embedded-registers-interfaces-mocking-with-exeptions/",
+   "title": "Имитация регистровых интерфейсов в embedded с помощью исключений",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#embedded",
+    "#hardware",
+    "#infrastructure",
+    "#mmu",
+    "#mocking",
+    "#testing"
+   ],
+   "description": "Концепция памяти в компьютере давно выходит далеко за рамки концепции набора микросхем динамической памяти, установленной в компьютере. Память давно воспринимается как некоторое адресуемое пространство, управлением которой занимается модуль управления памятью — MMU. Этот подход позволяет разграничить память физическую и память виртуальную, и это активно используется во всех операционных системах, использующих понятие процесса как единицы управления ресурсами.\n\nВ этом докладе Алексей не будет глубоко вдаваться в подробности того, как устроен MMU. Вместо этого он расскажет о некоторых необычных применениях методов защиты, реализованных в MMU, а именно о способах имитации взаимодействия аппаратного обеспечения с центральным процессором через регистровые файлы.\n\nВ докладе будут охвачены операционные системы Windows и Linux, и различные архитектуры.\n\nДоклад будет интересен в первую очередь разработчикам встраиваемого (Embedded) программного обеспечения, однако техники, описанные в докладе, будут полезны и разработчикам для «больших» компьютеров.",
+   "speakers": [
+    {
+     "name": "Алексей Ткаченко",
+     "company": "Пеленг",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Зайцев",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4M5BMD1XQCeliBJ8xCQRna/aleksey-tkachenko-imitatsiya-registrovykh-interfeysov-v-embedded-s-pomoshchyu-isklyucheniy-2020-06-28-13-40-32.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10002871-c-stl-best-and-worst-performance-features-and-how-to-learn-from-them/",
+   "path": "/archive/2020%20Moscow/talks/10002871-c-stl-best-and-worst-performance-features-and-how-to-learn-from-them/",
+   "title": "C++ STL best and worst performance features and how to learn from them",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#performance"
+   ],
+   "description": "We are going to discuss the cases when C++ STL is fast and not enough — due to some standard reasons or compiler optimizations. We will consider algorithms, containers, strings, triviality of types, memory management, atomics among all popular STLs (libcxx, libstdcxx, Microsoft STL, EASTL). We will see what are the best practices, where the violation of \"you don't pay for what you don't use\" takes place, where the compilers cannot optimize code due to fundamental reasons or where they overthink themselves.\n\nThis talk will be useful to all kinds of developers to know and learn some bad and good performance techniques from STL.",
+   "speakers": [
+    {
+     "name": "Danila Kutenin",
+     "company": "Google",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Евгений Горбачев",
+     "company": "EPAM",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/7gIeNhluN01z7UI5jBJiGk/danila-kutenin-c-stl-best-and-worst-performance-features-and-how-to-learn-from-them-2020-06-30-17-59-56.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10002897-rethinking-the-way-we-do-templates-in-c/",
+   "path": "/archive/2020%20Moscow/talks/10002897-rethinking-the-way-we-do-templates-in-c/",
+   "title": "Rethinking the way we do templates in C++",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#c++20",
+    "#concepts",
+    "#libraries",
+    "#metaprogramming",
+    "#nttp",
+    "#templates"
+   ],
+   "description": "Template metaprogramming is hard. In case it is hard only for the library implementer then it is not that bad. The problem arises when it also affects the users of this library.\n\nThis talk is summarizing speaker's experience and thoughts gathered during the implementation of the Physical Units Library for C++. The way we do template metaprogramming now results with inscrutable compile-time errors and really long type names observed while debugging our code. That is mostly caused by aliasing class template specializations of non-trivial metaprogramming interface designs. Compilation times of such code also leave a lot of room for improvement, and the practices we chose to use in the Standard Library are often suboptimal. Taking into account the Rule of Chiel while designing templated code makes a huge difference in the compile times. This talk presents a few simple examples (including the practices from the C++ Standard Library) of achieving the same goal in different ways and provides benchmark results of time needed to compile such source code.",
+   "speakers": [
+    {
+     "name": "Mateusz Pusz",
+     "company": "EPAM Systems",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Евгений Горбачев",
+     "company": "EPAM",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/1LT9hvWBHUN5TTww2oIhfn/rethinking-the-way-we-do-templates-in-c-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10002991-teaching-linear-algebra-to-c/",
+   "path": "/archive/2020%20Moscow/talks/10002991-teaching-linear-algebra-to-c/",
+   "title": "Teaching linear algebra to C++",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#futureofcpp"
+   ],
+   "description": "A set of linear algebra classes and functions will shortly be entering the standard. In this talk one of the proposal co-authors will fully describe the operation of these new features and describe how to customize the objects for particular domains. This talk will be suitable for all skill levels, although knowledge of the linear algebra domain will be required to fully appreciate the material. At the end of the talk the audience should be comfortable using and optimizing the linear algebra objects.",
+   "speakers": [
+    {
+     "name": "Guy Davidson",
+     "company": "Creative Assembly",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Пирогов",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/3A23MG6b4idmSY2HgWG4Rv/teaching-linear-algebra-to-c-c-russia-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003124-for-your-in-format-ion/",
+   "path": "/archive/2020%20Moscow/talks/10003124-for-your-in-format-ion/",
+   "title": "For your in<format>ion",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#futureofcpp"
+   ],
+   "description": "In this talk Victor will give a comprehensive overview of the the {fmt} library and the C++20 formatting library based on it. He will present a series of examples illustrating all major features (depending on the available time) such as:\n\nThe target audience is C++ developers interested in text processing, formatted I/O and new C++20 features. The main takeaway for the audience is understanding the powerful and efficient formatting facilities available in the modern C++ via open-source libraries such as {fmt} and soon in the standard libraries.",
+   "speakers": [
+    {
+     "name": "Victor Zverovich",
+     "company": "Facebook",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003151-burning-silicon-speed-for-transcoding-in-c-23/",
+   "path": "/archive/2020%20Moscow/talks/10003151-burning-silicon-speed-for-transcoding-in-c-23/",
+   "title": "Burning Silicon: Speed for transcoding in C++23",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#performance"
+   ],
+   "description": "Text handling in the C and C++ Standards is a tale of legacy encodings and a demonstration of decisions made that work at the moment doesn't scale up to the needs of tomorrow. With Unicode on the horizon, C++20 prepared fundamental changes such as char8_t and polishing things to make it easier to catch bad conversions and logical program errors when working with encoded text. Still, the landscape has poor support for transcoding from one encoding to the other, let alone talking about higher-level algorithms without pulling in heavyweight dependencies whose age shows in terms of design and usability.\n\nWe can do better.\n\nThis talk explores the fundamentals of a new design for text handling in C++ that abstracts away encoding and lets a user work with units of data meaningful to their application. It will dive into some of the tenants of text encoding, the flexibility of its error handling mechanism, and a few ways that the API enables uncompromising speed.",
+   "speakers": [
+    {
+     "name": "JeanHeyd Meneide",
+     "company": "Shepherd's Oasis",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Тимур Думлер",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003283-fuzzy-testing-for-bright-programmers/",
+   "path": "/archive/2020%20Moscow/talks/10003283-fuzzy-testing-for-bright-programmers/",
+   "title": "Нечёткое тестирование для чётких программистов",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#fuzzing",
+    "#testing"
+   ],
+   "description": "Случайное тестирование, фаззинг и тестирование свойств. Что каждый из них даёт и как применяется. Примеры кода на C++, Haskell и других языках. Применение в KasperskyOS и из личного опыта. Всё это и многое другое ждет вас в этом докладе.",
+   "speakers": [
+    {
+     "name": "Юрий Сыровецкий",
+     "company": "Яндекс",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Боргардт",
+     "company": "ВКонтакте",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003302-present-and-future-of-copy-elision/",
+   "path": "/archive/2020%20Moscow/talks/10003302-present-and-future-of-copy-elision/",
+   "title": "Настоящее и будущее copy elision",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#proposals"
+   ],
+   "description": "Copy elision — важная и неотъемлемая языковая оптимизация, которая позволяет нам избавляться от лишних копирований и перемещений, что благоприятно сказывается на производительности приложений. Ни один разработчик не представляет себе компилятор, который не умеет NRVO. Но насколько copy elision действительно избавляет нас от лишних конструирований копий объектов? В каких случаях он способен это делать, а в каких нет, и почему? А можно ли что-то сделать, чтобы его улучшить, и как это улучшение повлияет на производительность наших программ и на написание кода?\n\nДанный доклад является ответом на все эти вопросы и не только. Спикеры расскажут о новом предложении в Стандарт — ultimate copy elision, и покажут, как он улучшит жизнь разработчиков на C++!",
+   "speakers": [
+    {
+     "name": "Роман Русяев",
+     "company": "Samsung",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Антон Полухин",
+     "company": "Яндекс.Такси",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Бычук",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/2eGPH36FWGYOPN2dgTom47/roman-rusyayev-anton-polukhin-nastoyashcheye-i-budushcheye-copy-elision-2020-06-28-15-51-59.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003345-std-to-string-faster-than-light/",
+   "path": "/archive/2020%20Moscow/talks/10003345-std-to-string-faster-than-light/",
+   "title": "std::to_string faster than light",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#algorithms",
+    "#performance"
+   ],
+   "description": "Доклад — рассказ про историю одного PR в libc++ LLVM.\n\nОдна скромная попытка ускорить std::to_string для целых в стандартной библиотеке выросла в целое исследование с разбором требований и реализаций различных способов форматирования чисел в С++.\n\nРазберём начальную реализацию std::to_string, какими способами можно её улучшить.\n\nРассмотрим три последовательных итерации по ускорению std::to_string: оптимизация аллокаций, переход от sprintf к наивному алгоритму делениями и std::to_chars.\n\nЗапрофилируем каждый из вариантов, объясним результаты и посмотрим, какие трюки используются для быстрого форматирования чисел.",
+   "speakers": [
+    {
+     "name": "Иван Афанасьев",
+     "company": "Align Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Тимур Сафин",
+     "company": "Tarantool Core Team",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/40Ze5OoEOpGrfParOcbVXF/ivan-afanasyev-stdto-string-faster-than-light-2020-06-27-17-37-45.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003346-type-loopholes-in-c-standard-level-bug/",
+   "path": "/archive/2020%20Moscow/talks/10003346-type-loopholes-in-c-standard-level-bug/",
+   "title": "Type loopholes in C++: Убербаг уровня стандарта",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#metaprogramming"
+   ],
+   "description": "В докладе подробно рассмотрим механизмы добавления и изменения глобального состояния на этапе компиляции, а также ознакомимся с примерами практического применения этих техник. Реализуем получение списка типов агрегата, имплементируем constexpr-счётчик и другие фичи, которые невозможно реализовать без этой лазейки. Доклад предназначен для слушателей, знакомых с шаблонами и основами метапрограммирования.",
+   "speakers": [
+    {
+     "name": "Антон Квятковский",
+     "company": "DINS",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Бычук",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/6DFcIb9rw7tQSVYtXPkQX8/anton-kvyatkovskiy-type-loopholes-in-c-uberbag-urovnya-standarta-2020-02-19-13-12-05.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003380-addresssanitizer-anatomy/",
+   "path": "/archive/2020%20Moscow/talks/10003380-addresssanitizer-anatomy/",
+   "title": "Анатомия AddressSanitizer",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#sanitizer",
+    "#tooling"
+   ],
+   "description": "Что такое санитайзеры и как устроен AddressSanitizer? В докладе рассмотрим основные механизмы, используемые ASan для выявления ошибок доступа к памяти. Заглянем в компилятор (clang и gcc), посмотрим, как меняется генерация кода при включении опции fsanitize=address, и к чему это может привести. Посмотрим на рантайм библиотеку ASan и как она взаимодействует со сгенерированным кодом. Рассмотрим примеры, где ASan может ошибиться. Ну и наконец, разберемся, как ASan генерирует отчеты о ошибках, какие при этом могут возникнут проблемы и как их решить.\n\nЦель доклада — сделать так, чтобы для слушателей в работе AddressSanitizer не осталось магии. После доклада люди смогут лучше ориентироваться в том, что выдает ASan, поймут границы его возможностей. Аудитория также получит несколько советов по решению проблем, которые могут возникать на практике при внедрении ASan в проект.",
+   "speakers": [
+    {
+     "name": "Алексей Веселовский",
+     "company": "Align Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Тимур Сафин",
+     "company": "Tarantool Core Team",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4z8wjQWHYwzdx2Gub7LGkZ/aleksey-veselovskiy-anatomiya-addresssanitizer-2020-06-30-14-12-27.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003398-diy-homemade-thread-pool/",
+   "path": "/archive/2020%20Moscow/talks/10003398-diy-homemade-thread-pool/",
+   "title": "DIY: Thread pool своими руками",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#multithreading"
+   ],
+   "description": "В стандартной библиотеке C++ до сих пор нет своего тредпула и не всегда удобно добавлять в проект большие зависимости, как Boost, TBB или Qt, только для возможности асинхронного запуска задач. Этот доклад посвящен созданию своего тредпула шаг за шагом с C++17 в качестве единственной зависимости.\n\nВ рамках доклада мы увидим, как легко построить свой небольшой тредпул с неплохой скоростью работы и богатым функционалом. Мы прогоним его через бенчмарки и добавим оптимизации на базе их результатов. Также мы затронем вопросы создания одновременно легкого и гибкого публичного интерфейса для работы с этим тредпулом.\n\nДоклад основан на библиотеке Asynqro.",
+   "speakers": [
+    {
+     "name": "Денис Кормалев",
+     "company": "Amazon Robotics",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Боргардт",
+     "company": "ВКонтакте",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/1bAuycMfm9WNUqwTopDmEX/denis-kormalev-diy-thread-pool-svoimi-rukami-2020-06-28-21-57-15.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003472-reflection-of-the-present-and-the-future/",
+   "path": "/archive/2020%20Moscow/talks/10003472-reflection-of-the-present-and-the-future/",
+   "title": "Рефлексия настоящего и будущего",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#futureofcpp"
+   ],
+   "description": "Для многих разработчиков реализация сериализации — боль. Избежать эту боль можно дождавшись принятия рефлексии в стандарт C++, но это долгий процесс. Популяризуя тему рефлексии, мы можем придать небольшое ускорение этому процессу, привлечь людей, способных указать на недостатки или внести свои предложения.\n\nПо ходу доклада мы познакомимся со синтаксическими конструкциями из предложения в стандарт C++ P1717 и с его реализацией (форком clang'а). Практически весь демонстрируемый код можно будет собрать на этом форке. Знакомство будет происходить через реализацию серии релевантных задач: сериализация агрегатов, сериализация JSON, сериализация protobuf (избавляемся от proto-компилятора с сохранением API, используя метакласс). Благодаря такому выбору задач, мы сможем увидеть четкую грань между статической и динамической рефлексией, а также границы применимости этой технологии.",
+   "speakers": [
+    {
+     "name": "Руслан Манаев",
+     "company": "Яндекс",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Зайцев",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/1p0U3coHJ7jTU8pmoPz8jk/ruslan-manayev-refleksiya-nastoyashchego-i-budushchego-2020-02-18-23-54-22-1-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003546-introducing-large-scale-c-volume-i-process-and-architecture/",
+   "path": "/archive/2020%20Moscow/talks/10003546-introducing-large-scale-c-volume-i-process-and-architecture/",
+   "title": "Introducing large-scale C++, volume I: Process and architecture",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#practices"
+   ],
+   "description": "Writing reliable and maintainable C++ software is hard. Designing such software at scale adds a new set of challenges. Creating large-scale systems requires a practical understanding of logical design — beyond the theoretical concepts addressed in most popular texts. To be successful on an enterprise scale, developers must also address physical design, a dimension of software engineering that may be unfamiliar even to expert developers.\n\nMore than two decades in the making, large-scale C++, volume I: Process and architecture, is finally here! Drawing on his over 30 years of hands-on experience building massive, mission-critical enterprise systems, John Lakos — using never-before-seen excerpts from this glisteningly new volume — elucidates the essential value of (and several techniques needed for) creating and growing hierarchical reusable software, a.k.a. Software Capital, as the foundation for developing C++ software at virtually unbounded scale.",
+   "speakers": [
+    {
+     "name": "John Lakos",
+     "company": "Bloomberg LP",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Анастасия Казакова",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003547-applying-the-hourglass-principle-in-library-design/",
+   "path": "/archive/2020%20Moscow/talks/10003547-applying-the-hourglass-principle-in-library-design/",
+   "title": "Applying the \"hourglass\" principle in library design",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#design",
+    "#practices"
+   ],
+   "description": "Sergey will introduce an approach to designing libraries using the \"Hourglass Principle.” It applies when a thin C layer is introduced between a rich interface in C++ (or another programming language) and a rich implementation in C++. This is not merely a decoupling between the public API and the private implementation, but a way of guaranteeing ABI compatibility between different compilers and compiler versions, as well as between various versions of the library.\n\nSpeaker will explain how adhering to the principle allows for better compatibility on multiple platforms. He will also demonstrate how to implement the principle in a type-safe manner and provide guidelines for adapting common software design practices to the hourglass.",
+   "speakers": [
+    {
+     "name": "Sergey Nepomnyachiy",
+     "company": "Bloomberg L.P.",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Олег Чирухин",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/5XHV8ufLBJKSXKkZcEmQCs/hourglass-moscow-final.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003650-how-to-build-portable-binaries-for-linux/",
+   "path": "/archive/2020%20Moscow/talks/10003650-how-to-build-portable-binaries-for-linux/",
+   "title": "Как собирать переносимые бинарники для Linux",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#linux"
+   ],
+   "description": "Софт под Linux часто распространяется собранным под конкретную версию конкретной системы. Потому что под другими системами тот же бинарник не запустится. Другой пример: вы собрали программу на своей машине, делаете SCP на сервер, но на сервере он не запускается.\n\nКак решить эту проблему? Есть множество альтернативных способов и каждый из них содержит свои уникальные грабли.\n\nС чем связаны эти проблемы? Хотя лишь малая часть проблем связана именно с C++, доклад будет интересен для C++ разработчиков. Наконец, мы сделаем так, чтобы всё работало, даже для больших проектов с кучей зависимостей.",
+   "speakers": [
+    {
+     "name": "Алексей Миловидов",
+     "company": "ClickHouse Inc.",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Боргардт",
+     "company": "ВКонтакте",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003651-three-etudes-on-bufferisation/",
+   "path": "/archive/2020%20Moscow/talks/10003651-three-etudes-on-bufferisation/",
+   "title": "Три этюда о буферизации",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#asynchronous",
+    "#buffering",
+    "#patterns",
+    "#templates",
+    "#traits"
+   ],
+   "description": "Рассматриваются три задачи, подсказанные автору практикой, и достаточно общие, чтобы ценность представляли универсальные решения. Это буфер между источником и обработчиком сообщений, буфер для синхронизации данных между одним источником и многими потребителями, и буфер запросов, ожидающих исполнения. Все три задачи допускают элементарное решение в контексте конкретного приложения, интересные и сложные аспекты начинаются именно с попытки дать универсальное решение, допускающее настройку на широкий круг возможных применений. Демонстрируется метод отделения того, что составляет инвариантную суть задачи, от того, что отражает специфику частных случаев. Попутно показано применение таких средств, как классы свойств, совершенная передача, семантика перемещения, атомарные операции.",
+   "speakers": [
+    {
+     "name": "Вадим Винник",
+     "company": "N-able Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Зайцев",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/aRT4XDcFjkJpJkreNM36L/vadim-vinnik-tri-etyuda-o-buferizatsii-2020-06-29-10-21-46.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003734-how-to-declare-a-constant-in-c/",
+   "path": "/archive/2020%20Moscow/talks/10003734-how-to-declare-a-constant-in-c/",
+   "title": "Как объявить константу в С++?",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#languages"
+   ],
+   "description": "С++ прекрасен тем, что простейшие вещи в нём могут быть чрезвычайно запутанны и сложны. Казалось бы, что может быть проще, чем объявить константу?\n\nДостаточно лишь выбрать подходящий нам linkage и storage duration, определиться с видимостью константы и тем, в каких единицах трансляции она будет представлена. Выбрать наиболее удобный способ определения: глобальная переменная, локальная переменная, статическое поле класса. Указать подходящую комбинацию спецификаторов static, inline и constexpr. Ещё может быть стоит сделать переменную шаблоном или ссылкой. А если речь идёт о строке, надо бы ещё не прогадать с типом: const char*, char[], std::string, std::string_view.\n\nЕсли для вас все эти шаги очевидны — поздравляем! Это впечатляет. Если же вам, как и Михаилу, этот зоопарк немного взрывает мозг, то давайте вместе в этом разберёмся.\n\nДоклад предполагает понимание концепций linkage и storage duration, объявления и определения, спецификаторов static, inline и constexpr и их комбинаций. Весь этот материал раскрыт в предыдущем докладе Михаила \"Спецификаторы, квалификаторы и шаблоны\" на C++ Russia Piter 2019.",
+   "speakers": [
+    {
+     "name": "Михаил Матросов",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Зайцев",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003798-thread-local-in-c-as-it-is/",
+   "path": "/archive/2020%20Moscow/talks/10003798-thread-local-in-c-as-it-is/",
+   "title": "Thread Local в C++ как он есть",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#implementation",
+    "#threads"
+   ],
+   "description": "Доклад посвящен такой уже вроде бы устоявшейся фиче C++ как thread_local. Несмотря на то, что стандартизована она еще в C++11, мало кто понимает, что за машинерия за этим стоит. Как и в каких случаях мы получаем этот функционал бесплатно, а когда в ход идет тяжелая артиллерия. Доклад рассматривает имплементацию в Linux как платформы с самой полной поддержкой этой фичи языка. И к тому же продолжающая ее развивать для получения максимального перформанса.\n\nВ докладе будут рассмотрены:\n\nЦелевая аудитория: более опытные программисты с минимальными знаниями ассемблера x86. Из доклада аудитория почерпнет знания о том, какое реальное время жизни их thread_local-объектов. В каких случаях можно безболезненно пользоваться этой фичей, а в каких случаях можно потерять перформанс при использовании thread_local. И каким образом можно обойти эти проблемы.",
+   "speakers": [
+    {
+     "name": "Евгений Ерохин",
+     "company": "Huawei",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Игорь Садченко",
+     "company": "Wargaming",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/58WJNk5SJAjR95b0bIoXtL/thread-local-c-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003804-how-to-update-the-compiler-and-keep-sane/",
+   "path": "/archive/2020%20Moscow/talks/10003804-how-to-update-the-compiler-and-keep-sane/",
+   "title": "Как обновить компилятор и не тронуться",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#infrastructure"
+   ],
+   "description": "Спойлер: никак. Возьмите следующую версию компилятора или включите опцию со следующим стандартом, и узнаете много нового про свой код. Во-первых, он не скомпилируется. Во-вторых, не слинкуется. В третьих, будет работать по-другому. Если вообще будет.\n\nЕлена расскажет, с чем придется столкнуться при обновлении компилятора на примере gcc, и как сделать этот процесс менее болезненным.",
+   "speakers": [
+    {
+     "name": "Елена Степанова",
+     "company": "Nokia",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Роман Русяев",
+     "company": "Samsung",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/25FsdtwzsNyx9B272ph43b/yelena-stepanova-kak-obnovit-kompilyator-i-ne-tronutsya-2020-06-28-13-11-45.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003831-applying-sanitizers-to-whole-linux-distribution/",
+   "path": "/archive/2020%20Moscow/talks/10003831-applying-sanitizers-to-whole-linux-distribution/",
+   "title": "Применение санитайзеров для полного дистрибутива Linux",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#asan",
+    "#linux",
+    "#sanitizer",
+    "#ubsan"
+   ],
+   "description": "Программы на C/C++ часто страдают от ошибок повреждения памяти. Семейство санитайзеров — чрезвычайно быстрые инструменты времени выполнения с хорошим охватом различных типов ошибок.\n\nВ докладе пойдет речь об опыте интеграции технологии ASan в крупномасштабные программные продукты от команды, занимавшейся развитием санитайзеров для GNU GCC и внедрением в различные команды с последующей поддержкой.",
+   "speakers": [
+    {
+     "name": "Михаил Кашкаров",
+     "company": "Samsung R&D Russia",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Боргардт",
+     "company": "ВКонтакте",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4WmfTERATQkwId8h4jw8Ww/mikhail-kashkarov-primeneniye-sanitayzerov-dlya-polnogo-distributiva-linux-2020-06-29-12-04-25.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10003837-c-ecosystem-the-renaissance-edition/",
+   "path": "/archive/2020%20Moscow/talks/10003837-c-ecosystem-the-renaissance-edition/",
+   "title": "Экосистема языка C++, новое пришествие",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#ecosystem",
+    "#standards",
+    "#tooling"
+   ],
+   "description": "Экосистема языка C++ уникальна. За долгие годы своего существования язык С++ послужил многим известным проектам, на нем написаны тонны легаси-кода, а новые версии языка четко следуют правилу обратной совместимости, но при этом язык ничуть не отстает в развитии от своих более молодых «соперников» и активно адаптирует новые практики и подходы. Многим разработчикам в таких условиях тяжело угнаться за нововведениями и они предпочитают более консервативный путь. По многим современным исследованиям, большинство разработчиков на C++ используют стандарт C++11. Изменится ли что-то в год, когда комитет по стандартизации подпишет самый ожидаемый и революционный стандарт со времен C++11?\n\nВ экосистеме C++ сосуществуют сразу несколько фреймворков для юнит-тестирования, но при этом многие разработчики предпочитают их избегать вовсе, как и выделенных инструментов для анализа кода. А еще они не кидают исключения и управляют зависимостями вручную. При этом среди топовых областей использования языка C++ есть как те, где присутствуют специфические ограничения на используемое подмножество языка, так и те, где разработчики наоборот активно изобретают (нет, не велосипед) интересные обходные пути для тех необходимых возможностей, которые в язык до сих пор не попали.\n\nВ этом докладе мы посмотрим на результаты самых свежих независимых исследований по экосистеме C++, узнаем, сколько же в мире профессиональных C++ разработчиков, какие стандарты и инструменты они используют, как адаптируют новые возможности языка. Попытаемся найти во всем этом логику и посмотреть на язык глазами разработчиков топовых областей применения C++.",
+   "speakers": [
+    {
+     "name": "Анастасия Казакова",
+     "company": "JetBrains",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Веселовский",
+     "company": "Align Technology",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004166-interview-and-q-a-with-herb-sutter/",
+   "path": "/archive/2020%20Moscow/talks/10004166-interview-and-q-a-with-herb-sutter/",
+   "title": "Interview and Q&A with Herb Sutter",
+   "type": "Интервью",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "This is a live Q&A session where Herb will answer as many of your questions as possible in the hour.",
+   "speakers": [
+    {
+     "name": "Herb Sutter",
+     "company": "Microsoft",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Анастасия Казакова",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004168-panel-session-learning-c/",
+   "path": "/archive/2020%20Moscow/talks/10004168-panel-session-learning-c/",
+   "title": "Дискуссия: Обучение C++",
+   "type": "Круглый стол",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Эксперты: Егор Суворов, Дмитрий Шебордаев, Павел Тылецкий, Вадим Винник.\n\nВместе с приглашенными экспертами обсудим вопросы обучения языку С++.",
+   "speakers": [
+    {
+     "name": "C++ Russia team",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Егор Суворов",
+     "company": "НИУ ВШЭ — Санкт-Петербург",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Павел Тылецкий",
+     "company": "SolarWinds",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Дмитрий Шебордаев",
+     "company": "Ivi",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Вадим Винник",
+     "company": "N-able Technology",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Илья Шишков",
+     "company": "Яндекс",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004169-interview-and-q-a-with-bjarne-stroustrup/",
+   "path": "/archive/2020%20Moscow/talks/10004169-interview-and-q-a-with-bjarne-stroustrup/",
+   "title": "Interview and Q&A with Bjarne Stroustrup",
+   "type": "Интервью",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "This is a live Q&A session where Bjarne will answer as many of your questions as possible in the hour.",
+   "speakers": [
+    {
+     "name": "Bjarne Stroustrup",
+     "company": "Morgan Stanley",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004235-like-in-haskell-final-tagless-and-edsl-on-concepts/",
+   "path": "/archive/2020%20Moscow/talks/10004235-like-in-haskell-final-tagless-and-edsl-on-concepts/",
+   "title": "Как в Haskell: Final Tagless и eDSL на концептах",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#concepts",
+    "#dsl",
+    "#fp"
+   ],
+   "description": "Вместе с С++20 пришла новая языковая функциональность — концепты. И хотя создатели открещиваются от того, что концепты это аналог классов типов, тем не менее некоторые иерархии концептов уж очень похожи на таковые в Haskell. Концепты — инструмент новый, и практики его использования еще предстоит выработать. Ожидается, что концепты изменят сам стиль разработки на С++, что подтверждается практикой использования классов типов в Haskell. Но что еще можно сделать с помощью концептов, какие идеи стоит рассмотреть?\n\nВ этом докладе мы будем имплементировать дизайн-подход из Haskell, известный как Final Tagless. Мы рассмотрим, что это такое, и как можно выразить Final Tagless с помощью концептов. Мы построим простой eDSL на FT и обсудим его свойства.",
+   "speakers": [
+    {
+     "name": "Александр Гранин",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Олег Чирухин",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/7i1sQDPWeag4GxSwflULCN/aleksandr-granin-kak-v-haskell-final-tagless-i-edsl-na-kontseptakh-2020-06-28-11-46-56.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004475/",
+   "path": "/archive/2020%20Moscow/talks/10004475/",
+   "title": "Генерация С++ кода из метаописания в игровой разработке",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#interview",
+    "#partner",
+    "#wargaming"
+   ],
+   "description": "Особенности использования С++ в геймдеве на примере UE4. Другие примеры использования генерации кода в игровой индустрии — в MMO-проектах. Какие задачи в комплексе решаются в Wargaming Nexus. Результаты и выводы.",
+   "speakers": [
+    {
+     "name": "Евгений Строков",
+     "company": "Wargaming",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004476-ecs-ui/",
+   "path": "/archive/2020%20Moscow/talks/10004476-ecs-ui/",
+   "title": "ECS в UI — правда или вымысел?",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#partner",
+    "#techtalk",
+    "#wargaming"
+   ],
+   "description": "Разработка пользовательского интерфейса с использованием архитектуры ECS (Entity-Component-System) вместо традиционного наследования. В своем докладе Евгений подробно остановится на том, какие принципы создания фреймворков для UI используются сегодня в мире, а также расскажет, как можно подружить ECS и UI, и какие плюсы и минусы от этого можно получить в итоге.",
+   "speakers": [
+    {
+     "name": "Евгений Захаров",
+     "company": "Wargaming",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004550-pvs-studio/",
+   "path": "/archive/2020%20Moscow/talks/10004550-pvs-studio/",
+   "title": "Примеры интересных багов, обнаруженных с помощью PVS-Studio",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#partner",
+    "#pvs",
+    "#techtalk"
+   ],
+   "description": "Обзор различных багов, которые были найдены разработчиками PVS-Studio во время проверки различных открытых проектов. Статические анализаторы способны находить проблемы различных типов, поэтому им всегда есть чем удивить.",
+   "speakers": [
+    {
+     "name": "Максим Звягинцев",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004551-pvs-studio-compiler-explorer/",
+   "path": "/archive/2020%20Moscow/talks/10004551-pvs-studio-compiler-explorer/",
+   "title": "Онлайн-использование PVS-Studio с помощью Compiler Explorer",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#partner",
+    "#pvs",
+    "#techtalk"
+   ],
+   "description": "Compiler Explorer — интерактивный онлайн-компилятор, позволяющий скомпилировать код на языках C и C++ (и не только) и просматривать ассемблерный вывод прямо на сайте godbolt.org. С недавних пор в Compiler Explorer появилась возможность производить статический анализ C и C++ кода с помощью PVS-Studio, и теперь вы можете искать ошибки, просто скопировав ваш код на сайт. Мастер-класс будет посвящён новым возможностям, которые появились на сайте вместе с PVS-Studio.",
+   "speakers": [
+    {
+     "name": "Георгий Грибков",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004644-2020/",
+   "path": "/archive/2020%20Moscow/talks/10004644-2020/",
+   "title": "Статический анализ кода в 2020 году",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#interview",
+    "#partner",
+    "#pvs"
+   ],
+   "description": "Андрей расскажет про статический анализатор кода от PVS-Studio, качество кода, про развитие C++, шаблонные ошибки и команду PVS-Studio.",
+   "speakers": [
+    {
+     "name": "Андрей Карпов",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004646-c/",
+   "path": "/archive/2020%20Moscow/talks/10004646-c/",
+   "title": "C++: Темная сторона",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#partner",
+    "#techtalk"
+   ],
+   "description": "Сергей и Евгений расскажут, как в ЛК организован сбор дампов памяти, диагностирующих критичные ошибки. В частности, как в С++’ном коде реализовали перехват любых нештатных ситуаций, какие при этом возникли проблемы и как мы их решили. А затем на примерах рассмотрят анализ пары интересных дампов, связанных с современными фичами С++ (noexcept, корутины).",
+   "speakers": [
+    {
+     "name": "Сергей Козлов",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Евгений Алексеев",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Moscow/talks/10004647-kasperskyos/",
+   "path": "/archive/2020%20Moscow/talks/10004647-kasperskyos/",
+   "title": "Поговорим про KasperskyOS",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#interview",
+    "#kaspersky",
+    "#partner"
+   ],
+   "description": "Вячеслав расскажет про то, что такое KasperskyOS и зачем ее делают. Также вы узнаете про инструменты повышения безопасности и понятие Secure by Design.",
+   "speakers": [
+    {
+     "name": "Вячеслав Борилин",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  }
+ ]
+}

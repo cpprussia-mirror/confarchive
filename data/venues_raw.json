@@ -1,0 +1,103 @@
+{
+ "2019": [
+  {
+   "city": "Москва",
+   "title": "Конгресс-парк гостиницы «Рэдиссон Ройал Москва»",
+   "address": "Кутузовский просп., 2/1, стр. 1",
+   "geolocationLink": null
+  },
+  {
+   "city": "Moscow",
+   "title": "Congress Park at the Radisson Royal Hotel Moscow",
+   "address": "Kutuzovsky Prospect 2/1 Building 1",
+   "geolocationLink": null
+  }
+ ],
+ "2019 Piter": [
+  {
+   "city": "Санкт-Петербург",
+   "title": "Гостиница «Park Inn by Radisson Пулковская»",
+   "address": "пл. Победы, 1",
+   "geolocationLink": null
+  },
+  {
+   "city": "Saint Petersburg",
+   "title": "Park Inn by Radisson Pulkovskaya",
+   "address": "Pobedy Square 1",
+   "geolocationLink": null
+  }
+ ],
+ "2020 Moscow": [],
+ "2020 Piter": [],
+ "2021": [],
+ "2022": [
+  {
+   "city": "Санкт-Петербург",
+   "title": "Cosmos Saint-Petersburg Pulkovskaya Hotel",
+   "address": "пл. Победы, 1",
+   "geolocationLink": "https://yandex.ru/maps/-/CDeamCLf"
+  },
+  {
+   "city": "Saint Petersburg",
+   "title": "Cosmos Saint-Petersburg Pulkovskaya Hotel",
+   "address": "Pobedy Square 1",
+   "geolocationLink": "https://yandex.ru/maps/-/CDeamCLf"
+  }
+ ],
+ "2023": [
+  {
+   "city": "Москва",
+   "title": "Красный Октябрь, Start Hub",
+   "address": "Берсеневская набережная д. 6, стр. 3",
+   "geolocationLink": null
+  },
+  {
+   "city": "Moscow",
+   "title": "Red October, Start Hub",
+   "address": "Bersenevskaya emb., 6, building 3",
+   "geolocationLink": null
+  }
+ ],
+ "2024": [
+  {
+   "city": "Москва",
+   "title": "Кластер «Ломоносов»",
+   "address": "Раменский бульвар, 1",
+   "geolocationLink": "https://yandex.com.ge/maps/-/CDFnrR5l"
+  },
+  {
+   "city": "Moscow",
+   "title": "\"Lomonosov\" Cluster",
+   "address": "Ramensky Boulevard, 1",
+   "geolocationLink": "https://yandex.com.ge/maps/-/CDFnrR5l"
+  }
+ ],
+ "2025": [
+  {
+   "city": "Москва",
+   "title": "МонАрх Москва Отель",
+   "address": "Ленинградский проспект, 31А, стр. 1",
+   "geolocationLink": "https://yandex.ru/maps/org/1077032067"
+  },
+  {
+   "city": "Moscow",
+   "title": "MonArch Moscow Hotel",
+   "address": "Leningradsky prospekt, 31А, building 1",
+   "geolocationLink": "https://yandex.ru/maps/org/1077032067"
+  }
+ ],
+ "2026": [
+  {
+   "city": "Москва",
+   "title": "Гостиница «Холидей Инн Москва Сокольники»",
+   "address": "Русаковская улица, 24",
+   "geolocationLink": "https://yandex.ru/maps/-/CLf-i26m"
+  },
+  {
+   "city": "Moscow",
+   "title": "Hotel «Holiday Inn Moscow Sokolniki»",
+   "address": "Rusakovskaya street, 24",
+   "geolocationLink": "https://yandex.ru/maps/-/CLf-i26m"
+  }
+ ]
+}

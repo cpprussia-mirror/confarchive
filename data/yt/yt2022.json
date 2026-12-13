@@ -1,0 +1,217 @@
+{
+ "playlistId": "PLZN9ZGiWZoZoNBjREyWqo3Etfc4JGnkMe",
+ "title": "C++ Russia 2022",
+ "count": 42,
+ "items": [
+  {
+   "videoId": "W6hEAx7blHc",
+   "title": "Открытие конференции C++ Russia 2022",
+   "duration": "20:02"
+  },
+  {
+   "videoId": "0bTdplAlGYg",
+   "title": "Петр Советов — Автоматизация программирования в СССР: обзор забытых теоретических результатов",
+   "duration": "1:06:20"
+  },
+  {
+   "videoId": "gO_bVvIN7HM",
+   "title": "Разговор в студии про C++ в ML",
+   "duration": "38:24"
+  },
+  {
+   "videoId": "P_OlqsohKyM",
+   "title": "Денис Легезо — Взгляд с обратной стороны: как смотрит на код реверсер",
+   "duration": "54:33"
+  },
+  {
+   "videoId": "RQfp-8DyxLQ",
+   "title": "Иван Макаров — Платформонезависимая библиотека публикации-подписки для встраиваемых систем",
+   "duration": "59:44"
+  },
+  {
+   "videoId": "Wmhui5GV8Z8",
+   "title": "Техническое интервью: Алгоритмическая секция",
+   "duration": "1:04:04"
+  },
+  {
+   "videoId": "iWTHRg2RWj8",
+   "title": "Алексей Кузнецов — Что происходит внутри браузера",
+   "duration": "56:29"
+  },
+  {
+   "videoId": "ZpDDmTOjme8",
+   "title": "Олег Лысый — Межмодульный анализ C++ проектов",
+   "duration": "1:00:10"
+  },
+  {
+   "videoId": "vM2cqgB7IAg",
+   "title": "Павел Новиков — Учимся готовить C++ корутины на практике, часть 2: генераторы",
+   "duration": "1:30:22"
+  },
+  {
+   "videoId": "KZleZ0-mtKU",
+   "title": "Владимир Иванов, Александр Поломодов — Техническое интервью, архитектурная секция",
+   "duration": "1:17:44"
+  },
+  {
+   "videoId": "QiafmeEuQcM",
+   "title": "Разговор об автопилотах",
+   "duration": "37:44"
+  },
+  {
+   "videoId": "9u1hRHc13bE",
+   "title": "Александр Боргардт — Запускаем почти произвольный код через WebAssembly на backend-end",
+   "duration": "1:01:59"
+  },
+  {
+   "videoId": "IyrTN9Th0K0",
+   "title": "Александр Еналдиев — (Core) библиотеки: идеи и примеры",
+   "duration": "1:01:12"
+  },
+  {
+   "videoId": "Vk1HvvWv2Jk",
+   "title": "Арсений Сапелкин — Экосистема вокруг ОС: какие инструменты нужны разработчику?",
+   "duration": "54:50"
+  },
+  {
+   "videoId": "nhMpRTjEwSA",
+   "title": "Александр Ганюхин — Reflection TS: будущее рефлексии в C++",
+   "duration": "1:03:20"
+  },
+  {
+   "videoId": "5L6kUADmWyw",
+   "title": "Вадим Винник — Декларативное метапрограммирование: обработка списков на этапе компиляции",
+   "duration": "1:00:24"
+  },
+  {
+   "videoId": "YLkHjHc4zB0",
+   "title": "Александр Жиров — Сырые безопасные указатели в Chromium. MiraclePtr",
+   "duration": "46:00"
+  },
+  {
+   "videoId": "GysevwgiH1o",
+   "title": "Алексей Веселовский — Go и мир системного программирования",
+   "duration": "1:03:15"
+  },
+  {
+   "videoId": "KedCUDZE9N4",
+   "title": "Максим Кита — Практики оптимизации производительности на примере ClickHouse",
+   "duration": "1:04:09"
+  },
+  {
+   "videoId": "JKMmtwZrUNA",
+   "title": "Подведение итогов online-части конференции",
+   "duration": "7:37"
+  },
+  {
+   "videoId": "0GLqJNyMG9g",
+   "title": "Разговор о C++ в мобильной разработке",
+   "duration": "53:20"
+  },
+  {
+   "videoId": "SZx930kAKCg",
+   "title": "Кристина Михайленко, Михаил Лукин — Доклад про декомпилятор GPGPU",
+   "duration": "47:00"
+  },
+  {
+   "videoId": "7l-vGhbllf0",
+   "title": "Сергей Козлов — Украшаем молоток: как автоматизировать разбор проблем в дебаггере",
+   "duration": "59:48"
+  },
+  {
+   "videoId": "hu7netBtS2U",
+   "title": "Сергей Талантов — Безопасный дизайн на С++",
+   "duration": "58:56"
+  },
+  {
+   "videoId": "dIY8wxysIuI",
+   "title": "Роман Проскуряков — Голый Rust",
+   "duration": "58:58"
+  },
+  {
+   "videoId": "zNbmFRaetTA",
+   "title": "Arno Schödl — A Practical Approach to Error Handling",
+   "duration": "55:32"
+  },
+  {
+   "videoId": "3o0pCww4fQw",
+   "title": "Sandor Dargo — Why Сlean Сode is not the Norm?",
+   "duration": "1:01:33"
+  },
+  {
+   "videoId": "5QtAFKgS938",
+   "title": "Антон Полухин — Монолит vs Микросервисы, и Как эффективно работать с последними в C++",
+   "duration": "57:34"
+  },
+  {
+   "videoId": "YyyPFT3m3sI",
+   "title": "Открытие офлайн-части конференций C++ Russia 2022 и Hydra 2022",
+   "duration": "12:07"
+  },
+  {
+   "videoId": "vmCTNhY5MF4",
+   "title": "Александр Коботов — Что следует помнить C++ разработчику об архитектуре процессора",
+   "duration": "54:25"
+  },
+  {
+   "videoId": "YJd6Ig4ihJ0",
+   "title": "Константин Владимиров — Память как концепция в гетерогенных системах",
+   "duration": "1:01:27"
+  },
+  {
+   "videoId": "QMVUWNYVJAM",
+   "title": "Константин Ушаков — Файловый и сетевой стек в Userland: почему их нужно использовать в 2022 году",
+   "duration": "59:54"
+  },
+  {
+   "videoId": "pGiQPEE7pvs",
+   "title": "Круглый стол. Concurrency",
+   "duration": "1:00:50"
+  },
+  {
+   "videoId": "esA4F0g6H-U",
+   "title": "Интервью с Антоном Полухиным",
+   "duration": "54:11"
+  },
+  {
+   "videoId": "gDe4kwPGNKI",
+   "title": "Интервью с Константином Владимировым",
+   "duration": "40:03"
+  },
+  {
+   "videoId": "taoYyUSGrng",
+   "title": "Сергей Якушкин — C++ компиляторы и оптимизация программ для процессорной архитектуры RISC-V",
+   "duration": "30:20"
+  },
+  {
+   "videoId": "pvDZ7m2XteI",
+   "title": "Роман Русяев — Type Sanitizer: способ обнаружения нарушений правил strict aliasing в C++",
+   "duration": "31:25"
+  },
+  {
+   "videoId": "tWj0ZdnBL2o",
+   "title": "Владислав Столяров (PVS-Studio) — Есть ли жизнь без RTTI, или Пишем свой dynamic_cast",
+   "duration": "12:59"
+  },
+  {
+   "videoId": "cWasY89Zfy4",
+   "title": "Павел Мацула — Разработка клиентского приложения на современном С++: пример VK Звонков",
+   "duration": "57:55"
+  },
+  {
+   "videoId": "49fnGQofxiA",
+   "title": "Р.Карху, М.Дзюба — Подбор оптимальных последовательностей оптимизационных проходов с помощью ML",
+   "duration": "37:48"
+  },
+  {
+   "videoId": "Gmm2Mxp_CnA",
+   "title": "Закрытие конференций C++ Russia 2022 и Hydra 2022",
+   "duration": "6:32"
+  },
+  {
+   "videoId": "T8gmr6XzZew",
+   "title": "Павел Косов — Использование машинного обучения для улучшения инлайнинга в LLVM",
+   "duration": "21:37"
+  }
+ ]
+}

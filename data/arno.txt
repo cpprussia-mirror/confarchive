@@ -1,0 +1,6 @@
+Конференция C++ Russia, Arno Schödl - From Iterators To Ranges — The Upcoming Evolution Of the Standard Library
+H: ARNO SCHÖDL, PH.DCo-Founder and Technical Director of think-cell Software GmbH, Berlin
+H: Platinum sponsor
+H: Gold sponsors
+H: Silver sponsors
+H: Community sponsors

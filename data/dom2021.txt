@@ -1,0 +1,58 @@
+<div> .TalkContent-module-scss-module__zCNnNW__talkContent TalkContent-module-scss-module__zCNnNW :: Авторизуйтесь для просмотра видеоВойтиДокладGetting the most out of GDBНа английском языке
+  <div> .TalkContent-module-scss-module__zCNnNW__talkContent__container :: Авторизуйтесь для просмотра видеоВойтиДокладGetting the most out of GDBНа английском языке
+    <div> .TalkContent-module-scss-module__zCNnNW__talkContent__states :: Авторизуйтесь для просмотра видеоВойти
+      <div> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: Авторизуйтесь для просмотра видеоВойти
+        <svg> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: 
+          <use> . :: 
+        <p> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: Авторизуйтесь для просмотра видео
+        <a> .TalkContentStatesNoAuthorization-module-scss-module__zoc3gG__talkContentStatesNoAuthorizat :: Войти
+    <div> .TalkContent-module-scss-module__zCNnNW__talkContent__header :: ДокладGetting the most out of GDBНа английском языкеENСложность -Добавить в сохраненное
+      <div> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo :: ДокладGetting the most out of GDBНа английском языкеENСложность -
+        <span> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo__type :: Доклад
+        <h1> .TalkContentInfo-module-scss-module__ydlJQG__talkContentInfo__heading Heading-module-scss-m :: Getting the most out of GDB
+        <div> .TalkInfo-module-scss-module__K_loja__talkInfo :: На английском языкеENСложность -
+          <span> .TalkInfo-module-scss-module__K_loja__talkInfo__item :: На английском языкеEN
+            <span> .TalkLanguage-module-scss-module__-Awfoq__talkLanguage__label :: На английском языке
+            <span> . :: EN
+          <span> .TalkInfo-module-scss-module__K_loja__talkInfo__item TalkComplexity-module-scss-module__69l :: Сложность -
+            <span> .TalkComplexity-module-scss-module__69lLSq__talkComplexity__label :: Сложность -
+            <img> .TalkComplexity-module-scss-module__69lLSq__talkComplexity__image :: 
+      <div> .TalkContentActions-module-scss-module__wphEeW__talkContentActions :: Добавить в сохраненное
+        <button> .TalkContentActions-module-scss-module__wphEeW__talkContentActions__favoritesButton Favorit :: Добавить в сохраненное
+          <svg> .FavoritesButton-module-scss-module__6H7xea__favoritesButton__icon :: 
+            <use> .FavoritesButton-module-scss-module__6H7xea__favoritesButton__inactive :: 
+            <use> .FavoritesButton-module-scss-module__6H7xea__favoritesButton__active :: 
+          <span> . :: Добавить в сохраненное
+    <div> .TalkContent-module-scss-module__zCNnNW__talkContent__columns :: Getting the most out of GDBIf you write C++ on Linux then chances are that you use GDB at 
+      <div> . :: Getting the most out of GDBIf you write C++ on Linux then chances are that you use GDB at 
+        <p> .TalkContent-module-scss-module__zCNnNW__talkContent__heading Heading-module-scss-module__K :: Getting the most out of GDB
+        <div> .TalkContent-module-scss-module__zCNnNW__talkContent__text :: If you write C++ on Linux then chances are that you use GDB at least sometimes. Many don't
+          <div> .TalkContent-module-scss-module__zCNnNW__talkContent__description :: If you write C++ on Linux then chances are that you use GDB at least sometimes. Many don't
+            <p> . :: If you write C++ on Linux then chances are that you use GDB at least sometimes.
+            <p> . :: Many don't realise how much GDB can you do for you. It's a lot more than just break, step,
+            <p> . :: Developers spend relatively little time typing in the code and much more getting it to wor
+            <p> . :: Few slides, lots of demos, lots of things covered - you will leave the talk able to debug 
+          <ul> .TalkContent-module-scss-module__zCNnNW__talkContent__tags TalkTags-module-scss-module__NAv :: #debugging#gdb#tips&tricks
+            <li> . :: #debugging
+            <li> . :: #gdb
+            <li> . :: #tips&tricks
+      <div> . :: СпикерыGreg LawUndoMark WilliamsonUndoПриглашенные экспертыАнастасия КазаковаJetBrains
+        <div> .TalkContent-module-scss-module__zCNnNW__talkContent__persons :: СпикерыGreg LawUndoMark WilliamsonUndo
+          <h2> .TalkContent-module-scss-module__zCNnNW__talkContent__subheading Heading-module-scss-module :: Спикеры
+          <ul> .PersonList-module-scss-module__mMilHq__personList :: Greg LawUndoMark WilliamsonUndo
+            <li> . :: Greg LawUndo
+              <article> .PersonList-module-scss-module__mMilHq__personList__card PersonCard-module-scss-module__9sO :: Greg LawUndo
+                <div> .PersonCard-module-scss-module__9sOovW__personCard__avatar Avatar-module-scss-module__JAPvc :: 
+                <div> . :: Greg LawUndo
+            <li> . :: Mark WilliamsonUndo
+              <article> .PersonList-module-scss-module__mMilHq__personList__card PersonCard-module-scss-module__9sO :: Mark WilliamsonUndo
+                <div> .PersonCard-module-scss-module__9sOovW__personCard__avatar Avatar-module-scss-module__JAPvc :: 
+                <div> . :: Mark WilliamsonUndo
+        <div> .TalkContent-module-scss-module__zCNnNW__talkContent__persons :: Приглашенные экспертыАнастасия КазаковаJetBrains
+          <h2> .TalkContent-module-scss-module__zCNnNW__talkContent__subheading Heading-module-scss-module :: Приглашенные эксперты
+          <ul> .PersonList-module-scss-module__mMilHq__personList :: Анастасия КазаковаJetBrains
+            <li> . :: Анастасия КазаковаJetBrains
+              <article> .PersonList-module-scss-module__mMilHq__personList__card PersonCard-module-scss-module__9sO :: Анастасия КазаковаJetBrains
+                <div> .PersonCard-module-scss-module__9sOovW__personCard__avatar Avatar-module-scss-module__JAPvc :: 
+                <div> . :: Анастасия КазаковаJetBrains
+    <a> .LinkButton-module-scss-module__zbc7na__linkButton LinkButton-module-scss-module__zbc7na__l :: Доклады

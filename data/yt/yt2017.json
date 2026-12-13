@@ -1,0 +1,137 @@
+{
+ "playlistId": "PLZN9ZGiWZoZojYik8EdApUgPwa0YM3Yuz",
+ "title": "C++ Russia 2017",
+ "count": 26,
+ "items": [
+  {
+   "videoId": "DyLwdl_6vmU",
+   "title": "C++ Russia 2017: Сергей Зубков, C++ Core Guidelines",
+   "duration": "1:45:06"
+  },
+  {
+   "videoId": "ihpfu0TV3Q8",
+   "title": "C++ Russia 2017: Антон Бикинеев, Reflection in C++Next",
+   "duration": "1:01:08"
+  },
+  {
+   "videoId": "oz5BAFnqDP4",
+   "title": "C++ Russia 2017: Rainer Grimm, Programming at compile time",
+   "duration": "54:38"
+  },
+  {
+   "videoId": "x6DN6DrgSDc",
+   "title": "C++ Russia 2017: Сергей Шамбир, Адаптация Promise/A+ для взаимодействия между C++ и Javascript",
+   "duration": "46:59"
+  },
+  {
+   "videoId": "75MMWFqIkRg",
+   "title": "C++ Russia 2017: Ivan Cukic, Going functional",
+   "duration": "56:59"
+  },
+  {
+   "videoId": "apEQiZuPX8o",
+   "title": "C++ Russia 2017: Андрей Карпов, Евгений Рыжков, Как потратить 10 лет на разработку анализатора кода",
+   "duration": "59:11"
+  },
+  {
+   "videoId": "6AoifPeOAXM",
+   "title": "C++ Russia 2017: Timur Doumler, Readable Modern C++",
+   "duration": "58:45"
+  },
+  {
+   "videoId": "9WvGvlTrCmE",
+   "title": "C++ Russia 2017: Илья Шишков, Фитнес для вашего кода: как держать его в форме",
+   "duration": "45:52"
+  },
+  {
+   "videoId": "LuaNbkRPGRo",
+   "title": "C++ Russia 2017: Михаил Матросов, Повседневный С++: алгоритмы и итераторы",
+   "duration": "1:18:29"
+  },
+  {
+   "videoId": "6kOG4fvVCwI",
+   "title": "C++ Russia 2017: Василий Сорокин, Простой REST сервер на Qt с рефлексией",
+   "duration": "1:00:05"
+  },
+  {
+   "videoId": "_cRgChvEYoE",
+   "title": "C++ Russia 2017: Денис Кормалев, История одного бага",
+   "duration": "26:03"
+  },
+  {
+   "videoId": "WCJcY-YmlnM",
+   "title": "C++ Russia 2017: Роман Орлов,  Догнать и перегнать boost::lexical_cast",
+   "duration": "42:01"
+  },
+  {
+   "videoId": "mnH_-qFU5E0",
+   "title": "C++ Russia 2017: Григорий Демченко, Универсальный адаптер",
+   "duration": "48:02"
+  },
+  {
+   "videoId": "rJWSSWYL83U",
+   "title": "C++ Russia 2017: Антон Полухин, Как делать не надо: C++ велосипедостроение для профессионалов",
+   "duration": "1:53:21"
+  },
+  {
+   "videoId": "0kDgcvyAIsU",
+   "title": "C++ Russia 2017: Виктор Ястребов, Повышение качества разработки c использованием юнит-тестов",
+   "duration": "54:45"
+  },
+  {
+   "videoId": "FD30Qzd6ylk",
+   "title": "C++ Russia 2017: Дмитрий Вьюков, Fuzzing: The New Unit Testing",
+   "duration": "1:01:12"
+  },
+  {
+   "videoId": "WHgXn_ufY90",
+   "title": "C++ Russia 2017: Юрий Ефимочев, clang-tidy: путешествие внутрь C++ Abstract Syntax Tree",
+   "duration": "54:53"
+  },
+  {
+   "videoId": "NVUZ-U2QAbc",
+   "title": "C++ Russia 2017: Евгений Зуев: С++ в России: Стандарт языка и его реализация",
+   "duration": "1:15:14"
+  },
+  {
+   "videoId": "1dd-BZ4lKxM",
+   "title": "C++ Russia 2017: Александр Боргардт, Модели акторов в С++ миф или реальность",
+   "duration": "52:13"
+  },
+  {
+   "videoId": "9fWDTbXnWaw",
+   "title": "C++ Russia 2017: Евгений Охотников, Для чего мы делали собственный акторный фреймворк?",
+   "duration": "50:38"
+  },
+  {
+   "videoId": "Q3xtKUp6cAo",
+   "title": "C++ Russia 2017: Антон Наумович, Гарантии качества для крупных С++ проектов",
+   "duration": "50:59"
+  },
+  {
+   "videoId": "a7r3A4pd5Ew",
+   "title": "C++ Russia 2017: Руслан Морозов,  Внедрение практик безопасного кодирования",
+   "duration": "1:09:11"
+  },
+  {
+   "videoId": "Vzt6zddqxZo",
+   "title": "C++ Russia 2017: Алексей Кутумов, C++ без исключений, часть 3",
+   "duration": "57:38"
+  },
+  {
+   "videoId": "OYOR_Xvpufk",
+   "title": "C++ Russia 2017: Evgeniy Muralev, Mark Vince, Working with the compiler, not against it",
+   "duration": "1:02:15"
+  },
+  {
+   "videoId": "Z0EStxQjh-o",
+   "title": "C++ Russia 2017: Максим Хижинский, Итераторы в lock-free структурах данных",
+   "duration": "55:58"
+  },
+  {
+   "videoId": "SoQAGI5Bjvs",
+   "title": "C++ Russia 2017: Евгений Крутько, C++17: параллельная версия стандартных алгоритмов",
+   "duration": "34:46"
+  }
+ ]
+}

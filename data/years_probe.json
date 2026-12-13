@@ -1,0 +1,366 @@
+{
+ "2026": {
+  "url": "https://cppconf.ru/archive/2026/",
+  "len": 341931,
+  "talks": [],
+  "n_talks": 0,
+  "schedule": [
+   "/archive/2026/schedule/table/",
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/@KasperskyTechRussia/streams",
+   "https://www.youtube.com/@PVSStudioTool",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA",
+   "https://www.youtube.com/watch?v=TsHDECQ6jYw&amp;list=PLZN9ZGiWZoZqQo9JKIEAPnS6yo6nf5mTf"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia",
+   "https://vk.com/guardant"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://careers.kaspersky.ru/vacancies",
+   "https://careers.yadro.com/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://engineer.yadro.com/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://habr.com/ru/companies/kaspersky/articles/",
+   "https://habr.com/ru/companies/pvs-studio/profile/",
+   "https://habr.com/ru/companies/yadro/profile/",
+   "https://heisenbug.ru/",
+   "https://holyjs.ru/",
+   "https://hydraconf.com/"
+  ]
+ },
+ "2025": {
+  "url": "https://cppconf.ru/archive/2025/",
+  "len": 298155,
+  "talks": [],
+  "n_talks": 0,
+  "schedule": [
+   "/archive/2025/schedule/table/",
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/@ultimate_engineer",
+   "https://www.youtube.com/c/KasperskyTech",
+   "https://www.youtube.com/c/PVSStudio_channel",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia",
+   "https://vk.com/navioauto",
+   "https://vk.com/yandex4developers"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://blackhub.games/",
+   "https://careers.kaspersky.ru/",
+   "https://careers.yadro.com/vacancy/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://habr.com/ru/companies/astralinux/articles/",
+   "https://habr.com/ru/companies/kaspersky/articles/",
+   "https://habr.com/ru/companies/yadro/articles/",
+   "https://habr.com/ru/companies/yandex/articles/",
+   "https://habr.com/ru/company/pvs-studio/blog/",
+   "https://heisenbug.ru/"
+  ]
+ },
+ "2024": {
+  "url": "https://cppconf.ru/archive/2024/",
+  "len": 331340,
+  "talks": [],
+  "n_talks": 0,
+  "schedule": [
+   "/archive/2024/schedule/days/",
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/@KasperskyRussia",
+   "https://www.youtube.com/@ultimate_engineer",
+   "https://www.youtube.com/c/KasperskyTech",
+   "https://www.youtube.com/c/PVSStudio_channel"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia",
+   "https://vk.com/infotecs.team",
+   "https://vk.com/yandex4developers"
+  ],
+  "other": [
+   "https://academy.infotecs.ru/career/",
+   "https://biasconf.ru/",
+   "https://career.habr.com/companies/astralinux",
+   "https://careers.kaspersky.ru/tech/stack/cpp",
+   "https://careers.yadro.com/vacancy/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://habr.com/ru/companies/astralinux/articles/",
+   "https://habr.com/ru/companies/ncloudtech/articles/",
+   "https://habr.com/ru/companies/yadro/articles/",
+   "https://habr.com/ru/companies/yandex/articles/",
+   "https://habr.com/ru/company/pvs-studio/blog/"
+  ]
+ },
+ "2023": {
+  "url": "https://cppconf.ru/archive/2023/",
+  "len": 354171,
+  "talks": [],
+  "n_talks": 0,
+  "schedule": [
+   "/archive/2023/schedule/days/",
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/c/PVSStudio_channel",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA",
+   "https://www.youtube.com/watch?v=TsHDECQ6jYw&amp;list=PLZN9ZGiWZoZqQo9JKIEAPnS6yo6nf5mTf",
+   "https://youtube.com/playlist?list=PLZN9ZGiWZoZoQk09P4BXy8r42I-hlCyBP&amp;feature=shared"
+  ],
+  "vk": [
+   "https://team.vk.company/vacancy/",
+   "https://vk.com/cpp_russia",
+   "https://vk.com/lestagames"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://career.habr.com/companies/myoffice",
+   "https://cargo-cult.club/",
+   "https://cpprussia.pvs-studio.com/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://habr.com/ru/companies/astralinux/articles/",
+   "https://habr.com/ru/company/pvs-studio/blog/",
+   "https://habr.com/ru/company/vk/blog/",
+   "https://heisenbug.ru/",
+   "https://hh.ru/employer/5060211?hhtmFrom=vacancy_search_list",
+   "https://hh.ru/employer/856498",
+   "https://holyjs.ru/"
+  ]
+ },
+ "2022": {
+  "url": "https://cppconf.ru/archive/2022/",
+  "len": 300512,
+  "talks": [],
+  "n_talks": 0,
+  "schedule": [
+   "/archive/2022/schedule/days/",
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://heisenbug.ru/",
+   "https://holyjs.ru/",
+   "https://hydraconf.com/",
+   "https://imlconf.com/",
+   "https://inbetween.ru/",
+   "https://jokerconf.com/",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=archive_header",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=header_curtain",
+   "https://jpoint.ru/"
+  ]
+ },
+ "2021": {
+  "url": "https://cppconf.ru/archive/2021/",
+  "len": 298277,
+  "talks": [
+   "/archive/2021/talks/"
+  ],
+  "n_talks": 1,
+  "schedule": [
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://heisenbug.ru/",
+   "https://holyjs.ru/",
+   "https://hydraconf.com/",
+   "https://imlconf.com/",
+   "https://inbetween.ru/",
+   "https://jokerconf.com/",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=archive_header",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=header_curtain",
+   "https://jpoint.ru/"
+  ]
+ },
+ "2020 Piter": {
+  "url": "https://cppconf.ru/archive/2020%20Piter/",
+  "len": 194612,
+  "talks": [
+   "/archive/2020%20Piter/talks/"
+  ],
+  "n_talks": 1,
+  "schedule": [
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://heisenbug.ru/",
+   "https://holyjs.ru/",
+   "https://hydraconf.com/",
+   "https://imlconf.com/",
+   "https://inbetween.ru/",
+   "https://jokerconf.com/",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=archive_header",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=header_curtain",
+   "https://jpoint.ru/"
+  ]
+ },
+ "2020 Moscow": {
+  "url": "https://cppconf.ru/archive/2020%20Moscow/",
+  "len": 212831,
+  "talks": [
+   "/archive/2020%20Moscow/talks/"
+  ],
+  "n_talks": 1,
+  "schedule": [
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://heisenbug.ru/",
+   "https://holyjs.ru/",
+   "https://hydraconf.com/",
+   "https://imlconf.com/",
+   "https://inbetween.ru/",
+   "https://jokerconf.com/",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=archive_header",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=header_curtain",
+   "https://jpoint.ru/"
+  ]
+ },
+ "2019 Piter": {
+  "url": "https://cppconf.ru/archive/2019%20Piter/",
+  "len": 175005,
+  "talks": [
+   "/archive/2019%20Piter/talks/"
+  ],
+  "n_talks": 1,
+  "schedule": [
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://heisenbug.ru/",
+   "https://holyjs.ru/",
+   "https://hydraconf.com/",
+   "https://imlconf.com/",
+   "https://inbetween.ru/",
+   "https://jokerconf.com/",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=archive_header",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=header_curtain",
+   "https://jpoint.ru/"
+  ]
+ },
+ "2019": {
+  "url": "https://cppconf.ru/archive/2019/",
+  "len": 114510,
+  "talks": [
+   "/archive/2019/talks/"
+  ],
+  "n_talks": 1,
+  "schedule": [
+   "https://jugru.org/#schedule"
+  ],
+  "yt": [
+   "/img/sprite.svg#youtube",
+   "https://www.youtube.com/channel/UCJ9v015sPgEi0jJXe_zanjA"
+  ],
+  "vk": [
+   "https://vk.com/cpp_russia"
+  ],
+  "other": [
+   "https://biasconf.ru/",
+   "https://cargo-cult.club/",
+   "https://devoops.ru/",
+   "https://dotnext.ru/",
+   "https://flowconf.ru/",
+   "https://gofunc.ru/",
+   "https://heisenbug.ru/",
+   "https://holyjs.ru/",
+   "https://hydraconf.com/",
+   "https://imlconf.com/",
+   "https://inbetween.ru/",
+   "https://jokerconf.com/",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=archive_header",
+   "https://jokerconf.com/?utm_source=cpp&amp;utm_medium=cross_link&amp;utm_campaign=joker_2027&amp;utm_content=header_curtain",
+   "https://jpoint.ru/"
+  ]
+ }
+}

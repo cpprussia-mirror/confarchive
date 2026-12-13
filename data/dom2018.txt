@@ -1,0 +1,73 @@
+<div> .cpp-b_page-top-description :: Fastware                                                                                  
+  <div> .cpp-r_wrap :: Fastware                                                                                  
+    <div> .cpp-b_sidetext cpp-b_responsive-row-cols :: Fastware
+      <div> .sidetext-left row-col :: 
+      <div> .sidetext-right row-col :: Fastware
+        <h1> .cpp-e_block-title mod-big :: Fastware
+        <div> .cpp-b_block-text :: 
+    <div> .cpp-b_sidetext cpp-b_responsive-row-cols :: Andrei Alexandrescu                                                 Romanian-born Computer
+      <div> .sidetext-left row-col :: 
+        <img> . :: 
+      <div> .sidetext-right row-col :: Andrei Alexandrescu                                                 Romanian-born Computer
+        <div> .cpp-b_block-text :: Andrei Alexandrescu                                                 Romanian-born Computer
+          <div> .cpp-e_speaker-name :: Andrei Alexandrescu
+          <p> . :: Romanian-born Computer Scientist Andrei Alexandrescu is an expert in a broad range of topi
+          <p> . :: Andrei's books and articles have had a marked influence in the software industry. He is th
+            <a> . :: http://erdani.com/index.php/articles/
+          <hr> . :: 
+          <div> .cpp-e_speaker-name :: 
+          <p> . :: Optimization — making code faster — is an essential ingredient of modern computing. The sp
+          <p> . :: This talk discusses, with simple examples, a few algorithm design principles that can be a
+<section> .cpp-b_section :: Platinum sponsor
+  <div> .cpp-r_wrap :: Platinum sponsor
+    <a> .cpp-e_hash-link :: 
+    <h2> .cpp-e_block-title :: Platinum sponsor
+    <div> .cpp-b_sponsors cpp-b_responsive-row-cols :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+<section> .cpp-b_section :: Gold sponsors
+  <div> .cpp-r_wrap :: Gold sponsors
+    <h2> .cpp-e_block-title :: Gold sponsors
+    <div> .cpp-b_sponsors cpp-b_responsive-row-cols :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+<section> .cpp-b_section :: Silver sponsors
+  <div> .cpp-r_wrap :: Silver sponsors
+    <h2> .cpp-e_block-title :: Silver sponsors
+    <div> .cpp-b_sponsors cpp-b_responsive-row-cols :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+<section> .cpp-b_section :: Community sponsors
+  <div> .cpp-r_wrap :: Community sponsors
+    <h2> .cpp-e_block-title :: Community sponsors
+    <div> .cpp-b_sponsors cpp-b_responsive-row-cols :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 
+      <div> .sponsor row-col :: 
+        <a> . :: 
+          <img> . :: 

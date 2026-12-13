@@ -1,0 +1,34 @@
+Функциональный подход к Software Transactional Memory | Александр Гранин | desc=1630 | pdf=1
+Опыт применения современного C++ в разработке desktop-приложений | Алексей Малов | desc=235 | pdf=0
+Memory Management Tips & Tricks | Алексей Салмин | desc=427 | pdf=0
+Отладка кода на C++, без запуска и компиляции | Анастасия Казакова | desc=1400 | pdf=1
+Fastware | Andrei Alexandrescu | desc=648 | pdf=0
+Эффективный C++(Маерс тут ни при чём :) | Андрей Карпов | desc=1217 | pdf=0
+ARNO SCHÖDL, PH.DCo-Founder and Technical Director of think-cell Softw |  | desc=399 | pdf=0
+DynaMix: A New Take on Polymorphism | Borislav Stanimirov | desc=1181 | pdf=0
+Reflective Metaprogramming in C++ | Daveed Vandevoorde | desc=451 | pdf=1
+Практическое метапрограммирование: пишем гетерогенную хэш-таблицу | Денис Панин | desc=345 | pdf=0
+Concept Based Testing | Dietmar Kühl | desc=1033 | pdf=1
+Кодогенерация как рефлексия для бедных | Дмитрий Соколов | desc=315 | pdf=0
+Подводные камни CMake и где они обитают | Дмитрий Кожевников | desc=424 | pdf=1
+Разделяемые библиотеки без внешних зависимостей | Дмитрий Банщиков | desc=1089 | pdf=1
+Сборка в Docker с использованием Conan | Евгений Лукьянец | desc=691 | pdf=1
+Semantic API for C++ programms | Евгений Зуев | desc=0 | pdf=0
+Акторы на C++: стоило ли оно того? | Евгений Охотников | desc=642 | pdf=0
+Память – идеальная абстракция | Фёдор Короткий | desc=210 | pdf=1
+New in C++20: The spaceship operator (operator<=>) | Herb Sutter | desc=519 | pdf=0
+Как научить языку C++: опыт создания курсов на Coursera | Илья Шишков | desc=385 | pdf=0
+2020: A void_t odyssey | Ivan Čukić | desc=658 | pdf=1
+Crash репорты Android NDK | Иван Пономарёв | desc=874 | pdf=1
+Асинхронность в программировании | Иван Пузыревский | desc=830 | pdf=0
+C++ Today: The Beast is Back | Jon Kalb | desc=706 | pdf=1
+105 STL Algorithms in Less Than an Hour | Jonathan Boccara | desc=703 | pdf=1
+Versatile C++ applied | Mikhail Matrosov | desc=631 | pdf=0
+Переход на WebAssembly: стоит ли игра свеч? | Павел Булатов | desc=425 | pdf=0
+Best Practices for Concurrency in Modern C++ | Rainer Grimm | desc=651 | pdf=1
+Когда хорош процедурный C++ | Сергей Шамбир | desc=417 | pdf=0
+Статический анализ: ищем ошибки... и уязвимости? | Сергей Васильев | desc=590 | pdf=0
+Modern C++ Parallelism from CPU to GPU | Simon Brand | desc=648 | pdf=1
+Collection Processing. Single essence, multiple manifestations | Вадим Винник | desc=782 | pdf=0
+Enough string_view to hang ourselves | Victor Ciura | desc=1720 | pdf=1
+Interactive C++ Compilation (REPL): The Lean Way | Viktor Kirilov | desc=690 | pdf=1

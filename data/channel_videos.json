@@ -1,0 +1,2958 @@
+{
+ "url": "https://www.youtube.com/@CppRussiaConf/videos?hl=ru",
+ "count": 492,
+ "items": [
+  {
+   "videoId": "ScsrMXdTS-I",
+   "title": "Илья Мещерин — Back to basics: неочевидные факты о базовых возможностях языка",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "KfdZtwue0sY",
+   "title": "Рене ван Беверн — Эластичность в распределенных системах обработки потоковых данных",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wZ86SsFB3Ro",
+   "title": "Илья Кокорин, Кирилл Гарманов — Верификация конкурентных структур данных на C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "lkklIY4580o",
+   "title": "Владислав Белов — Алиасинг памяти в C++: прошлое, настоящее и будущее",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "M58nlv0lJr4",
+   "title": "Александр Романов — Почти прикладная рефлексия: формализуем паттерны программирования на C++26",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Zrwe4vCzvbM",
+   "title": "Векторизация в C++: от ассемблерных вставок к переносимой производительности со std::simd",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "XNaLYM2Dr0w",
+   "title": "Евгений Ерохин — Branch prediction, или Откуда процессор берет производительность (Часть 2)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "98Z-ylpClsE",
+   "title": "Алексей Веселовский — LLVM MemProf + TCMalloc hot/cold на практике",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "jeX96GPYSlI",
+   "title": "Интервью с Константином Владимировым",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ebyXav1JAEQ",
+   "title": "Константин Владимиров — Перегрузка и вывод: проблемы жизни вместе",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "r6BrYS6eMps",
+   "title": "Константин Осипов — Стратегии слияния (compaction strategies) в LSM-деревьях",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "g9mjctBfo5c",
+   "title": "Юрий Грибов, Захар Акимов — Производительность языка Rust",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "A01mJdojhtk",
+   "title": "Открытие офлайн-части конференции С++ Russia 2025",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "MaE3AduuM0w",
+   "title": "Подведение итогов online-части конференции С++ Russia 2025",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "erNGiH3B8xI",
+   "title": "Интервью с Сергеем Платоновым",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Ec5pc0bUNvQ",
+   "title": "Открытие конференции С++ Russia 2025",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tzac3OWnJeA",
+   "title": "Антон Потапов — Файберы: чудо-технология или нано-костыль. Как ускорить легаси-код, (почти) не меняя",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7HA7TmGk2a8",
+   "title": "Сергей Климкин — Сборка C++ библиотеки визуализации для использования в вебе",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "eKv5Guqv6AQ",
+   "title": "Михаил Литвинов — Улучшаем сервис, не меняя ни одной строки исходного кода. Роль ML в компиляторах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7vV1l-MzJF8",
+   "title": "Евгений Зуев — Университетский курс Compiler Construction: задачи, философия, структура, опыт",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "MGexyv1FD6A",
+   "title": "Закрытие конференции С++ Russia 2025",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VdnhDXCbSRE",
+   "title": "Николай Карцев, Артур Ефремов — Еще один \"LRU\" кэш",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "4W-x_j1blDQ",
+   "title": "Антон Малахов — Объединяем алгоритмы mutex и refcount для динамических объектов в общей памяти",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "WTIMPL2nN64",
+   "title": "Юрий Минаев — Семантика C++ изнутри компилятора",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "B1CowBLrfmA",
+   "title": "Георгий Панюшкин, Ольга Кузьмичева — Лицензии ПО: теория, которая спасает от финансовых катастроф",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QPuMHP99bZ8",
+   "title": "Евгений Григорчук — Оптимизации Unreal Engine под Oculus Quest",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "W5XmdRLNIrk",
+   "title": "Василий Куликов — Уроки кодогенерации JSON Schema",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9PwFd8YGDW8",
+   "title": "Abhilash Majumder — Parallel Range Algorithms",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Uf45h1rYEwc",
+   "title": "Денис Ярошевский — Нетривиальные SIMD-алгоритмы (в картинках)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "S68IQyuvh0E",
+   "title": "Евгений Иванов — Секреты отладки производительности и ускорения YDB — распределенной СУБД на С++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YpmPmKb98HU",
+   "title": "Макс Казанцев — Как компиляторы на основе LLVM моделируют неопределенное поведение, извлекая пользу",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "zP8PB7Q3z6o",
+   "title": "Савва Лебедев — Замеряем производительность для высоконагруженных проектов с Google Benchmark",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "C6pHrKRPZ4Q",
+   "title": "Владислав Гордиенко, Филипп Белозёров — Video Games Profiling and Beyond",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "UiUwbrhwask",
+   "title": "Александр Исхаков — Шардирование: оптимизируем синхронизацию в системах с частой записью",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "PxEvYurPUoE",
+   "title": "Кирилл Колодяжный — Роль C++ в архитектуре современных платформ машинного обучения",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "f_z8kgmOms4",
+   "title": "Михаил Лукин — Code reordering для compute-bound задач на примере CUDA: ограничения и обходные пути",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YmL6orPRQrs",
+   "title": "Кирилл Гейзеров — Entity Component System вместо классического ООП в C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "sghvqbU-IOU",
+   "title": "Сергей Ларин, Владислав Столяров — Эффективная защита кода с кастомизацией SAST-анализаторов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "v6iLefdZ6CA",
+   "title": "Захар Матвеев, Роман Беленов — LLVM: от дизассемблера к моделированию производительности",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9Gzm8WaIj44",
+   "title": "Максим Кита — Power of Small Optimizations",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ENmSapNzs4I",
+   "title": "Никита Руденко — Использование Conan на практике: неочевидные проблемы и решения",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wjbBPJ_5oRc",
+   "title": "Дмитрий Ястребков — Как мы работаем над производительностью мобильного приложения в 2ГИС",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "E9dPfp7gGhI",
+   "title": "Виктор Шампаров — PGO: как профиль используется для оптимизации",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hv2aW3elTG0",
+   "title": "Павел Новиков — Веселье с type erasure: делаем обертку с семантикой значения для полиморфных типов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "606P1w5xRE0",
+   "title": "Егор Парошин — Range views: детали реализации, неочевидное поведение и влияние на производительность",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "cPI437vi44w",
+   "title": "Винсент Амбо — Ржавеющие плюсы: как внедрять современные проверки С++ в промышленных масштабах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wtaprDiy2Kc",
+   "title": "Алексей Веселовский — LLVM MemProf и методы профилирования памяти",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "BPNT662wjss",
+   "title": "Илья Казаков — В Asio за корутинами",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "IZxmUZ1Usn0",
+   "title": "Александр Емеленко — Вам точно нужно многопоточное программирование?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "bNAPVxvJPds",
+   "title": "Евгений Ерохин — Branch prediction, или Откуда процессор берет производительность (Часть 1)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hISccla0C0s",
+   "title": "Антон Полухин, Павел Новиков — Чему C++ может научиться?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fQsYJYbin3Q",
+   "title": "Павел Сухов — Как заставить шаблоны компилироваться быстро и выглядеть опрятно",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "DK0bPIsyJY8",
+   "title": "Владислав Шпилевой — Алгоритм массово-параллельной работы с сокетами для C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "6liOt5rfT2c",
+   "title": "Антон Полухин — [Не]очевидные оптимизации и паттерны из userver",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "EeGukmgrEv8",
+   "title": "Александр Корнилов — Системы сборки для C++ проектов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LvRQH8Gkl1E",
+   "title": "Константин Владимиров — Каша из топора: модули в C++, проблемы и решения",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "h7-pdJfDd6k",
+   "title": "C++ Russia — Конференция для C++ разработчиков",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "SaSP6vDX_fc",
+   "title": "Закрытие конференции С++ Russia 2024",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "1Dg1DLO1dHM",
+   "title": "Макс Казанцев — Коротко о Scalar Evolution: как LLVM справляется с проверками диапазонов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "blQavgcwrpA",
+   "title": "Юрий Грибов — Динамические библиотеки и способы ускорения их работы",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Fq0F_4ZlBvg",
+   "title": "Тимур Магомедов — Нецелевое использование ONNX в качестве математической библиотеки",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "mwy15RAhl8I",
+   "title": "Сергей Добычин — constexpr-аллокатор для контейнеров стандартной библиотеки",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "8Fscb2i-zSY",
+   "title": "Евгений Григорчук — Современные upscale-алгоритмы DLSS, MetalFX, FSR, XeSS",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "4nErrNOXrGA",
+   "title": "Платон Фомичев — Графический API Apple-устройств — теперь и на C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vrGfurSuMa4",
+   "title": "Виктор Новиков, Юлия Купчинская — Нанять за неделю: подход в подборе разработчиков на С++,",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "losA0ycS9po",
+   "title": "Открытие офлайн-части конференции С++ Russia 2024",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "KETqNpdO7RA",
+   "title": "Подведение итогов online-части конференции С++ Russia 2024",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "yS5T8p0siJ4",
+   "title": "Интервью с Антоном Полухиным",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fi8PGmgzA0Q",
+   "title": "Abhilash Majumder — SYCL: Integrated Compiler Runtime for Accelerated Deep Learning",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "l_S9BktnpgA",
+   "title": "«100 к 1» на C++ Russia",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QHBH6EUFyec",
+   "title": "Интервью с Сергеем Платоновым",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Vwbw3QcCVcU",
+   "title": "Мастер-класс «Выше вилки» на C++ Russia",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-ReOEtoSd-8",
+   "title": "Открытие конференции С++ Russia",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "EnA6sDb-0-Q",
+   "title": "Игорь Герасимов — Как подружиться с компиляторами Фортрана",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "c-oDo1irc2g",
+   "title": "Юрий Минаев, Олег Лысый — Как не стать драконом",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vjZIF4rBOOk",
+   "title": "Василий Рамаданов — Ускоряем цифровую обработку сигналов с набором стандартных инструкций AVX-512",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tsaR1iHVpj8",
+   "title": "Валерия Пузикова, Андрей Соколов — Как мы запустили и исправили известный опенсорс-продукт на RISC-V",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "zD3FKnyB5T8",
+   "title": "Олег Лысый (PVS-Studio) — Прокачиваем LLDB, или LLDB formatters",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "k3t96JrX92Y",
+   "title": "Олег Утусиков — Оптимизация B-дерева для численных in-memory индексов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LiglXMDRALI",
+   "title": "Сергей Скворцов — Perforator: Yandex-wide Profiling",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-JjE5AhfhcM",
+   "title": "Павел Новиков — JSON в C++: проектируем тип для работы с JSON-значениями",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "V6UAO6niuYM",
+   "title": "Марсель Галимуллин — Корутины для начинающих",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "_QaMb3bWs9o",
+   "title": "Виктор Шампаров — Как работает профилирование",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ekVyaCp_c9k",
+   "title": "Павел Сухов — Полезные трюки С++ на примере организации пайплайна",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "TtjV-Vmw7WU",
+   "title": "Илья Мещерин — Улучшенные версии STL-контейнеров из библиотеки Boost",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-pE3T6wsIrM",
+   "title": "Антон Полухин — Грязные C++ трюки из userver и Boost",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dmaYdQA_mvs",
+   "title": "Роман Панов — Дерево смещений: работаем с динамически изменяемыми сегментированными массивами",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "IFpXJAeb7YA",
+   "title": "Александр Зеленщиков — Агностическая скриптовая система для игрового движка Nau Engine",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Orox6lF_7zE",
+   "title": "Святослав Фельдшеров — Pets, cattle and automatic operations with code",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "nAzpk_01J-c",
+   "title": "Алексей Станкевичус — Поиск самой быстрой MPMC-очереди",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "cw2ea7m4P_c",
+   "title": "Антон Малахов, Виталий Аксенов — Как впихнуть невпихуемое, или Давайте параллелить дружно!",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "3Kg_eNyLM5c",
+   "title": "Антон Потапов — Проблема выбора технологий параллелизации (для CPU и общей памяти)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "JU4wkwH6prU",
+   "title": "Филипп Белозёров и Владислав Гордиенко — Neat Gamedev Tricks and Beyond",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "4TKyiAl1GVY",
+   "title": "Владислав Шпилевой — Аптечка производительности для C/C++ серверов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "pbNyvZlB4eI",
+   "title": "Алексей Озерицкий — GPU для решения задачи N тел: Большй взрыв и движение вещества в галактиках",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "4L3SAQUhmqY",
+   "title": "Сергей Талантов — Опасность устарела, неопределенность недопустима: undefined behavior в С++20/23/26",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "H1IKIniaxo0",
+   "title": "Вадим Винник — Адовая синхронизация. Как ходить на рандеву",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YL9iUukG3NY",
+   "title": "Tsung-Wei Huang — Taskflow: A General-purpose Task-parallel Programming System",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "D5M3bz3uHaM",
+   "title": "Антон Яковлев — Практика применения C++ в играх и игровых движках",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "1H63tUXGh7o",
+   "title": "Артур Лаздин — Компиляторы не только для программирования",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "EWyoFDGVj5M",
+   "title": "Петр Шумилов — Time to reflect: to save or not to save type information",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "HvEVf5d3nB8",
+   "title": "Тимур Думлер — Контракты для С++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YMGLmVfNDVI",
+   "title": "Кирилл Колодяжный — Добавляем большую языковую модель (LLM) в приложение на С++ с помощью llama.cpp",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QtbOKvvx8aQ",
+   "title": "Александр Фокин — Обзор C++26",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "lr1xHf7VlPQ",
+   "title": "Pure Virtual Cast / C++ Russia: как готовят конференцию",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Kn_Aqovwnow",
+   "title": "Алексей Веселовский — LeakSanitizer и менеджмент памяти",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "kJ6RvI9A1bU",
+   "title": "Константин Владимиров — О денотации: разрешение имен и его пересмотр в C++23",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "CahR395bAXM",
+   "title": "Евгений Ерохин — Back Deep to Basics: Наследование и виртуальность в C++ (Часть 2)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "d3qhqHmj5yo",
+   "title": "Петр Советов — Автоматизация программирования в СССР: заключительная часть",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0vfyhbTWGcI",
+   "title": "Алексей Алешкин (ИнфоТеКС) — Эффективное использование памяти во встраиваемых системах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "bYteqlFhqnY",
+   "title": "Евгений Григорчук — GPU Driven Rendering Pipeline, или Как пишется графика в современных видеоиграх",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "NKn1pAoB2MM",
+   "title": "Юрий Грибов — Как правильно писать компараторы",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QAdp-icrvos",
+   "title": "Илья Казаков — Кастомизируем ASIO",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "aO9w25by7sE",
+   "title": "Дмитрий Мельник — Безопасный компилятор: надежная оптимизация и улучшение защищенности кода",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "r3VSJ6j9IHc",
+   "title": "Эрнест Асанов — Модель асинхронности в C++: теория и практика",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9IwJNR5yzDc",
+   "title": "Антон Сысоев — Dynamic Libraries for Bare Metal",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dMjP1XGETUY",
+   "title": "Илья Шишков — Что-то у меня тормозит: заглядываем внутрь С++ контейнеров",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "iD0PHtNKbmc",
+   "title": "Тот самый стендап от Павла Филонова на C++ Russia 2023",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-QoeRV7oybM",
+   "title": "Дмитрий Ермолов — Roren — С++ фреймворк для описания пайплайнов распределенных вычислений",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "kBjXk6B5qNY",
+   "title": "Ростислав Михеев — Эффективное использование GPU на примере разработки игр",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "a0TrDv1zsq4",
+   "title": "Олег Сенин — Sizecoding: взгляд изнутри",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "timRXe7884I",
+   "title": "Максим Кита — Техники оптимизации производительности",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "brVnut4lupE",
+   "title": "Александр Еналдиев — C++ Experiments: The Battle Continues: Cpp2 vs Carbon",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Bm8wEbxsY50",
+   "title": "Иван Смирнов — YsonStruct: дешевая сериализация иерархических JSON-структур",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7TUQuP0MpWU",
+   "title": "Владимир Ситников — B-tree индексы в базах данных на примере SQLite и PostgreSQL",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vr3yZaO3dq0",
+   "title": "Артем Хорошев — Ускоряем синтез: от TensorRT до CUDA C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "WlPRvUqU6O0",
+   "title": "Аяз Салихов — Имплементируем класс tuple в 100 строк кода",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VywgWDfZ-5w",
+   "title": "Ashot Vardanian — Advanced Linux Kernel Bypass Techniques in 2023",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9rHH28v8spc",
+   "title": "Егор Суворов — Санитайзеры и стандарт не спасут",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tWpnkWPskNo",
+   "title": "Александр Ганюхин — Машина состояний: непридуманная история",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "yeOtE3ZEP4g",
+   "title": "Тренды от HR",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Ziy3oqXJm8U",
+   "title": "Райнер Гримм — Паттерны параллельного программирования",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "d7pJjQu6FUw",
+   "title": "Денис Легезо — Злые фреймворки и генерируемый ими позиционно-независимый код",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Srb7RHMB89A",
+   "title": "Елена Веселовская — Как перейти от ученичества к работе",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-VgZFIJ8YsQ",
+   "title": "Андрей Аксенов — Про алгоритмы в поисковых движках",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hpMF5a0xQvw",
+   "title": "Техническое интервью: Архитектурная секция",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "cBR8Asd_1uU",
+   "title": "Сергей Ларин, Владислав Столяров — Как сделать фронтенд компилятора в домашних условиях",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "p_MOybFbVhU",
+   "title": "Антон Потапов, Антон Малахов — Учим Кукушку Летать, или ConcurrentHashMap with Seqlocks",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-qWA7zBjIsc",
+   "title": "Нужны ли профсоюзы в IT?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "lyNiAJ4HJFQ",
+   "title": "Александр Фокин — Designing Robust APIs: C++ Code that's Safe, Extensible, Efficient & Easy to Use",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "m4eMAixwySQ",
+   "title": "Дмитрий Стародубцев, Ольга Кузьмичева — Практическое применение dev-контейнеров",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "kJYKWtrg75U",
+   "title": "Открытие конференции C++ Russia 2023",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "KkxROan0Ido",
+   "title": "Степан Дятковский — Почти полноценный RTTI с контролируемым overhead",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wzw4uddPitM",
+   "title": "Интервью с Максимом Бабенко",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Tst3MbTrYzk",
+   "title": "Иван Афанасьев — Loop unrolling в деталях",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "XY_xFRzmhoA",
+   "title": "Подведение итогов online-части конференции C++ Russia 2023",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "_EdeDGE91uE",
+   "title": "Открытие офлайн-части конференции C++ Russia 2023",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GdHtfux9cfA",
+   "title": "Александр Ляпунов — Максимально быстрый и максимально удобный С++ msgpack-кодек",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9vCuZ3kGUy8",
+   "title": "Марсель Галимуллин — Back to Basics: Lock-free",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9cucyyv7C-4",
+   "title": "Закрытие конференции C++ Russia 2023",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "F6fC1nyPCjA",
+   "title": "Алексей Степанов, Евгений Зуев — Исходный код: скрытое знание и как его показать?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0vkLpuxgL-c",
+   "title": "Павел Новиков — Про flat_map",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VFB5Tz7YZNM",
+   "title": "Антон Ласточкин — Мониторим FSM во встраиваемом ПО",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ckHwPkT6Q7A",
+   "title": "Александр Бычук — Производство ПО глазами разработчика и менеджера",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "lc3UkIZ4zOY",
+   "title": "Константин Владимиров — Семантические процессы в C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "4h0gu-Z6erk",
+   "title": "Александр Кирсанов — nocc — распределенный компилятор для гигантских проектов на C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VtC1uXyo7OU",
+   "title": "Евгений Ерохин — Back Deep to Basics: Наследование и виртуальность в C++ (Часть 1)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "SiStFcQy9Mo",
+   "title": "Евгений Опарин — Опыт использования Bazel",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hBGJhznIwpw",
+   "title": "Семен Буденков — С Conan за кроссплатформенностью",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Pozo7dMpYlk",
+   "title": "Сергей Талантов — С++ и безопасность: правда ли все так плохо?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Q2ErYDuVAWo",
+   "title": "Петр Советов — Автоматизация программирования в СССР. Трансляторы (60–70-е годы)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fNWXYle4MiY",
+   "title": "Иван Тюляндин — TypeScript Standard Library: a dynamic journey to the static world",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "h8Tb7OHMV_A",
+   "title": "Александр Корнилов — Идея по улучшению многопоточного кода",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "gl_Ikc_tOe4",
+   "title": "Александр Кухаренко — Демосцена: в погоне за wow-фактором",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Q6-h6R_e-04",
+   "title": "Петр Советов — Аппаратная компиляция: синтез специализированных ускорителей",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "AGmkfVTSAjA",
+   "title": "Виктор Шампаров — Компилятор LCC и оптимизация слияния кода",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QAAwRlAPsf0",
+   "title": "Евгений Зощук — Вперед в прошлое, или Разрабатываем фреймворк под Windows 95 в 2023 году",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "99KWB4r_Dn4",
+   "title": "Михаил Лукин — Практика программирования тензорных ядер",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "S5P44ZYOXhg",
+   "title": "Вадим Винник — Элементы функционального программирования в языке C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "2YtOXMljmWg",
+   "title": "Антон Соснин — С++ в мемах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "FcQC19CX-AY",
+   "title": "Антон Полухин — C++ трюки из userver",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "JKMmtwZrUNA",
+   "title": "Подведение итогов online-части конференции",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "W6hEAx7blHc",
+   "title": "Открытие конференции C++ Russia 2022",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "iWTHRg2RWj8",
+   "title": "Алексей Кузнецов — Что происходит внутри браузера",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ZpDDmTOjme8",
+   "title": "Олег Лысый — Межмодульный анализ C++ проектов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "P_OlqsohKyM",
+   "title": "Денис Легезо — Взгляд с обратной стороны: как смотрит на код реверсер",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "cWasY89Zfy4",
+   "title": "Павел Мацула — Разработка клиентского приложения на современном С++: пример VK Звонков",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vmCTNhY5MF4",
+   "title": "Александр Коботов — Что следует помнить C++ разработчику об архитектуре процессора",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vM2cqgB7IAg",
+   "title": "Павел Новиков — Учимся готовить C++ корутины на практике, часть 2: генераторы",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "taoYyUSGrng",
+   "title": "Сергей Якушкин — C++ компиляторы и оптимизация программ для процессорной архитектуры RISC-V",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tWj0ZdnBL2o",
+   "title": "Владислав Столяров (PVS-Studio) — Есть ли жизнь без RTTI, или Пишем свой dynamic_cast",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "pvDZ7m2XteI",
+   "title": "Роман Русяев — Type Sanitizer: способ обнаружения нарушений правил strict aliasing в C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "nhMpRTjEwSA",
+   "title": "Александр Ганюхин — Reflection TS: будущее рефлексии в C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "gTnd_l75938",
+   "title": "Сергей Ларин (PVS-Studio) — Pattern matching для бедных, или Пишем свой `std::visit` для AST.",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YyyPFT3m3sI",
+   "title": "Открытие офлайн-части конференций C++ Russia 2022 и Hydra 2022",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YLkHjHc4zB0",
+   "title": "Александр Жиров — Сырые безопасные указатели в Chromium. MiraclePtr",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YJd6Ig4ihJ0",
+   "title": "Константин Владимиров — Память как концепция в гетерогенных системах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Vk1HvvWv2Jk",
+   "title": "Арсений Сапелкин — Экосистема вокруг ОС: какие инструменты нужны разработчику?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "T8gmr6XzZew",
+   "title": "Павел Косов — Использование машинного обучения для улучшения инлайнинга в LLVM",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "RQfp-8DyxLQ",
+   "title": "Иван Макаров — Платформонезависимая библиотека публикации-подписки для встраиваемых систем",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QMVUWNYVJAM",
+   "title": "Константин Ушаков — Файловый и сетевой стек в Userland: почему их нужно использовать в 2022 году",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "KedCUDZE9N4",
+   "title": "Максим Кита — Практики оптимизации производительности на примере ClickHouse",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "KZleZ0-mtKU",
+   "title": "Владимир Иванов, Александр Поломодов — Техническое интервью, архитектурная секция",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "IyrTN9Th0K0",
+   "title": "Александр Еналдиев — (Core) библиотеки: идеи и примеры",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Gmm2Mxp_CnA",
+   "title": "Закрытие конференций C++ Russia 2022 и Hydra 2022",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "5QtAFKgS938",
+   "title": "Антон Полухин — Монолит vs Микросервисы, и Как эффективно работать с последними в C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "5L6kUADmWyw",
+   "title": "Вадим Винник — Декларативное метапрограммирование: обработка списков на этапе компиляции",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LgxD-Kcasy8",
+   "title": "Круглый стол: Проблемы портирования тулчейна LLVM на новую платформу",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vw6pZd8wamw",
+   "title": "Павел Степанов — Разработка портабельного ассемблера для новой инфраструктуры JIT",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "49fnGQofxiA",
+   "title": "Р.Карху, М.Дзюба — Подбор оптимальных последовательностей оптимизационных проходов с помощью ML",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "gDe4kwPGNKI",
+   "title": "Интервью с Константином Владимировым",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "esA4F0g6H-U",
+   "title": "Интервью с Антоном Полухиным",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "pGiQPEE7pvs",
+   "title": "Круглый стол. Concurrency",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QiafmeEuQcM",
+   "title": "Разговор об автопилотах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Wmhui5GV8Z8",
+   "title": "Техническое интервью: Алгоритмическая секция",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "gO_bVvIN7HM",
+   "title": "Разговор в студии про C++ в ML",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "3o0pCww4fQw",
+   "title": "Sandor Dargo — Why Сlean Сode is not the Norm?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7l-vGhbllf0",
+   "title": "Сергей Козлов — Украшаем молоток: как автоматизировать разбор проблем в дебаггере",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dIY8wxysIuI",
+   "title": "Роман Проскуряков — Голый Rust",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0GLqJNyMG9g",
+   "title": "Разговор о C++ в мобильной разработке",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "zNbmFRaetTA",
+   "title": "Arno Schödl — A Practical Approach to Error Handling",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "SZx930kAKCg",
+   "title": "Кристина Михайленко, Михаил Лукин — Доклад про декомпилятор GPGPU",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hu7netBtS2U",
+   "title": "Сергей Талантов — Безопасный дизайн на С++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0bTdplAlGYg",
+   "title": "Петр Советов — Автоматизация программирования в СССР: обзор забытых теоретических результатов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GysevwgiH1o",
+   "title": "Алексей Веселовский — Go и мир системного программирования",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "oxjTuNFgjfo",
+   "title": "Анна Мелехова — Функциональная безопасность и парадоксы ее требований",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "HfP8ts3PNLk",
+   "title": "Закрытие конференции C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Iq0znY34KRs",
+   "title": "Sebastian Theophil — Typescripten — generating type-safe JavaScript bindings for emscripten",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GU1WYpahFgA",
+   "title": "Anthony Williams — Concurrency in C++20 and beyond",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "CV0e-2a_dTI",
+   "title": "Денис Ярошевский — EVE: Новая C++20 библиотека для работы с SIMD",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "UBg3bYEbows",
+   "title": "Владимир Вишневский — С++ в мире встраиваемых систем",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "jP4S2cW4PSo",
+   "title": "Алексей Веселовский — Анатомия ThreadSanitizer",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "IYoMM08gdjI",
+   "title": "Андрей Александреску — Безопасное использование (и уничтожение) вариантных типов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ne75sTJx61Q",
+   "title": "Открытие конференции",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "WEGwAIsx4y8",
+   "title": "Dave Abrahams — What I learned about language and library design by working on Swift",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "T7x0v9xbRRQ",
+   "title": "Anders Schau Knatten — Just Enough Assembly for Compiler Explorer",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "RiudJRb_9JU",
+   "title": "Олег Катков — C++ в двух нетипичных проектах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "399IrQY-5O4",
+   "title": "Константин Осипов — Корутины C++20 в Seastar",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "CvbIPGSnes8",
+   "title": "Павел Косов — PGO: Как устроено и как использовать",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "H_pUmU-uobI",
+   "title": "Максим Кита — JIT в ClickHouse",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wAQ3-mFqLbM",
+   "title": "Александр Ганюхин — Контрактное программирование в C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ODUROJh3abU",
+   "title": "Павел Крюков — Взаимозаменяемые AoS- и SoA-контейнеры",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "8AbdQ5N0H0Q",
+   "title": "Сергей Платонов — Genode for C++ developers — фреймворк для создания операционных систем",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VbWEJibHlg8",
+   "title": "Валерий Миронов — Погружение в Futures: подходы к реализации Task Parallelism",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "qhI6gRGRTJM",
+   "title": "Andreas Fertig — The next level of C++20 Templates: Concepts and more",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "zBskaBF-Wxo",
+   "title": "Евгений Ерохин — Exception Handling: богатый мир обработки исключений",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "qs_VnaInh-s",
+   "title": "Михаил Лукин — Программируем видеокарты: введение в основные виды GPGPU-оптимизаций",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "bSJp3lRjU7k",
+   "title": "Антон Полухин — Анатомия асинхронных движков",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Wx9nzYTUd-c",
+   "title": "Titus Winters — Designing for the long term: Invariants, knobs, extensions, and Hyrum's Law",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "8AKx6PZydCI",
+   "title": "Егор Суворов, Илья Шишков — Техническое интервью, алгоритмическая секция",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "oSy8AZo9grU",
+   "title": "Сергей Талантов — Ошибки С++, приводящие к уязвимостям, и их митигация на KasperskyOS",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QmtZ1hBcfiI",
+   "title": "Алексей Веселовский, Евгений Зуев, Павел Косов — Разговор в студии о С++ в компиляторах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "oXEByiQVLKc",
+   "title": "Кирилл Шабордин, Владимир Атаманов, Андрей Аксенов и Александр Пирогов — Разговор о С++ в GameDev",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "WaRwYC7i3Vc",
+   "title": "Михаил Матросов, Олег Фатхиев, Артём Верхоглядов, Павел Филонов — Разговор о С++ в HFT",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "l4CAVQBgeYM",
+   "title": "Константин Осипов, Алексей Миловидов, Андрей Аксенов, Павел Филонов — Разговор о С++ в базах данных",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "elmfioe8rSI",
+   "title": "Александр Воронков — CMake 2.x давно пора закапывать",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "t7WFXqqKVaM",
+   "title": "Владимир Вишневский, Игнат Ворошилов, Кирилл Тихонов — Разговор о С++ в Embedded",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wiDth6k3vp0",
+   "title": "Phil Nash — Zen and the art of code lifecycle maintenance",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "u4_JAn83FJQ",
+   "title": "Павел Новиков — Веселье с type erasure",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "TUnonqlbZII",
+   "title": "Александр Воронков — Почему vcpkg не Conan",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "XSUy0wsWsGM",
+   "title": "Павел Филонов, Александр Гранин — Техническое интервью, архитектурная секция",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "p2VJMoQRhIU",
+   "title": "Елена Степанова — (ab)using enum",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "HH_kDjN-7yI",
+   "title": "Greg Law, Mark Williamson — Getting the most out of GDB",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "2jy1oMg7hRE",
+   "title": "Андрей Давыдов — Фоновыe задачи: Управления ресурсами и отмена",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "OE45F3iKtv4",
+   "title": "Павел Новиков — Учимся готовить C++ корутины на практике",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "rRRyd4pYHRE",
+   "title": "C++ Siberia 2021: Павел Филонов, Евгений Медведев, Собеседование онлайн",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tNqzCPe3g4E",
+   "title": "C++ Siberia 2021: Алексей Миловидов, Фазинг: практические кейсы в ClickHouse",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "bwbA-AvTBk0",
+   "title": "C++ Siberia 2021: Анастасия Казакова, Статический анализ кода++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VdXk0nJsXgI",
+   "title": "C++ Siberia 2021: Иван Афанасьев, Compile time: Profile. Visualize. Speedup.",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "xsRKIipwegE",
+   "title": "C++ Siberia 2021: Первухин Дмитрий, Бесшовное внедрение сетевых приложений",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "S5hZdXRPBRE",
+   "title": "C++ Siberia 2021: Павел Новиков, Делаем стейт машины из шаблонов и корутин",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "RxfiW6bBIvA",
+   "title": "C++ Siberia 2021: Алексей Кутумов, Небольшая модификация ASAN для Kaspersky OS",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Rf10K1azb9w",
+   "title": "C++ Siberia 2021: Александр Ляпунов, Small: Specialized Memory ALLocators",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "KnvnaIBqlNg",
+   "title": "C++ Siberia 2021: Филипп Хандельянц, Юрий Минаев C++ puzzlers",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "3afor3O102A",
+   "title": "C++ Siberia 2021, Руслан Манаев, Compile-time journey",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "6u46H57BYUg",
+   "title": "C++ Siberia 2021: Антон Полухин, Read me!",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "s4gJRXKrVXE",
+   "title": "Айтяпница: IT иммиграция продолжение",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "V_caqgeB6O8",
+   "title": "Айтяпница: IT иммиграция",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "K9j4RG0Si5M",
+   "title": "Евгений Ерохин — Variable Length Array: Так ли страшен черт, как его малюют?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tJjJbseCXVA",
+   "title": "Guy Davidson — Everything you know about colour is wrong",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "gyZaciuImis",
+   "title": "Titus Winters — Interview and Q&A: ABI, change, and the future",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "gfo28xyTd-c",
+   "title": "Вадим Винник — Воркшоп (часть 2): Метапрограммирование в действии",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fzUrYTTug8Y",
+   "title": "Денис Ярошевский — Первые шаги в SIMD. Реализация STL-алгоритмов с помощью AVX2 vector extensions",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "MvoBtGuYnk4",
+   "title": "Вадим Винник — Воркшоп (часть 1): Метапрограммирование в действии",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GRjViw8A1qg",
+   "title": "Filipp Gelman — Unique_pseudofunction — N overloads for the price of one",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "8y7UuAG3Z0g",
+   "title": "Александр Воронков — Hacking modern CMake",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0BLB7CMrnZc",
+   "title": "Михаил Беляев — Проблемы embedded или как мы от SQLite ушли",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wAyh62VCUKk",
+   "title": "Александр Ганюхин — С++: До и после концептов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vOgyn1jcKGY",
+   "title": "Conor Hoekstra — ITM: My least favorite anti-pattern",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "og1lE-3Vcnc",
+   "title": "Sebastian Theophil — Windows, macOS and the Web",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "c3ZFg0-M1WA",
+   "title": "Роман Русяев, Илья Шишков, Павел Филонов — Дискуссия: Собеседование С++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Z3Vngj1gC5A",
+   "title": "Павел Новиков — Конструкторы и деструкторы: Несколько вещей, которые вы, возможно, захотите узнать",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YTIM6HSSpRU",
+   "title": "Kevlin Henney — Lambda? You keep using that letter",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "OO9iea8O_jg",
+   "title": "Patricia Aas — Trying to build an open source browser in 2020",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "O6DDHyp2VuY",
+   "title": "Евгений Зуев — Архитектура компиляции С++: Проблемы и решения",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GnFRjjVWNCk",
+   "title": "Андрей Аксенов — Про память",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7Ww_vH9y_Mc",
+   "title": "Михаил Кашкаров — Аннотирование ELF-файлов compile-time информацией для последующего анализа",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7CxvXt-EbJQ",
+   "title": "Matt Godbolt — Interview and Q&A: Reluctantly a Verb",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "6Sh9QWdzo58",
+   "title": "Ашот Варданян — SIMD. Производительность, за которую вы уже заплатили",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-RlxhU-W8dY",
+   "title": "Константин Серебряный — Ищем баги в продакшене всем миром: GWP-ASan и что дальше",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "6pb-dqETCwo",
+   "title": "Interview and Q&A with Herb Sutter",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LYr4VcErHU8",
+   "title": "Руслан Манаев — Рефлексия настоящего и будущего",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "4NvRnkz6jVM",
+   "title": "John Lakos — Introducing large-scale C++, volume I: Process and architecture",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "2yIGCKHGPOE",
+   "title": "Evgeny Pats — Effective continuous fuzzing — C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vGWw2YBQzwY",
+   "title": "Sergey Nepomnyachiy — Applying the \"hourglass\" principle in library design",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "z0SpyIkvqlU",
+   "title": "Jason McGuiness — A detailed performance analysis of a simple low-latency trading system",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Z7WuUhPJ-cU",
+   "title": "Алексей Миловидов — Как собирать переносимые бинарники для Linux",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tNSAoUxMZcw",
+   "title": "Вадим Винник — Три этюда о буферизации",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ifQMVC8fAdE",
+   "title": "Danila Kutenin — C++ STL best and worst performance features and how to learn from them",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QPoNyMqexuc",
+   "title": "Евгений Ерохин — Thread Local в C++ как он есть",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wW8Smv-Z5zQ",
+   "title": "Mateusz Pusz — Rethinking the way we do templates in C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "TY-JzplAbD0",
+   "title": "Victor Zverovich — For your in format ion",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "RnVWON7JmQ0",
+   "title": "JeanHeyd Meneide — Burning Silicon: Speed for transcoding in C++23",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "NalyO0Rg868",
+   "title": "Роман Русяев, Антон Полухин — Настоящее и будущее copy elision",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "xCv84sSz204",
+   "title": "Иван Афанасьев — std::to_string faster than light",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "e41KdZ3RTJo",
+   "title": "Антон Квятковский — Type loopholes in C++: Убербаг уровня стандарта",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7WyBAUJ8UA8",
+   "title": "Алексей Веселовский — Анатомия AddressSanitizer",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "a0OlDqtiPs4",
+   "title": "Денис Кормалев — DIY: Thread pool своими руками",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "kJSXhZzEyZU",
+   "title": "Елена Степанова — Как обновить компилятор и не тронуться",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "XzDPfw2W1OA",
+   "title": "Михаил Кашкаров — Применение санитайзеров для полного дистрибутива Linux",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "pe962IGfL_0",
+   "title": "Анастасия Казакова — Экосистема языка C++, новое пришествие",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "zxLFbPiBb0k",
+   "title": "Дискуссия: Обучение C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9-P7rRbsoZc",
+   "title": "Александр Гранин — Как в Haskell: Final Tagless и eDSL на концептах",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "nu8JJEJtsVE",
+   "title": "Евгений Захаров — ECS в UI — правда или вымысел?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "iOeVIkyLGc0",
+   "title": "Сергей Козлов, Евгений Алексеев — C++: Темная сторона",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Bq-GDDfCNB4",
+   "title": "Андрей Карпов — Статический анализ кода в 2020 году",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "m77B1qsg444",
+   "title": "Вячеслав Борилин — Поговорим про KasperskyOS",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "n1Ufg-gTYYw",
+   "title": "Алексей Ткаченко — Имитация регистровых интерфейсов в embedded с помощью исключений",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GPAGiXNVED4",
+   "title": "Михаил Матросов — Как объявить константу в С++?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hPlEN_UtJSI",
+   "title": "Guy Davidson — Teaching linear algebra to C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "TsHDECQ6jYw",
+   "title": "Bjarne Stroustrup — Interview and Q&A with Bjarne Stroustrup",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hC9a8F8qojc",
+   "title": "Утро с C++ Russia / Программный комитет / 12.06.2020",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "jUQe6-60smI",
+   "title": "Утро с C++ Russia / Алексей Веселовский  // 05.06.2020",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "wMUrE1iqFls",
+   "title": "C++ Siberia 2020: Павел Филонов - Защищая C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tL44rnyLQ9Y",
+   "title": "C++ Siberia 2020: Павел Новиков - std::initializer_list — б̶ы̶л̶и̶н̶н̶ы̶й̶ отказ проектирования",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "KOIbecndhE0",
+   "title": "C++ Siberia 2020: Руслан Манаев - Рефлексия настоящего и будущего",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Qfo_6AuOnWQ",
+   "title": "C++ Siberia 2020: Филипп Хандельянц - Обзор C++ кода глазами параноика",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "6fcEIPCa64c",
+   "title": "C++ Siberia 2020: Виталий Брагилевский - Управление ресурсами: линейные типы спешат на помощь",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "E9-scyUdmeI",
+   "title": "C++ Siberia 2020: Антон Полухин - Незаменимый С++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "09wygiy-ONs",
+   "title": "C++ Siberia 2020: Иван Афанасьев - std::to_string(int)faster than light",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "CeVlAPtPZ5s",
+   "title": "C++ Siberia 2020: Тимур Думлер -- Как С++20 меняет подход к написанию кода",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "G_jcBrrYPAs",
+   "title": "Михаил Матросов — Спецификаторы, квалификаторы и шаблоны",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "iE6TpS8UG_w",
+   "title": "Андрей Давыдов — Модули: Изменения в core language",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "5A9NZADhTwc",
+   "title": "Timur Doumler — Type punning in modern C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "1iHs_K2HpGo",
+   "title": "Marshall Clow — Hardening the C++ standard template library",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "h-ExnuD6jms",
+   "title": "Eric Niebler — A unifying abstraction for async in C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "p9iyaU-jP-8",
+   "title": "Ivan Čukić — Compile time type tagging",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "whXYNz0wB6o",
+   "title": "Александр Масленников — Алгоритмическая и микроархитектурная оптимизация C++ приложений",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "EmWsNZqM8Cc",
+   "title": "Александр Ганюхин — Сериализация объектов с блэкджеком и метапрограммированием",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "TW9WeVjwEC4",
+   "title": "Rainer Grimm — The Big Four of C++20",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "X8ouX2xRMv4",
+   "title": "Тимофей Лавренюк — Dart как возможность перенести C++ приложение в web",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "XBUXBYpEedI",
+   "title": "Björn Fahller — Modern techniques for keeping your code DRY",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "iQb6EOk1RM0",
+   "title": "Дмитрий Кожевников — Модули в С++20 — правда или вымысел?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "AA4RI6o0h1U",
+   "title": "Ashot Vardanian — Dive into the general purpose GPU programming",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "2XsLJ34hzuU",
+   "title": "Павел Новиков — Под капотом стандартной библиотеки C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "z7fPxjZKsBY",
+   "title": "Bryce Adelstein Lelbach — The C++20 synchronization library",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "X-UWzqCMEtM",
+   "title": "Андрей Карпов — Преждевременная оптимизация — зло! Да здравствует преждевременная оптимизация!",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "e2-FRFEx8CA",
+   "title": "Juan Pedro Bolívar Puente — Squaring the circle: value oriented design in an object oriented system",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "mkPTreWiglk",
+   "title": "Антон Полухин — C++ трюки из Такси",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "oZwPQte3za8",
+   "title": "Александр Бычук — С++ Enterprise Edition — брокеры сообщений",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LuMNzUaAuhI",
+   "title": "Adi Shavit — Generators, coroutines and other brain-unrolling sweetness",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "r_ZASJFQGQI",
+   "title": "Hana Dusíková — A state of сompile time regular expressions",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Yv4nMocX78Q",
+   "title": "Карина Дорожкина — BareMetal C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "woqF70Gjhlc",
+   "title": "Денис Панин — Как мы начали использовать vcpkg",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LLCgPUYLkSE",
+   "title": "Guy Davidson — Teaching geometry to C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ItemByR4PRg",
+   "title": "Роман Русяев — Исключения C++ через призму компиляторных оптимизаций",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "FuRtboUjCag",
+   "title": "Кирилл Тихонов — Автоматизируй это",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "zzkpTbJiFPM",
+   "title": "Arno Schoedl — The C++ rvalue lifetime disaster",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Xtk_JXDqmxo",
+   "title": "Sean Parent — Better code: Relationships",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "8pO5F8dP5sk",
+   "title": "C++ Russia — Павел Филонов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "D3GC0iNSMJo",
+   "title": "C++ Russia — Анастасия Казакова",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "k17Q08nAXJI",
+   "title": "C++ Russia — Сергей Платонов.",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "04HcVuqlZ5E",
+   "title": "Ivan Čukić—Move only C++ design",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "q39PHTJDaLE",
+   "title": "Александр Гранин — Монадические парсеры",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "UQyA8P1mHoc",
+   "title": "Алексей Малов — Рецепты использования умных указателей",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "pCUfOExRM4I",
+   "title": "Алексей Миловидов—Не слишком глупые указатели в ClickHouse",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "k26IOUaz2es",
+   "title": "Кирилл Тихонов — Оптимизации времени компиляции. Даем больше информации компилятору",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "seDJT66BJJo",
+   "title": "Павел Новиков — Асинхронная разработка на C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "DIH-9ae_3DE",
+   "title": "Руслан Арутюнян — Modern C++ allocators",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7qCtCXxpgfw",
+   "title": "Сергей Федоров—Шаблоны C++ и базы данных",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dbFfpTp3EhA",
+   "title": "Juan Pedro Bolívar Puente — Postmodern immutable data structures",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "5rRLHRRqg5A",
+   "title": "Viktor Kirilov — The hitchhiker's guide to faster builds",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "HYENjkZvsrM",
+   "title": "Vittorio Romeo — Higher-order functions and function_ref",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vYzjV0xSqJE",
+   "title": "Андрей Давыдов — Концепты: упрощаем реализацию классов std utility",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "udTEfwCkmaw",
+   "title": "Андрей Давыдов — Метапрограммирование, щадящее компилятор",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LZflL44SVVY",
+   "title": "Антон Полухин — Незаменимый С++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "vpPgC4cPja0",
+   "title": "Илья Богданов — Язык программирования Rust — обзор экосистемы",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "4ewl9LJXaZQ",
+   "title": "Сергей Садовников — Метаклассы в C++17: фантастика? Реальность!",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "qE4AxHg_H_A",
+   "title": "Rainer Grimm — Concurrency and parallelism in C++17 and C++20/23",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "aqQT3J16OxI",
+   "title": "Javier García Sogo — ABI compatibility is not a MAJOR problem",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "2jJumNzcp6Y",
+   "title": "Timur Doumler — Initialisation in modern C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "PGOvl0dH8lM",
+   "title": "Михаил Матросов, Александр Воронков — Как апгрейдили компилятор и поддерживали кроссплатформенность",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "h-zy1hBqT74",
+   "title": "Nicolai Josuttis — C++17 — the biggest traps",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ZUmc45Njs9U",
+   "title": "Олег Фатхиев — Эволюция метапрограммирования: как правильно работать со списками типов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "_1Nuae9EvhY",
+   "title": "Андрей Карпов — На что нужно обратить внимание при обзоре кода разрабатываемой библиотеки",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QOJ2hsop6hM",
+   "title": "Alexander Titov — Know your hardware: CPU memory hierarchy",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "g2iyNH2Gh1k",
+   "title": "C++ Siberia 2019: Антон Полухин, C++ на практике",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "aczfcRhXrzI",
+   "title": "C++ Siberia 2019: Максим Хижинский, Hazard Pointer внутри и снаружи",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "IF51Gsu3Cec",
+   "title": "C++ Siberia 2019: Олег Фатхиев, Эволюция метапрограммирования: списки типов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-AsZPAfV93Q",
+   "title": "C++ Павел Филонов: Обучаем на Python, применяем на C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dig9jrcCmLU",
+   "title": "C++ Siberia 2019: Сергей Видюк, Нестандартный future/promise",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "BEmwnPGfcTU",
+   "title": "C++ Siberia 2019: Александр Гранин, Настоящее и будущее функционального программирования на C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "TcukGes8ViA",
+   "title": "C++ Siberia 2019: Алексей Кутумов, Опыт управления 3rd-party библиотеками",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "qScWEAi0yXw",
+   "title": "C++ Siberia 2019: Ivan Čukić, New C++ features for writing DSLs",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ugBE79lcuP8",
+   "title": "C++ Siberia 2019: Александр Титов, Знай свое \"железо\": иерархия памяти",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "lm7stsgkNqs",
+   "title": "C++ Siberia 2019: Игорь Лобанчиков, Многопоточность в играх",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0JYJDYTwNAM",
+   "title": "C++ Siberia 2019: Евгений Рыжков, Современные технологии статического анализа кода",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "2MQVKHMn7vw",
+   "title": "C++ Siberia 2019: Игнат Ворошилов, Возможности С++ для программирования микроконтроллеров",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fFyN_NLVL-o",
+   "title": "Встреча C++ User Group в Москве: Василий Куликов, Умри, но обработай: пишем отказоустойчивый сервис",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ORygHFn2uJk",
+   "title": "C++ Russia 2018:  Сергей Васильев,  Статический анализ: ищем ошибки... и уязвимости?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "g7dno0SupKY",
+   "title": "C++ Russia 2018:  Иван Пузыревский, Асинхронность в программировании",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "oHA1W2OJgXA",
+   "title": "C++ Russia 2018:  Rainer Grimm,  Best Practices for Concurrency in Modern C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "nnGSa883Mhw",
+   "title": "C++ Russia 2018:  Дмитрий Кожевников,  Подводные камни CMake и где они обитают",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "hGaZ0gr1bh8",
+   "title": "C++ Russia 2018:  Павел Булатов,  Переход на WebAssembly: стоит ли игра свеч?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "gtSxEMTubbE",
+   "title": "C++ Russia 2018:  Евгений Зуев,  Semantic API for C++ programms",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "eW9HMpzCFdE",
+   "title": "C++ Russia 2018:  Евгений Охотников,  Акторы на C++: стоило ли оно того?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dZyH01tyIsA",
+   "title": "C++ Russia 2018:  Ivan Čukić, 2020: A void_t odyssey",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VPOdXExEOXA",
+   "title": "C++ Russia 2018:  Dietmar Kühl, Concept Based Testing",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QU63wpGBvjE",
+   "title": "C++ Russia 2018:  Андрей Карпов, Эффективный C++ (Маерс тут ни при чём :)",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "BOHewKTd1DE",
+   "title": "C++ Russia 2018:  Алексей Малов,  Опыт применения современного C++ в разработке desktop-приложений",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "AkzFp6PW5iA",
+   "title": "C++ Russia 2018:  Сергей Шамбир,  Когда хорош процедурный C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "1Icr9ht_hhk",
+   "title": "C++ Russia 2018:  Simon Brand,  Modern C++ Parallelism from CPU to GPU",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YyUEVTXhYt4",
+   "title": "C++ Russia 2018:  Daveed Vandevoorde,  Reflective Metaprogramming in C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tO_drboJfxs",
+   "title": "C++ Russia 2018: Jonathan Boccara,  105 STL Algorithms in Less Than an Hour",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "i87W3KyZgPw",
+   "title": "C++ Russia 2018:  Фёдор Короткий, Память – идеальная абстракция",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "e51Fr42EV9c",
+   "title": "C++ Russia 2018:  Анастасия Казакова,  Отладка кода на C++, без запуска и компиляции",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "aN2MBmR6B3g",
+   "title": "C++ Russia 2018:  Дмитрий Банщиков,  Разделяемые библиотеки без внешних зависимостей",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "RKjvIZQO71c",
+   "title": "C++ Russia 2018:  Victor Ciura,  Enough string_view to hang ourselves",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "JygTADfFQ2U",
+   "title": "C++ Russia 2018: Иван Пономарёв, Crash репорты Android NDK",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-s0zYXGCfJk",
+   "title": "C++ Russia 2018:  Borislav Stanimirov,  DynaMix: A New Take on Polymorphism",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-D6tMUBFIC4",
+   "title": "C++ Russia 2018: Vadim Vinnik, Collection Processing. Single essence, multiple manifestations",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "uOtYE3RLm2A",
+   "title": "C++ Russia 2018: Дмитрий Соколов,  Кодогенерация как рефлексия для бедных",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "mhiAXYprh34",
+   "title": "C++ Russia 2018:  Илья Шишков,  Как научить языку C++: опыт создания курсов на Coursera",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "kUbWYdlS9v0",
+   "title": "C++ Russia 2018:  Денис Панин,  Практическое метапрограммирование: пишем гетерогенную хэш-таблицу",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dY9CFugqXmo",
+   "title": "C++ Russia 2018:  Viktor Kirilov,  Interactive C++ Compilation (REPL): The Lean Way",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dFquxC6qTSA",
+   "title": "C++ Russia 2018:: Алексей Салмин , Memory Management Tips & Tricks",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "VHZPcz8HwZs",
+   "title": "C++ Russia 2018: Александр Гранин,  Функциональный подход к Software Transactional Memory",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ULkwKsag0Yk",
+   "title": "C++ Russia 2018:  Herb Sutter, New in C++20: The spaceship operator",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "OI0YFgEscGQ",
+   "title": "C++ Russia 2018: Arno Schödl,  From Iterators To Ranges",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "CGwk3i1bGQI",
+   "title": "C++ Russia 2018:  Andrei Alexandrescu, Expect the expected",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "5dL-fqrg1ZE",
+   "title": "C++ Russia 2018:  Mikhail Matrosov,  Versatile C++ applied",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "04eXK4dMB1I",
+   "title": "C++ Russia 2018:  Евгений Лукьянец,  Сборка в Docker с использованием Conan",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "aI64OFHJDc4",
+   "title": "C++ Russia 2018: Jon Kalb,  C++ Today: The Beast is Back",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "8ihLJFkrZvU",
+   "title": "Денис Панин, Практическое метапрограммирование: пишем гетерогенную хэш-таблицу",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ZyANpBUybDs",
+   "title": "Интервью с Григорием Демченко",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "OkKOiAesnaY",
+   "title": "Interview with Sean Parent",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "I0oerm0MYQY",
+   "title": "Александр Фокин, C++17, который мы заслужили",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "EoX82TEz2sQ",
+   "title": "Алексей Миловидов, Как устроены хэш-таблицы в ClickHouse",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "8A0HKZ4cvMQ",
+   "title": "Сергей Шамбир, Как построить сетевую подсистему для RESTful API на CURL",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fdt2zJpjk9Y",
+   "title": "Виталий Минко, Автоматическая генерация исходных текстов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "YCthpT3cF1U",
+   "title": "Кирилл Плешивцев, PGO: уход и кормление",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fs6KV9iNi_U",
+   "title": "Денис Панин, C++14 консоль для сетевого оборудования",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "udifvhJ-3B0",
+   "title": "Ivan Cukic, Keynote",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "QhwPSRiPmUA",
+   "title": "Алексей Малов, Как современные возможности C++ облегчают повседневную разработку",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "oz5BAFnqDP4",
+   "title": "C++ Russia 2017: Rainer Grimm, Programming at compile time",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "rJWSSWYL83U",
+   "title": "C++ Russia 2017: Антон Полухин, Как делать не надо: C++ велосипедостроение для профессионалов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "LuaNbkRPGRo",
+   "title": "C++ Russia 2017: Михаил Матросов, Повседневный С++: алгоритмы и итераторы",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Z0EStxQjh-o",
+   "title": "C++ Russia 2017: Максим Хижинский, Итераторы в lock-free структурах данных",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "WHgXn_ufY90",
+   "title": "C++ Russia 2017: Юрий Ефимочев, clang-tidy: путешествие внутрь C++ Abstract Syntax Tree",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9WvGvlTrCmE",
+   "title": "C++ Russia 2017: Илья Шишков, Фитнес для вашего кода: как держать его в форме",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "75MMWFqIkRg",
+   "title": "C++ Russia 2017: Ivan Cukic, Going functional",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "mnH_-qFU5E0",
+   "title": "C++ Russia 2017: Григорий Демченко, Универсальный адаптер",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "OYOR_Xvpufk",
+   "title": "C++ Russia 2017: Evgeniy Muralev, Mark Vince, Working with the compiler, not against it",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "NVUZ-U2QAbc",
+   "title": "C++ Russia 2017: Евгений Зуев: С++ в России: Стандарт языка и его реализация",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "apEQiZuPX8o",
+   "title": "C++ Russia 2017: Андрей Карпов, Евгений Рыжков, Как потратить 10 лет на разработку анализатора кода",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "9fWDTbXnWaw",
+   "title": "C++ Russia 2017: Евгений Охотников, Для чего мы делали собственный акторный фреймворк?",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "SoQAGI5Bjvs",
+   "title": "C++ Russia 2017: Евгений Крутько, C++17: параллельная версия стандартных алгоритмов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "FD30Qzd6ylk",
+   "title": "C++ Russia 2017: Дмитрий Вьюков, Fuzzing: The New Unit Testing",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "_cRgChvEYoE",
+   "title": "C++ Russia 2017: Денис Кормалев, История одного бага",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Q3xtKUp6cAo",
+   "title": "C++ Russia 2017: Антон Наумович, Гарантии качества для крупных С++ проектов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "ihpfu0TV3Q8",
+   "title": "C++ Russia 2017: Антон Бикинеев, Reflection in C++Next",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "Vzt6zddqxZo",
+   "title": "C++ Russia 2017: Алексей Кутумов, C++ без исключений, часть 3",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "a7r3A4pd5Ew",
+   "title": "C++ Russia 2017: Руслан Морозов,  Внедрение практик безопасного кодирования",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "WCJcY-YmlnM",
+   "title": "C++ Russia 2017: Роман Орлов,  Догнать и перегнать boost::lexical_cast",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "x6DN6DrgSDc",
+   "title": "C++ Russia 2017: Сергей Шамбир, Адаптация Promise/A+ для взаимодействия между C++ и Javascript",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "DyLwdl_6vmU",
+   "title": "C++ Russia 2017: Сергей Зубков, C++ Core Guidelines",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "6AoifPeOAXM",
+   "title": "C++ Russia 2017: Timur Doumler, Readable Modern C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "6kOG4fvVCwI",
+   "title": "C++ Russia 2017: Василий Сорокин, Простой REST сервер на Qt с рефлексией",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0kDgcvyAIsU",
+   "title": "C++ Russia 2017: Виктор Ястребов, Повышение качества разработки c использованием юнит-тестов",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "nkXw2A9YoM0",
+   "title": "Дмитрий Кашицын | Вывод типов в динамических и не очень языках | Часть II",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "FUdFYYK14yw",
+   "title": "Дмитрий Кашицын | Вывод типов в динамических и не очень языках | Часть I",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "FctAtkj3yrs",
+   "title": "Лев Казаркин | Удивительные приключения регистров SSE или в поисках одного бага",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "K_YkyXeZ8tU",
+   "title": "Иван Афанасьев | C++ performance testing tool. Анализ и практика",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "XWi8WNM4PHQ",
+   "title": "Григорий Демченко | Асинхронность и неблокирующая синхронизация",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "W9DBJunyZyQ",
+   "title": "Павел Филонов | Разделяй и управляй вместе с Conan.io",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "JkhiQ9_0BRY",
+   "title": "Денис Кандров, Пушкова Евгения | QSpec: тестирование графических приложений на Qt",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GK9gtIrJaBk",
+   "title": "Полухин Антон | C++17",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "U6n08FZqLQw",
+   "title": "Алексей Кутумов | Coroutines everywhere",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "7wOs9XRTJnc",
+   "title": "Павел Беликов | Как избежать ошибок, используя современный C++",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "dr9sxBNrEGc",
+   "title": "Sean Parent | Keynote talk at C++ Russia, 2015",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "SjtjLTioxaY",
+   "title": "Максим Хижинский | Конкурентные ассоциативные контейнеры",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "37SX3ydVoR0",
+   "title": "Игорь Гусаров, Александр Леденев | Оптимизация трассирования с использованием Expression templates.",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "fJ4WzUPCT7k",
+   "title": "Mikhail Matrosov | С++ without new and delete",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "EqbfYRNwNqs",
+   "title": "Константин Облаков | Практика Lock-free. RealTime-сервер",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "XFpg7puOqfc",
+   "title": "Антон Бикинеев | Writing good std::future",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "0GONPPWMODU",
+   "title": "Антон Полухин | Библиотека Boost с нуля на примере Boost.DLL",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "k_QQLwx4DPk",
+   "title": "Guntram Berti | Generic programming",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "zacEt5ZCVgI",
+   "title": "Григорий Демченко | Distributed Portals Using Coroutines",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "GN5IV8mQtMY",
+   "title": "Bartosz Milewski | Categories for the working cpp programmer",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "-3TOGyTsI8s",
+   "title": "Андрей Карпов | Цена ошибки",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "IwaCOTRRr1E",
+   "title": "Ivan Čukić | Natural Task Scheduling Using Futures and Continuations",
+   "duration": "",
+   "age": ""
+  },
+  {
+   "videoId": "tGnfh9_5BQs",
+   "title": "Денис Кормалёв | Метаобъектная система Qt",
+   "duration": "",
+   "age": ""
+  }
+ ]
+}

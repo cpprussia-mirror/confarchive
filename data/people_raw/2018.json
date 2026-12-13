@@ -1,0 +1,280 @@
+[
+ {
+  "name": "Александр Гранин",
+  "bio": "Любитель функционального программирования, хаскеллист. Интересуется системами искусственного интеллекта, цифровыми видами искусства, геймдевом.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/aleksandr-granin/photo.jpg",
+  "id": "aleksandr-granin",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/aleksandr-granin.html",
+  "name_fallback": "Александр Гранин"
+ },
+ {
+  "name": "Алексей Малов",
+  "bio": "Главный архитектор в отделе разработки Desktop-приложений компании iSpring Solutions. Под его руководством было разработано около десятка программных продуктов для электронного обучения и создания онлайн-презентаций.\n\nАвтор курсов по объектно-ориентированному программированию, объектно-ориентированному проектированию и компьютерной графике в Поволжском Государственном Технологическом Университете и Институте Программных Систем.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/alexey-malov/photo.jpg",
+  "id": "alexey-malov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/alexey-malov.html",
+  "name_fallback": "Алексей Малов"
+ },
+ {
+  "name": "Алексей Салмин",
+  "bio": "Закончил ММФ НГУ, занимался символьными вычислениями и статическим анализом, работал в Intel в Новосибирске. С 2016 года работает в московском офисе Яндекса, разрабатывает back-end realtime поиска.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/alexey-salmin/salmin.jpg",
+  "id": "alexey-salmin",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/alexey-salmin.html",
+  "name_fallback": "Алексей Салмин",
+  "name_ru": "Алексей Салмин"
+ },
+ {
+  "name": "Анастасия Казакова",
+  "bio": "Имеет опыт более 8 лет в коммерческой разработке на C и C++. В прошлом занималась разработкой систем реального времени и встроенных систем, а также исследовательскими задачами в области сетевого трафика. Анастасия уверена в том, что разработка – процесс творческий, а рутинные задачи должны быть переданы “умным” инструментам. Поэтому сейчас она является частью команды JetBrains и работает менеджером по продуктовому маркетингу продукта CLion. Уже больше года занимается организацией встреч Питерского сообщества C++ разработчиков (https://www.meetup.com/St-Petersburg-CPP-User-Group/).",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/anastasia-kazakova/photo2.png",
+  "id": "anastasia-kazakova",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/anastasia-kazakova.html",
+  "name_fallback": "Анастасия Казакова"
+ },
+ {
+  "name": "Andrei Alexandrescu",
+  "bio": "Romanian-born Computer Scientist Andrei Alexandrescu is an expert in a broad range of topics including software systems design and implementation, programming language design, library design, all aspects of the C++ and D programming languages, Machine Learning, and Natural Language Processing. His creative approach to problem solving, broad knowledge, and charismatic presence make Andrei a sought-after invited speaker at conferences worldwide.\n\nAndrei's books and articles have had a marked influence in the software industry. He is the author of such best-sellers as \"Modern C++ Design\", \"C++ Coding Standards\" (in co-authorship with Herb Sutter), \"The D Programming Language\", along with the articles like \"Simplify Your Exception-Safe Code - Forever\" (in co-authorship with Petru Marginean) and \"Mojo: Move of Joint Objects\". The full list can be found here: http://erdani.com/index.php/articles/",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/andrei-alexandrescu/andrei.jpg",
+  "id": "andrei-alexandrescu",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/andrei-alexandrescu.html",
+  "name_fallback": "Andrei Alexandrescu"
+ },
+ {
+  "name": "Андрей Карпов",
+  "bio": "Andrey Karpov, Cand.Sc. (Physics and Mathematics), CTO at OOO \"Program Verification Systems\". Andrey has developed resource-intensive parallel applications for simulation of gas-dynamic processes and visualization of large data sets. At present, he develops specialized static code analyzer PVS-Studio designed for building effective and efficient resource-intensive applications. Andrey is the author of a great number of articles on various aspects of writing safe 64-bit and parallel code in C++. He is also a Visual C++ MVP. These are some of the most interesting articles written by Andrey:\n\nАндрей Карпов к.ф.-м.н., технический директор компании ООО «Системы программной верификации». Имеет практический опыт разработки ресурсоемких параллельных приложений в области численного моделирования газодинамических процессов и визуализации больших объемов данных. На данный момент занят в создании специализированного статического анализатора кода PVS-Studio, предназначенного для создания эффективных ресурсоемких приложений. Является автором множества статей, посвященных вопросам написания безопасного 64-битного и параллельного кода на языке Си++. MVP в категории Visual C++. Некоторые из наиболее интересных статей:",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/andrey-karpov/andrey_karpov-e1418215143325.png",
+  "id": "andrey-karpov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/andrey-karpov.html",
+  "name_fallback": "Андрей Карпов"
+ },
+ {
+  "name": "",
+  "bio": "think-cell is the de facto standard when it comes to professional presentations in Microsoft PowerPoint. Arno is responsible for the design, architecture and development of all the software products. He oversees think-cell’s R&D team, Quality Assurance and Customer Care.\n\nBefore founding think-cell, Arno worked at Microsoft Research and McKinsey & Company. Arno studied computer science and management and holds a Ph.D. from the Georgia Institute of Technology with a specialization in Computer Graphics.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/arno-schodl/Arno.jpg",
+  "id": "arno-schodl",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/arno-schodl.html",
+  "name_fallback": "Arno Schödl"
+ },
+ {
+  "name": "Borislav Stanimirov",
+  "bio": "Borislav has been a C++ programmer for 15 years. In the past 11 he has been programming video games. He has worked on C++ software for all kinds of platforms: desktops, mobile devices, servers, and browsers. His main interests are software architecture and design, programming languages, and open-source software.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/borislav-stanimirov/photo.jpg",
+  "id": "borislav-stanimirov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/borislav-stanimirov.html",
+  "name_fallback": "Borislav Stanimirov",
+  "name_ru": "Borislav Stanimirov"
+ },
+ {
+  "name": "Daveed Vandevoorde",
+  "bio": "Belgian computer scientist who lives near Princeton, NJ, USA. He is vice-president of engineering at the Edison Design Group (EDG), where he contributes primarily to the implementation of their C++ compiler front end. He is an active member of the C++ standardization committee where he primarily contributes to the core language evolution work.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/daveed-vandevoorde/61OOPthScCL._UX250_.jpg",
+  "id": "daveed-vandevoorde",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/daveed-vandevoorde.html",
+  "name_fallback": "Daveed Vandevoorde"
+ },
+ {
+  "name": "Денис Панин",
+  "bio": "System software engineer в московском офисе корпорации NVIDIA.\n\nРазрабатывает систему виртуализации приложений для Windows, используя шаблонное метапрограммирование даже в драйверах.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/denis-panin/photo.jpg",
+  "id": "denis-panin",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/denis-panin.html",
+  "name_fallback": "Денис Панин"
+ },
+ {
+  "name": "Dietmar Kühl",
+  "bio": "Dietmar Kühl is a senior software developer at Bloomberg L.P. working on the data distribution environment used both internally and by enterprise installations at clients. Before joining Bloomberg he has done mainly consulting for software projects in the finance area. He is a regular attendee of the ANSI/ISO C++ standards committee, presents at conferences, and he used to be a moderator of the newsgroup comp.lang.c++.moderated. He frequently answers questions on Stackoverflow.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/dietmar-kuhl/dk-portrait.png.jpeg",
+  "id": "dietmar-kuhl",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/dietmar-kuhl.html",
+  "name_fallback": "Dietmar Kühl"
+ },
+ {
+  "name": "Дмитрий Соколов",
+  "bio": "Ведущий специалист лаборатории \"Телеком\" в компании \"Петер-Сервис\". Разработчик online charging system, системы контроля баланса и управления услугами в режиме реального времени.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/dmitrij-sokolov/photo.jpg",
+  "id": "dmitrij-sokolov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/dmitrij-sokolov.html",
+  "name_fallback": "Дмитрий Соколов",
+  "name_ru": "Дмитрий Соколов"
+ },
+ {
+  "name": "Дмитрий Кожевников",
+  "bio": "Работает в компании JetBrains над поддержкой языка C++ в CLion IDE. Активно следит за новостями и тенденциями в сообществе C++, как из любопытства, так и получая разнообразную обратную связь от пользователей продукта.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/dmitriy-kozhevnikov/photo1.png",
+  "id": "dmitriy-kozhevnikov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/dmitriy-kozhevnikov.html",
+  "name_fallback": "Дмитрий Кожевников"
+ },
+ {
+  "name": "Дмитрий Банщиков",
+  "bio": "Дмитрий прошел путь от сотрудника службы технической поддержки хостинг провайдера до системного администратора UNIX, после чего переключился на разработку и последние шесть лет использует C/C++ в разнообразных userspace/kernelspace проектах для UNIX, связанных с безопасностью и не только. Считает что опыт системного администрирования помогает в разработке и позволяет видеть задачи более полно. В настоящее время занимается решением околосетевых задач в Вконтакте.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/dmitry-banschikov/photo_2018-01-19_11-52-16.jpg",
+  "id": "dmitry-banschikov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/dmitry-banschikov.html",
+  "name_fallback": "Дмитрий Банщиков",
+  "name_ru": "Дмитрий Банщиков"
+ },
+ {
+  "name": "Евгений Лукьянец",
+  "bio": "Окончил бакалавриат и магистратуру на кафедре КТ в ИТМО в 2013-ом и 2015-ом годах соответственно, в данный момент являюсь аспирантом кафедры РИС в ИТМО.\n\n5 лет работаю в научно-исследовательском департаменте ООО «Группа Компаний ЦРТ» на должности программиста на C++ в проекте разработки SDK распознавания лиц.\n\nLet's make the world a better place! (Silicon Valley)",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/evgenij-luk'janec/lukyanets.jpg",
+  "id": "evgenij-luk'janec",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/evgenij-luk'janec.html",
+  "name_fallback": "Евгений Лукьянец"
+ },
+ {
+  "name": "Евгений Зуев",
+  "bio": "Разработчик software с более чем тридцатилетним стажем. Работал в МГУ, в технологических институтах Цюриха (ETH) и Лозанны (EPFL), а также в различных компаниях в России и за рубежом. В настоящее время профессор университета Иннополис. Автор большого числа публикаций и нескольких книг по программированию.\n\nСфера профессиональных интересов – семантика языков программирования, проектирование и реализация компиляторов ЯП и других языко-ориентированных инструментов. Среди наиболее значимых достижений – участие в таких проектах, как создание компилятора полного стандарта языка С++ (компания Интерстрон, Москва, 2000), реализация компилятора языка Zonnon для .NET (ETH Zurich, 2005), реализация прототипа компилятора Swift для платформы Tizen (Samsung Research Institute, Москва, 2015).",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/evgenij-zuev/zuev.jpg",
+  "id": "evgenij-zuev",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/evgenij-zuev.html",
+  "name_fallback": "Евгений Зуев"
+ },
+ {
+  "name": "Евгений Охотников",
+  "bio": "Разработчик с более чем 20-летним стажем. Участвовал в создании различных 24/7-систем в области АСУТП, телекома и платежных сервисов. В последние годы занимается OpenSource-инструментарием для упрощения разработки многопоточных приложений на языке C++.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/evgeniy-okhotnikov/photo.png",
+  "id": "evgeniy-okhotnikov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/evgeniy-okhotnikov.html",
+  "name_fallback": "Евгений Охотников"
+ },
+ {
+  "name": "Фёдор Короткий",
+  "bio": "Выпускник Физтеха. Занимался High Frequency Trading на московской бирже. Работает в Яндексе, разрабатывает систему хранения и обработки данных YT. Преподаёт С++ на первом курсе школы анализа данных.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/fedor-korotkiy/photo.jpg",
+  "id": "fedor-korotkiy",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/fedor-korotkiy.html",
+  "name_fallback": "Фёдор Короткий"
+ },
+ {
+  "name": "Herb Sutter",
+  "bio": "Herb Sutter is chair of the ISO C++ committee and a software architect at Microsoft. He is the designer or codesigner of several features that are now part of the C++ standard (or draft standard), including lambda functions, operator<=>, Parallel STL, atomics, the C++ memory model, delegating constructors, override, final, nullptr, atomic_shared_ptr, and others.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/herb-sutter/avatar.jpg.320x320px.jpg",
+  "id": "herb-sutter",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/herb-sutter.html",
+  "name_fallback": "Herb Sutter"
+ },
+ {
+  "name": "Илья Шишков",
+  "bio": "Старший разработчик отдела безопасного поиска компании Яндекс.\n\nВ 2016 году представлял на С++ России доклад о принципах создания тестируемого кода.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/ilya-shishkov/photo.jpg",
+  "id": "ilya-shishkov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/ilya-shishkov.html",
+  "name_fallback": "Илья Шишков"
+ },
+ {
+  "name": "Ivan Čukić",
+  "bio": "Doctoral candidate (Ph.D.c.) at the Computer Science department of the Faculty of Mathematics, University of Belgrade with main research revolving around the programming language design.\n\nHave been a long time KDE contributor mainly working on the Plasma workspace, and lower-level frameworks for tracking and managing user actions. Maintainer of KActivities, Contour daemon and Lancelot.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/ivan-cukic/photo.jpg",
+  "id": "ivan-cukic",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/ivan-cukic.html",
+  "name_fallback": "Ivan Čukić"
+ },
+ {
+  "name": "Иван Пономарёв",
+  "bio": "Ведущий программист под мобильные платформы компании Аквелон. Позади более 5 лет опыта в игровой индустрии со специализацией на кроссплатформенной разработке под мобильные устройства с использованием C/C++. С проблемой сбора информации об ошибках в NDK-коде знаком не понаслышке.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/ivan-ponomarev/photo.jpg",
+  "id": "ivan-ponomarev",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/ivan-ponomarev.html",
+  "name_fallback": "Иван Пономарёв"
+ },
+ {
+  "name": "Иван Пузыревский",
+  "bio": "Начал работать в Яндексе в 2009 году в отделе лингвистических технологий в Поиске. Сейчас занимается разработкой систем распределённого хранения и обработки данных. Выпускник кафедры математической логики и теории алгоритмов механико-математического факультета МГУ. Преподаватель ШАД.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/ivan-puzyrevskiy/300.jpg",
+  "id": "ivan-puzyrevskiy",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/ivan-puzyrevskiy.html",
+  "name_fallback": "Иван Пузыревский"
+ },
+ {
+  "name": "Jon Kalb",
+  "bio": "Jon has been programming in C++ for more than twenty years. During the last two decades he has written C++ for Amazon, Apple, Dow Chemical, Intuit, Lotus, Microsoft, Netscape, Sun, Yahoo! and a number of companies that you’ve never heard of.\n\nJon programs the C++ Track of the Silicon Valley Code Camp, is co-chair of C++ Now (aka BoostCon), and the chair of the Boost Steering Committee.\n\nMicrosoft gave Jon their Most Valuable Professional award in 2014.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/jon-kalb/kalb.jpg",
+  "id": "jon-kalb",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/jon-kalb.html",
+  "name_fallback": "Jon Kalb",
+  "name_ru": "Jon Kalb"
+ },
+ {
+  "name": "Jonathan Boccara",
+  "bio": "Jonathan Boccara is passionate about C++ and in particular about writing expressive code. For this reason he has dedicated his blog, Fluent C++, to this topic. Jonathan is a senior developer at Murex, where he works on large financial C++ codebases. He also gives trainings on C++ every day in his company, in the short format called \"Dailies\".",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/jonathan-boccara/jobo.jpg",
+  "id": "jonathan-boccara",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/jonathan-boccara.html",
+  "name_fallback": "Jonathan Boccara",
+  "name_ru": "Jonathan Boccara"
+ },
+ {
+  "name": "Mikhail Matrosov",
+  "bio": "Выпускник ВМК МГУ. Работал там же в лаборатории Компьютерной Графики и Мультимедиа. Занимался обработкой изображений, компьютерным зрением и теорией цвета.\n\nВ настоящий момент технический менеджер в московском R&D офисе компании Align Technology. Развиваю платформу 3D CAD-системы для дизайна ортодонтических приспособлений, которой пользуются около сотни С++ разработчиков.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/mikhail-matrosov/photo.jpg",
+  "id": "mikhail-matrosov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/mikhail-matrosov.html",
+  "name_fallback": "Mikhail Matrosov"
+ },
+ {
+  "name": "Павел Булатов",
+  "bio": "С++ разработчик в компании IQ Option. Последний год занимаюсь портированием трейдрума IQ Option в браузерах и его поддержкой. Увлекаюсь разработкой игр для саморазвития и изучения новых технологий.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/pavel-bulatov/photo.jpg",
+  "id": "pavel-bulatov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/pavel-bulatov.html",
+  "name_fallback": "Павел Булатов"
+ },
+ {
+  "name": "Rainer Grimm",
+  "bio": "Rainer Grimm has worked as a software architect, team lead and instructor for about 20 years. In his spare time he likes to write articles about C++, Python and Haskell, but he also likes to speak at conferences. He publishes very often on his blog \"Modern C++\". Now he is a trainer giving seminars to modern C++ and Python. His books \"C++11 für Programmierer \", \"C++\" and \"C++ - Standardbiliothek\" , and the \"The C++ Standard Library\" were published by O'Reilly and Leanpub.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/rainer-grimm/photo.jpg",
+  "id": "rainer-grimm",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/rainer-grimm.html",
+  "name_fallback": "Rainer Grimm"
+ },
+ {
+  "name": "Сергей Шамбир",
+  "bio": "Ведущий инженер-программист в iSpring, увлечённый языком C++, духом OpenSource и наставничеством.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/sergey-shambir/photo.jpg",
+  "id": "sergey-shambir",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/sergey-shambir.html",
+  "name_fallback": "Сергей Шамбир"
+ },
+ {
+  "name": "Сергей Васильев",
+  "bio": "Сергей Васильев - ведущий разработчик в команде статического анализатора кода PVS-Studio. Автор статей про поиск ошибок в open-source проектах. Участвует в разработке как C#, так и C++ анализаторов. Находил ошибки в Mono, Xamarin.Forms, Firebird, MySQL, PostgreSQL и многих других проектах. С его статьёй про Roslyn рекомендуется ознакомиться всем, кто интересуется не -только использованием, но и написанием собственных анализаторов кода.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/sergey-vasiliev/vasiliev.jpg",
+  "id": "sergey-vasiliev",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/sergey-vasiliev.html",
+  "name_fallback": "Сергей Васильев"
+ },
+ {
+  "name": "Simon Brand",
+  "bio": "I am a GPGPU toolchain developer with particular interest in C++. I have an unhealthy love of template metaprogramming and the dark corners of the language and can usually be found on Stack Overflow, the C++ Slack channel, or the C++ Edinburgh Meetups which I co-organise.\n\nI welcome all discussion of language lawyering, template hacks, beer, whisky, experimental cinema and Carly Rae Jepsen.",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/simon-brand/sibr.jpeg",
+  "id": "simon-brand",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/simon-brand.html",
+  "name_fallback": "Simon Brand"
+ },
+ {
+  "name": "Вадим Винник",
+  "bio": "",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/vadim-vinnik/vinnik.jpg",
+  "id": "vadim-vinnik",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/vadim-vinnik.html",
+  "name_fallback": "Вадим Винник"
+ },
+ {
+  "name": "Victor Ciura",
+  "bio": "Senior Software Engineer at CAPHYON and Technical Lead on the Advanced Installer team (http://www.advancedinstaller.com).\n\nFor over a decade, he designed and implemented several core components and libraries of Advanced Installer.\n\nHe’s a regular guest at Computer Science Department of his Alma Mater, University of Craiova, where he gives student lectures & workshops on “Using C++STL for Competitive Programming and Software Development”.\n\nCurrently, he spends most of his time working with his team on improving and extending the repackaging and virtualization technologies in Advanced Installer IDE, helping clients migrate their Win32 desktop apps to the Windows Store (AppX).",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/victor-ciura/VictorCiura.jpg",
+  "id": "victor-ciura",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/victor-ciura.html",
+  "name_fallback": "Victor Ciura"
+ },
+ {
+  "name": "Viktor Kirilov",
+  "bio": "With 4 years of professional experience with C++ in the games and VFX industries, Viktor currently spends his time writing open source software (since 01.01.2016) - and occasionally doing some contract work. His interests are the making of games and game engines, high performance code, data oriented design, minimizing friction and incorporating good practices in the software development process such as testing and the use of modern tools like static analysis or instrumentation. Viktor is from Sofia, Bulgaria and his profession is his hobby. Personal website: http://onqtam.com/",
+  "photo": "https://2018.cppconf-piter.ru/speakers_data/viktor-kirilov/photo.jpg",
+  "id": "viktor-kirilov",
+  "talk_url": "https://2018.cppconf-piter.ru/talks/viktor-kirilov.html",
+  "name_fallback": "Viktor Kirilov"
+ }
+]

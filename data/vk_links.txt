@@ -1,0 +1,2 @@
+https://st.vk.ru/dist/projects/vk-web/chunks/js/videoplayer-core.41929faa.js
+https://st.vk.ru/dist/projects/vk-web/chunks/js/videoplayer-statistics.e114948f.js

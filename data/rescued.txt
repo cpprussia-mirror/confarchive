@@ -1,0 +1,1 @@
+2018 | manual | Reflective Metaprogramming in C++ -> C++ Russia 2018: Daveed Vandevoorde, Метапрограммирование рефлексии на C++

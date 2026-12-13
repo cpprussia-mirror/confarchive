@@ -1,0 +1,106 @@
+{
+ "query": "https://www.youtube.com/results?search_query=C%2B%2B+Russia+2026&sp=EgIQAw%253D%253D&hl=ru",
+ "count": 20,
+ "items": [
+  {
+   "id": "PLZN9ZGiWZoZo0nf4YiABN7Fw30eTh0c19",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia: доклады Антона Полухина"
+  },
+  {
+   "id": "PLawfWYMUziZqyUL5QDLVbe3j5BKWj42E5",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "CS50 на русском (Гарвардский курс по основам программирования)"
+  },
+  {
+   "id": "PLVsCDQyBIILUoMPcpMHVh-dCpDlNVJZZQ",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "c++ + коддинг"
+  },
+  {
+   "id": "PLcvoux_B1DAD7EBHtSuccTXzCmmlq1HfJ",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Serbia members in other events"
+  },
+  {
+   "id": "PLpaSQpkQDYnO9KU3xY5BTBFS-zZifdudq",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "с++"
+  },
+  {
+   "id": "PLd0IFpTb5nkyQPPV7_MtYLJ8FHWD_sAmi",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++"
+  },
+  {
+   "id": "PLH1xbOmhgUNm2jhLqBjz0TGNlqxj8nI69",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "CodingC++"
+  },
+  {
+   "id": "PLtJzPclDHXP_ULMiiDpcIuTEvIpBTTK0_",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Programming"
+  },
+  {
+   "id": "PLDyJYA6aTY1lPWXBPk0gw6gR8fEtPDGKa",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "Уроки Python для начинающих / Программирование на Питон с нуля"
+  },
+  {
+   "id": "PLHuYQqz24NFq7knD2HSjvEbhOBvXvKtRW",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Programming"
+  },
+  {
+   "id": "PLl85Rwkj-R07TsyjQ5sXcdTze-aT43_V5",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "программирование"
+  },
+  {
+   "id": "PLt0Rh7hRejyY7m8ceaT4i1Nk2sVoOIAvr",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "С++"
+  },
+  {
+   "id": "PLjGrQgOTRi_-Qk6drZrQWQ3OOa6FwzIJG",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Dev"
+  },
+  {
+   "id": "PLAb9nv6qtkAzg3NXdWn4W7mppaJnG1lqm",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "PRACTICAL ETHICAL HACKING COURSE"
+  },
+  {
+   "id": "PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "CS50's Introduction to Cybersecurity"
+  },
+  {
+   "id": "PLEp6HdXIBkhrkn3esl9tsw-hhLJKkRHwB",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Coding for Kids | Kids Coding | Learning to Code"
+  },
+  {
+   "id": "PLOGseLUOip4U",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "видеодневник"
+  },
+  {
+   "id": "PLKxnA4382Slrc58m2M1VudCXkfOdSIVbs",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "CS"
+  },
+  {
+   "id": "PLgAbBhxTglwmVxDDC5TSYUI91oZ0LZQMw",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "Уроки Arduino и программирования"
+  },
+  {
+   "id": "PLpp4UXjsd_VeN7FrIbk7suElcL3bm6eLB",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "GODOT курс для новичков: создание игр с нуля"
+  }
+ ]
+}

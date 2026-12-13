@@ -1,0 +1,32 @@
+{
+ "https://2018.cppconf-piter.ru/talks/alexey-salmin.html": {
+  "title": "Memory Management Tips & Tricks",
+  "description": "В 2017 году вопрос выбора аллокатора в C++ не теряет актуальности. В стандарт добавили новый способ выбрать локальный аллокатор для контейнеров (std::pmr), глобальные tcmalloc и jemalloc продолжают развиваться, как и интерфейсы ядра, на которые они опираются. Данный доклад посвящен “нижнему этажу” этой конструкции: особенностям работы mmap и madvise в ядре Linux и влиянию этих особенностей на производительность аллокаторов.",
+  "speaker": "Алексей Салмин"
+ },
+ "https://2018.cppconf-piter.ru/talks/borislav-stanimirov.html": {
+  "title": "DynaMix: A New Take on Polymorphism",
+  "description": "Software with very complex business logic, such as games, CAD systems, and enterprise systems, often needs to compose and modify objects at runtime - for example to add or override a method in an existing object. Standard C++ has rigid types which are defined at compile time and make this hard. On the other hand languages with dynamic types like lua, Python, and JavaScript make this very easy. Therefore, to keep the code readable and maintainable, and accomplish complex business logic requirements, many projects use such languages alongside C++. Some drawbacks of this approach include the added complexity in a language binding layer, the performance loss from using an interpreted language, and the inevitable code duplication for many small utility functionalities.\n\nDynaMix is a library which attempts to remove, or at least greatly reduce, the need for a separate scripting language by allowing the users to compose and modify polymorphic objects at runtime in C++. This talk will elaborate on this problem and introduce the library and its key features to potential users or people who might benefit form the approach with an annotated example and a small demo.\n\nSlides",
+  "speaker": "Borislav Stanimirov"
+ },
+ "https://2018.cppconf-piter.ru/talks/dmitrij-sokolov.html": {
+  "title": "Кодогенерация как рефлексия для бедных",
+  "description": "Рефлексия часто нужна для обобщения алгоритмов сериализации. Реализация всевозможных протоколов, работа с базами данных. Для решения подобных задач нами был написан компилятор homebrew IDL для генерации C++ структур и библиотека для взаимодействия с полученным результатом. Protobuf с педалями и стоило ли оно того.",
+  "speaker": "Дмитрий Соколов"
+ },
+ "https://2018.cppconf-piter.ru/talks/dmitry-banschikov.html": {
+  "title": "Разделяемые библиотеки без внешних зависимостей",
+  "description": "Я расскажу о своём опыте разработки антивирусного движка на C++ в виде разделяемой библиотеки. Уникальной особенностью является отсутствие каких-либо внешних зависимостей (runtime C++ или C). Вся эта связка построена вокруг использования кастомного toolchain'а на GCC для специального таргета, которым собирается libc newlib для этого же таргета, поверх которого собирается libstdc++. Соответственно, разделяемая библиотека собирается через кастомный тулчейн с кастомными libgcc_s, libc, libcstdc++ (изменения только в сборке). Все взаимодействие со средой выполнения осуществляется через ABI разделяемой библиотеки.\n\nТаким образом, внутри библиотеки сохраняется возможность использовать полноценный современный С++ без ограничений (RTTI, exceptions, iostream, etc), что уходит в libstdc++->libc (newlib)| l ibgcc->ABI.\n\nПодобный подход проверялся на тулчейнах GCC/newlib/libstdc++ для Linux, и clang/newlib/libc++ для MacOS.\n\nДоклад может быть интересен тем, кто хочет использовать С++ в разделяемых библиотеках, но не может себе этого позволить из-за внешних зависимостей.\n\nSlides in pdf",
+  "speaker": "Дмитрий Банщиков"
+ },
+ "https://2018.cppconf-piter.ru/talks/jon-kalb.html": {
+  "title": "C++ Today: The Beast is Back",
+  "description": "This talk will cover why engineers looking for performance choose C++. Jon will present an historical perspective of C++ focusing on what's going on in the C++ community right now and where the language and its user base is heading. With a renewed interest in performance for both data centers and mobile devices, and the success of open source software libraries, C++ is back and it is hot. This talk will explain why C++ is most software engineers' go-to language for performance. You will receive a rough historical sketch that puts C++ in perspective and covers its popularity ups and downs.\n\nThis talk is based, in part, on the book \"C++ Today: The Beast is Back\" published by O'Reilly.\n\nSlides in pdf",
+  "speaker": "Jon Kalb"
+ },
+ "https://2018.cppconf-piter.ru/talks/jonathan-boccara.html": {
+  "title": "105 STL Algorithms in Less Than an Hour",
+  "description": "We are all aware that we should know the STL algorithms. Including them in our designs allows us to make our code more expressive and more robust. And sometimes, in a spectacular way.\n\nBut do you know your STL algorithms?\n\nIn this talk, you'll see the 105 algorithms that the STL currently has, including those added in C++11 and C++17. But more than just a listing, the point of this talk is to present the different groups of algorithms, the patterns they form in the STL, and how the algorithms relate together.\n\nThis kind of big picture is the best way I know to actually remember them all, and constitute a toolbox chock-full of ways to make our code more expressive and more robust.\n\nSlides in pdf",
+  "speaker": "Jonathan Boccara"
+ }
+}

@@ -1,0 +1,896 @@
+{
+ "10001212": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001212/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001212/",
+  "title": "С++ Enterprise Edition — message brokers",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#diy",
+   "#mqbroker"
+  ],
+  "description": "The corporate sector is packed not only with Java/.NET applications. There are plenty of life forms based on other programming languages, especially C++, because C++ applications always run fast and don't use a lot of resources. Unfortunately, C++ itself doesn't have the \"enterprise edition\" concept, but it definitely ought to appear. That's a bit off topic, though.\n\nThe main topic of this session is transport in distributed systems, namely, message brokers. Alexander will tell about present-day MessageMQ market and its most outstanding representatives, go over advantages and disadvantages of message brokers, taking into account local import substitution market. Of course, he'll also tell how he wrote his own message broker and why exactly he did it.",
+  "speakers": [
+   {
+    "name": "Alexander Bychuk",
+    "company": "Kaspersky Lab",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/1CHn7hDoV26Ig8T4WMBB7w/100500-955611595-aleksandr-bychuk-s-enterprise-edition-brokery-soobshcheniy.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001215": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001215/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001215/",
+  "title": "Better code: Relationships",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#bettercode",
+   "#relationships"
+  ],
+  "description": "A look at common ways data and code are connected in an application, how those relationships are typically represented, and the problems caused by the use and misuse of these paradigms. Then we'll look at ways to model these relationships in C++ and use them to build correct applications.",
+  "speakers": [
+   {
+    "name": "Sean Parent",
+    "company": "Adobe",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/2EwuE28QhfNEZ3c0XpYFY2/100834-917613592-sean-parent-better-code-relationships.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001216": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001216/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001216/",
+  "title": "C++ tricks from Yandex.Taxi",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#adl",
+   "#fastpimpl",
+   "#logging",
+   "#pimpl"
+  ],
+  "description": "When writing large frameworks, one has to face typical problems, solutions for which have long been known. However, these solutions are not effective enough and can be implemented much better.\n\nWe will talk about such effective tricks!\n\nint foo ();\n\nprivate:\n\nstruct impl;\n\nstd :: unique_ptr < const impl> impl_; // dynamic allocation :(\n\n};\n\nLet's remove the dynamic allocation from it and add cache friendliness.\n\nmy_debug_logger << user_data_type {\"foo\", \"bar\"};\n\nLet's do it without std::ostream and without calculating the values of variables for the records that we do not log.\n\nuser_data_type1 Parse (const Json & value);\n\nuser_data_type2 Parse (const Json & value);\n\n// Compiles, but...\n\ntemplate < class T> T Parse (const Json & value);\n\ntemplate <> user_data_type1 Parse (const Json & value);\n\ntemplate <> user_data_type2 Parse (const Json & value);\n\n// ... gives us horrible unreadable error messages, and Parse<std::vector>(const Json & value) is odd.\n\nLet's make it beautiful.",
+  "speakers": [
+   {
+    "name": "Anton Polukhin",
+    "company": "Yandex.Taxi",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/4rkoaQV6ancsfvzYx1fOCF/100566-2093066332-anton-polukhin-c-tryuki-iz-taksi.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001269": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001269/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001269/",
+  "title": "A unifying abstraction for async in C++",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#async",
+   "#futurecpp"
+  ],
+  "description": "Async in Standard C++ is in a sad state. The standard tools — promises, futures, threads, locks, and std::async — are either inefficient, broken, or both. Even worse, there is no standard way to say where work should happen. Parallel algorithms, heterogeneous computing, networking & IO, reactive streams, and more: all critically important foundational technologies that await a standard abstraction for asynchronous computation.\n\nIn this talk, Eric Niebler digs into the Standard Committee's search for the basis operations that underpin all asynchronous computation. He will discuss why futures and promises are slow, what an executor is, what callbacks and coroutines have in common, and how the \"Task\" abstraction — under active R&D at Facebook — might do for async algorithms what the Iterator abstraction did for synchronous ones.",
+  "speakers": [
+   {
+    "name": "Eric Niebler",
+    "company": "Facebook",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/7t4EOuNTYQ6EdOGL29JIjD/100546-1679046287-eric-niebler-a-unifying-abstraction-for-async-in-c.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001323": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001323/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001323/",
+  "title": "Insights into the C++ standard library",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#stdlib"
+  ],
+  "description": "A couple of things about the C++ standard library implementation you might want to know.\n\nWe'll discuss:\n\nAnd other nuances of the C++ standard library implementation.",
+  "speakers": [
+   {
+    "name": "Pavel Novikov",
+    "company": "Align Technology",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/5R9AqpfhSHULsrAkUQhx1W/100582-1802255637-pavel-novikov-pod-kapotom-standartnoy-biblioteki-c.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001331": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001331/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001331/",
+  "title": "The Big Four of C++20",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#concepts",
+   "#coroutines",
+   "#modules",
+   "#rangeslibrary"
+  ],
+  "description": "C++20 will be a significant C++20 standard. As C++11 did it, C++20 will change the way we program modern C++. This is, in particular, true for Ranges, Coroutines, Concepts, and Modules.\n\nThe new ranges library enables it to express algorithms directly on the container, compose the algorithm with the pipe symbol and apply them onto infinite data streams.\n\nThanks to Coroutines asynchronous programming in C++ may become mainstream. Coroutines are the base for cooperative tasks, event loops, infinite data streams, or pipelines.\n\nConcepts will change the way we think and program templates. They are semantic categories for the valid template arguments. They enable you to express your intention directly in the type system. If something goes wrong, you will get a short error message.\n\nModules will overcome the restrictions of header files. They promise a lot. For example, the separation of header and source files becomes as obsolete as the preprocessor. In the end, we will also have faster build times and an easier way to build packages.",
+  "speakers": [
+   {
+    "name": "Rainer Grimm",
+    "company": "Modernes C++",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/4JyRwLoH3UsOvXT9c0aF6g/100556-1594530121-rainer-grimm-the-big-five-of-c20.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001332": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001332/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001332/",
+  "title": "Teaching geometry to C++",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#futurecpp",
+   "#linearalgebra"
+  ],
+  "description": "With the linear algebra proposal making its way through the C++ standard committee, the authors are now considering teaching more mathematics to C++. The first candidate is analytical geometry. The purpose of this talk is to outline what we expect to cover in this proposal and also to invite audience feedback during Q&A.\n\nSince this is a new proposal, expect to encounter the very latest C++ features, which means that the target audience will be intermediate to advanced library developers.\n\nSince this has a strong mathematical basis, this talk will be most appreciated by those from a mathematical background.",
+  "speakers": [
+   {
+    "name": "Guy Davidson",
+    "company": "Creative Assembly",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001343": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001343/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001343/",
+  "title": "Modules in C++20 — real or fake?",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#c++20",
+   "#modules"
+  ],
+  "description": "After several dozens of years of waiting and several years of heated discussions, C++20 finally introduces modules as a replacement for header files. As of late, this is one of the most revolutionary changes in C++ — and it's naturally surrounded by myths, hopes, inflated and low expectations.\n\nIn this talk, we'll see how modules in C++ work, how they resemble and differ from similar concepts in other languages, what capabilities were included in the standard and how they will affect code that we write, discuss common misconceptions about modules (where they can and cannot help), look how they affect language tooling and to what extent they can accelerate compilation of real-life projects. We'll also learn what you can try right now, what you'll need to wait for if you want to switch to the modular code and which tools the new standard gives you for that.",
+  "speakers": [
+   {
+    "name": "Dmitry Kozhevnikov",
+    "company": "JetBrains",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/5gShGYJh9P0cIJZxfTgHu0/100558-1104503204-dmitriy-kozhevnikov-moduli-v-s20-pravda-ili-vymysel.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001466": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001466/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001466/",
+  "title": "Modern techniques for keeping your code dry",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#best practices",
+   "#moderncpp"
+  ],
+  "description": "We have learned to avoid repeating ourselves in code, and yet we keep writing things like:\n\nif (a > 0 && b > 0 && c > 0) ...\n\nIn this session Björn will show techniques from modern C++ that help you construct abstractions for those micro repetitions. These will allow you to write:\n\nif (all_of(a, b, c) > 0) ...\n\nCode like this expresses intent more clearly, and therefore makes it easier to follow the logic of the intended functionality instead of focussing on code details. This makes it easier to understand the functionality, and also makes it easier to spot mistakes. Better yet, these abstractions carry no run time cost.\n\nAfter this session, you will be able to write your own zero-cost abstractions that help getting rid of the patterns that keep repeating in your code.",
+  "speakers": [
+   {
+    "name": "Björn Fahller",
+    "company": "Net Insight",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/7lP3ueTFEJnmdVjGGjrgHI/100644-2039674689-bjrn-fahller-modern-techniques-for-keeping-your-code-dry.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001556": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001556/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001556/",
+  "title": "Premature optimization is evil! All hail premature optimization!",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#optimizations",
+   "#performance"
+  ],
+  "description": "There is a famous saying of Donald Knuth that premature optimization is the root of all evil. In practice it's not that unambiguous. Based on their own experience of developing a static code analyzer, Andrey and his team came to the conclusion that only premature optimization of everything that is available can save us from continuous declining performance. Speaker would like to share thoughts and techniques that his team apply in the company.",
+  "speakers": [
+   {
+    "name": "Andrey Karpov",
+    "company": "PVS-Studio",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/7t8ubpJpTBSfsAJcxWQIC4/100555-425248694-andrey-karpov-prezhdevremennaya-optimizatsiya-zlo-da-zdravstvuyet-prezhdevremennaya-optimizatsiya.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001586": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001586/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001586/",
+  "title": "Generators, coroutines and other brain-unrolling sweetness",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#c++20",
+   "#coroutines",
+   "#design"
+  ],
+  "description": "C++20 brings us coroutines and with them the power to create generators, iterables and ranges.\n\nWe'll see how coroutines allow for cleaner code, easier abstraction and genericity, composition and avoiding callbacks and inversion of control.",
+  "speakers": [
+   {
+    "name": "Adi Shavit",
+    "company": "Consultant",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/3zTOtMpTyFdmP3vxsQ9xoc/100554-1921552449-adi-shavit-generators-coroutines-and-other-brain-unrolling-sweetness.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001636": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001636/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001636/",
+  "title": "The C++ rvalue lifetime disaster",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#moderncpp",
+   "#rvalue"
+  ],
+  "description": "Rvalue references have been with us since C++11. They have originally been introduced to make moving objects more efficient: the object an rvalue reference references is assumed to go out of scope soon and thus may have its resources scavenged without harm. The C++ standard library, for example, std::cref or std::ranges, makes use of yet another aspect of rvalue references: since they go out of scope soon, it is assumed unsafe to hold on to them beyond the scope of the current function, while lvalue references are considered safe. We, too, found this assumption to be very useful for smart memory management, particularly in generic code.\n\nUnfortunately, the C++ language itself violates this assumption in at least two places. First, rvalues bind to const&. This means that innocent-looking functions taking a parameter by const& and passing it through in some way silently convert rvalues to lvalue references, hiding any lifetime limitation of the rvalues. Std::min/max are two such examples. Worse still, every accessor member function returning a const& to a member suffers from this problem. Second, a temporary lifetime extension is meant to make binding a temporary to a reference safe by extending the lifetime of the temporary. But this only works as long as the temporary is still a prvalue. If the temporary has been passed through a function, even it has been correctly passed through by rvalue reference, lifetime extension will no longer be invoked and we get a dangling reference. These problems are not merely theoretical. We have had hard-to-find memory corruption in our code because of these problems.\n\nIn this talk, Arno will describe the problems in detail, present a library-only approach to mitigate the problems, and finally, make an impossible-to-ever-get-into-the-standard proposal of how to put things right.",
+  "speakers": [
+   {
+    "name": "Arno Schödl",
+    "company": "think-cell Software",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/65bgoRLlBjXqNHI2HoNNkS/100579-1454844315-arno-schoedl-the-c-rvalue-lifetime-disaster-.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001637": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001637/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001637/",
+  "title": "Type punning in modern C++",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#best practices",
+   "#corelanguage",
+   "#typesystem"
+  ],
+  "description": "Type punning is often used in C++ for fast floating-point math, deserialising C++ objects from a sequence of bytes, and other purposes. Popular techniques involve unions, reinterpret_cast, and memcpy. C++20 provides new useful tools, such as bit_cast. And there are proposals to provide even better control over C++ object creation in the future.\n\nThis talk is a comprehensive overview of all of these techniques. We will discuss when and how they can be used safely without causing undefined behaviour, what C++ does and does not allow you to do (and why), existing holes in the C++ language, and how to fix them. In the process, we will cover important C++ concepts such as object lifetime, value representations, and aliasing rules.",
+  "speakers": [
+   {
+    "name": "Timur Doumler",
+    "company": "JetBrains",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/5sjCnC5CKdlWWLfM6ETxz1/100552-906830348-timur-doumler-type-punning-in-modern-c.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001667": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001667/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001667/",
+  "title": "Hardening the C++ standard template library",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#libc++"
+  ],
+  "description": "The C++ standard library is used by all C++ programs; it needs to be as robust as possible.\n\nIn this session, Marshall will talk about the techniques used by libc++ to ensure robustness.\n\nHe will cover debug mode, test suites, static analysis, dynamic analysis, code coverage tools, and fuzzing.",
+  "speakers": [
+   {
+    "name": "Marshall Clow",
+    "company": "C++ Alliance",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/favna687Tpk4BfIGy9BLx/100557-1884168920-marshall-clow-hardening-the-c-standard-template-library.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001684": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001684/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001684/",
+  "title": "The C++20 synchronization library",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#c++20",
+   "#synchronization"
+  ],
+  "description": "In the decade since C++11 shipped, the hardware landscape has changed drastically. 10 years ago, we were still in the early stages of the concurrent processing revolution; 2 to 4 hardware threads were common and more than 10 was \"many\". Our tolerance for synchronization latency was greater; we were willing to pay microseconds and milliseconds.\n\nToday, dozens and hundreds of threads are common, and \"many\" means hundreds of thousands. Concurrent applications are plagued by contention challenges that were unimaginable a decade ago. With the traditional tools we have today, programmers often have to choose between unacceptable contention and unacceptable high latency when synchronizing between threads.\n\nThe C++20 synchronization library brings solutions — new lightweight synchronization primitives that can efficiently marshall hundreds of thousands of threads:\n\nIn this example-oriented talk, you'll learn how and when to use these new tools to build scalable, modern C++ applications that can run in parallel on virtually any hardware, from embedded controllers to server CPUs to modern GPUs.",
+  "speakers": [
+   {
+    "name": "Bryce Adelstein Lelbach",
+    "company": "NVIDIA",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/4PZyUejd9S2WhlBThEpXn4/100543-449723386-bryce-adelstein-lelbach-the-c20-synchronization-library.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001685": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001685/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001685/",
+  "title": "Compile-time type tagging",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#compile time",
+   "#templates",
+   "#types"
+  ],
+  "description": "Many types in the standard library have additional meta-data defined in them. For example, all container types have a value_type defined which tells us the type of the items that are stored in the collection. Iterators have tags that tell us to which kind the iterator belongs to.\n\nThe problem is that this meta-information is mostly hard-coded. Sometimes this is not enough. For example, when we work with expression templates and other similar template-heavy techniques, it is useful to be able to calculate the meta-information bit by bit while the meta-program is being executed.\n\nSince everything in a TMP program is immutable, we'll need to use tricks to simulate mutability and step-by-step generation of the type meta-data. In this talk, we will use and explain many new C++ features like fold expressions, concepts, type lists and index sequences, and the code will extensively use move semantics to generate a cleaner assembly code for type instantiation.",
+  "speakers": [
+   {
+    "name": "Ivan Čukić",
+    "company": "KDE",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001690": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001690/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001690/",
+  "title": "Algorithmic and microarchitecture optimizations of C++ applications",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#optimizations",
+   "#performance",
+   "#profiling"
+  ],
+  "description": "С++ is often employed because of its high performance, but you can't achieve maximum performance without thoroughly analysing the code of your application. Alexander will review the process and patterns of performance optimizations.",
+  "speakers": [
+   {
+    "name": "Alexander Maslennikov",
+    "company": "Intel",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/5SUuR01Swj3pGrQYZdmuiC/100551-669214342-aleksandr-maslennikov-algoritmicheskaya-i-mikroarkhitekturnaya-optimizatsiya-c-prilozheniy.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001699": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001699/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001699/",
+  "title": "Comfort class apartments for actors and handlers",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#actors",
+   "#multithreading"
+  ],
+  "description": "For the last 7 years or so, after C++11 was published, parallel/asynchronous processing became a main trend on almost all of the C++ conferences and meetups. Async, future, ASIO are being included into the standard library, and people talk about their solutions at conferences. This is not surprising, as multicore architectures are flourishing, and founding fathers and developers are actively looking for ways to unlock full potential of multicore CPUs. But one needs to be careful and actually consider is the task-based approach really that good or are there any alternatives for solutions based on thread pools?..\n\nIn this talk, an alternative approach based on thread specialization will be explored. Maxim calls this approach an \"apartment model\": in many cases it allows you to get rid of shared data and write multithreaded programs, asynchronous by nature, in such a way that they look sequential in the code.",
+  "speakers": [
+   {
+    "name": "Maxim Khizhinsky",
+    "company": "VAS Experts",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/4ZUD3DvQyHCk2bNNtnRt6w/100645-18452947-maksim-khizhinskiy-zhilye-komfort-klassa-dlya-aktorov-i-khendlerov.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001739": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001739/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001739/",
+  "title": "A state of сompile time regular expressions",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#constexpr",
+   "#metaprogramming",
+   "#parsing"
+  ],
+  "description": "In this talk Hana will present an advancement on the Compile Time Regular Expression (CTRE) library. The library was designed with new C++20 features, and it uses novel techniques.\n\nThe primary topic of this talk will be an explanation of the new Finite Automaton (FA) based engine in the library and how it's built and optimized during compilation. Hana will explain the differences and limitations of the new engine in comparison to the previous Back Tracking engine. She will address these differences with a benchmark and discuss the generated assembly.\n\nEven if you are not interested in regular expressions, you will learn new techniques in compile-time meta-programming and see new C++20 features in action.",
+  "speakers": [
+   {
+    "name": "Hana Dusíková",
+    "company": "AVAST",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001763": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001763/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001763/",
+  "title": "Squaring the circle: value-oriented design in an object-oriented system",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#functional programming",
+   "#oop",
+   "#valuesemantics"
+  ],
+  "description": "In this talk, we will present a new open-source library of cursors. Cursors are inspired by functional lenses and reactive streams to provide composable and modular facades to \"single atom\" value storages. We will see how this can be used to navigate the tension between object-oriented and value-oriented design, and build an example interactive application using Qt and QML against a value-based data-model.\n\nValue-oriented design reconciles functional and procedural programming by focusing on value semantics. Like functional programming, it promotes local reasoning and composition — it is, however, pragmatic and can be implemented in idiomatic C++. In previous talks, the speaker has discussed how immutable data-structures help use value semantics at scale, and how the Unidirectional Data-flow Architecture (Redux, Elm) provide a solid foundation for designing interactive software based on values and functions.\n\nHowever, we rarely have the luxury of starting from scratch. We are often embedded in legacy codebases with Frankensteinian designs crystalized over decades of multi-paradigm evolution. Also, it's hard to build serious interactive software without frameworks like Qt or Juce that, with all its power, also impose a Javaish object-oriented approach at the boundaries of our system. In this talk we will learn how novel abstractions and design methodologies can help modernize real world code-bases, incrementally migrating them to a value-oriented design.",
+  "speakers": [
+   {
+    "name": "Juan Pedro Bolívar Puente",
+    "company": "Independent consultant",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001838": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001838/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001838/",
+  "title": "Dive into the general-purpose GPU programming",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#gpu",
+   "#halide",
+   "#opencl",
+   "#sycl"
+  ],
+  "description": "The GPGPU ecosystem is rapidly developing thanks to the AI boom. To navigate this complex set of tools, we will compare the languages, libraries and compilers for GPGPU, learn how APIs for computing are different their graphics counterparts like OpenGL and Vulkan and look into caveats of writing concurrent programs in OpenCL & CUDA. The less common technologies we are going to cover are SyCL, Halide and BLAS libraries.\n\nTo wrap things up, we will prepare four different combinations of tools and compare them against each other to make it simpler for you to pick the right set for your next project!",
+  "speakers": [
+   {
+    "name": "Ashot Vardanian",
+    "company": "UNUM",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/4MDastXV2H7x6OmQFmmS6M/100569-31688987-ashot-vardanian-dive-into-the-general-purpose-gpu-programming.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001906": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001906/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001906/",
+  "title": "Dart as an opportunity to transfer a C++ application to web",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#dart",
+   "#lesspain",
+   "#web"
+  ],
+  "description": "At one moment Timofey realized that development of client application on C++ is long and expensive. And gradually he and his team began migrating products to the web. Here Dart language became the salvation. Dart is the cross-platform language for Google client application development. It has more strict type checking than TypeScript and JavaScript. As a result in two months, they migrated the part of the application that was created and fixed on C++ for more than three years.\n\nDuring this session speaker will talk about language ecosystem and how to start web developing on Dart after C++.",
+  "speakers": [
+   {
+    "name": "Timofey Lavrenuyk",
+    "company": "KeepSolid",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/1m3oRoP1S7V9zQRlgXzjTp/100691-1370145512-timofey-lavrenyuk-dart-kak-vozmozhnost-perenesti-c-prilozheniye-v-web.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10001946": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10001946/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10001946/",
+  "title": "Modules: Changes in core language",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#c++20",
+   "#modules"
+  ],
+  "description": "Modules are the biggest features of C++. Changes in build tools, package managers, hopes for optimizing compile time, questions of how to better organize code (module per translation unit vs module per library) are hinges on modules.\n\nBeing those important high-level things technical details and understanding of what influence modules have on core language are lost. But there is an influence and it's not small, because if compiler worked with translation units one at a time earlier than with modules the rules of the game has changed.\n\nDuring this session we will answer questions like:\n\nStudents are expected to become familiar with the principles of the modules and understanding of why modules are needed.",
+  "speakers": [
+   {
+    "name": "Andrey Davydov",
+    "company": "JetBrains",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10002025": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10002025/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10002025/",
+  "title": "How we switched to vcpkg",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#dependency-hell",
+   "#vcpkg"
+  ],
+  "description": "We will get to know vcpkg, look at its pros and cons, understand how to work its integration with MSbuild (also see how it's done in Conan). Based on this knowledge we will analyze a scenario that allowed our projects to migrate from monorepo using some little-known features of vcpkg. Also, we will see the opportunities of versioning and using different versions of libraries (something that vcpkg doesn't know) and we will design a scenario of migrating and installing frameworks that compete with Conan and works better in some places.",
+  "speakers": [
+   {
+    "name": "Denis Panin",
+    "company": "NVIDIA",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/7exbxBKzOYWUzEg52teiIr/100614-128883408-denis-panin-kak-my-nachali-ispolzovat-vcpkg.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10002061": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10002061/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10002061/",
+  "title": "BareMetal C++",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#allocator",
+   "#baremetal",
+   "#freestanding",
+   "#freestandingcpp"
+  ],
+  "description": "The purpose of the talk is to show the aspects of writing and C++ code building on practice in conditions of limited resources and absence of C/C++ RTL compiler.\n\nTargeted audience: programmers interested in restrictions imposed by bare metal environment, people, who want to understand the internal features and use of stl library in situation of absence of C/C++ runtime, dynamic allocations and exceptions. Also, for embedded developers, who choose C code over C++. The talk implies a description of practical decision in bare metal environment, which can be reproduced by listeners.\n\nFrom Karina's talk listeners will learn:",
+  "speakers": [
+   {
+    "name": "Karina Dorozhkina",
+    "company": "Kaspersky Lab",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/14QZ2KcQLSVDLoEoAjoMtw/100648-36662216-karina-dorozhkina-baremetal-c.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10002130": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10002130/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10002130/",
+  "title": "Automate it",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#continuousdeployment",
+   "#devops",
+   "#docker",
+   "#gitlab"
+  ],
+  "description": "We will write a simple web-service from the client and server on C++. After that, the C++ part will end and set up the environment and infrastructure will start. We will provide a build determinability and tests run. Also, we will ease subsequent updating of dependent frameworks. Automate static checks, code verification, tests run. We will ensure the availability of the service, configure the infrastructure, balance the load and add automatic and manual scaling. And in the end, we will configure continuous delivery so that code will be in production 5 minutes after request, while even invalid changes and programmer errors will not affect his work.",
+  "speakers": [
+   {
+    "name": "Kirill Tikhonov",
+    "company": "DINS",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/1v9EQXEFnoXq6fG6cZLwfl/100613-12233543-kirill-tikhonov-avtomatiziruy-eto.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10002445": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10002445/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10002445/",
+  "title": "Clauses, qualifiers and patterns",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#corelanguage",
+   "#longroadtoconst",
+   "#tutorial"
+  ],
+  "description": "In C++98 we had const, volatile, static, extern, inline and of course patterns. In C++11 thread_local, constexpr and also extern for patterns were added. In C++14 variables patterns were added. In C++17 — inline variables. In C++20 they promise to add consteval and constinit. Have you ever wondered what is static inline thread_local constexpr const volatile variable?\n\nIn this talk Mikhail will try to sort out all this variety of keywords. We will recall linkage, storage duration and patterns instantiation (and learn what will change with the dawn of modules in C++20). Examine connection between template and inline, static and constexpr. Understand why we need extern now when we have inline. And will realize how it took almost 20 years to learn how to declare constants.\n\nThe talk is designed for basic knowledge of C++.",
+  "speakers": [
+   {
+    "name": "Mikhail Matrosov",
+    "company": "",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/2THKNWRgEem6mRv5gE5aKb/cpprussia-qualifiers-and-specifiers-mikhail-matrosov-3-.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10002487": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10002487/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10002487/",
+  "title": "Serialization with blackjack and metaprogramming",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#reflection",
+   "#serialization",
+   "#templates"
+  ],
+  "description": "It's impossible to imagine a developer who has never faced the problem of serialization. Classically serialization in C++ looks like \"virtual string serialize() const = 0;\" or is generated automatically through reflection. However, either way, need access to the basic class or the private fields of the class. But what if they are not available?\n\nIn this talk, Alexander will describe an approach to semi-automatic serialization through getters with help of metaprogramming. In the process we will \"reveal\" the getter signature, apply meta magic to call it, face recursive patterns (we will understand why it's bad and how to deal with it), also, we will find out what is the gain of the approach and what its price is.",
+  "speakers": [
+   {
+    "name": "Alexander Ganyukhin",
+    "company": "Orion Innovation (formerly MERA)",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/121NWJyksrKMegrszFssO5/100717-1295715872-aleksandr-ganyukhin-serializatsiya-obyektov-s-blekdzhekom-i-metaprogrammirovaniyem..pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10002509": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10002509/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10002509/",
+  "title": "Using slab allocators in high performance network applications",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#asio",
+   "#backend",
+   "#slab"
+  ],
+  "description": "Nikolay works for the company that protects the business from various threats on the Internet. This means parsing, DDoS attacks, click frauds and much more. Such solutions are high performance network applications that can pass large traffic volume through itself per unit time. Despite all the disadvantages that are typical for C++ in the enterprise perhaps modern C++ is the most suitable programming language for such tasks. Not only because he can provide suitable performance and is itself a powerful tool, but also because with new standards and such frameworks as boost the learning curve is not as high as it might seem first.\n\nA lot of network applications for work with HTTP traffic have classic architecture. There you meet a server, client, sessions, pools, parsers, and serializers. It's a common set of classes that is very convenient to develop on boost.asio and boost.beast today. But if we're talking about a serious traffic volume examples that each of us copies from boost.asio documentation and develops further for tasks may not be as good as it might seem. They require careful improvement in a serious product.\n\nInside of Nikolay's team, a long way has been done to develop similar code. They supported many features from rfc for http 1.1. They implemented their lines and stream buffers compatible with boost.asio.streambuf which allowed minimizing memory copying between server and client sessions in the moment of traffic proxying. As a result, we got a network application that works well in production and can withstand heavy loads and solve the business task.\n\nBut nothing is perfect. A problem which Nikolay and his team encountered at a late stage is memory fragmentation caused by the constant creation of server sessions to handle incoming connections. Problem that could not be solved with help of tcmalloc and jemalloc was solved due to slab allocators (C++ covering over the small framework from Tarantool) which reduced the time application spent in malloc and new by more than two times and saved us from memory fragmentation. This decision imposed certain restrictions on the application architecture adding its difficulties in writing asynchronous and multi-threaded code on boost.asio, but it gave the expected result.\n\nIn this talk will be discussed how Nikolay and his team overcame the difficulties. Speaker will also mention the application architecture which required such difficult optimizations and proceeds to slab allocators and boost.asio. Nikolay expects that this topic may be useful for developers of high performance network applications.",
+  "speakers": [
+   {
+    "name": "Nikolay Beloborodov",
+    "company": "Variti",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/2fI4wLgo2MmwDRsj0Gjod7/100690-1341752961-nikolay-beloborodov-primeneniye-slab-allokatorov-v-vysokonagruzhennykh-setevykh-prilozheniyakh.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ },
+ "10002526": {
+  "url": "https://cppconf.ruhttps://cppconf.ru/en/archive/2019%20Piter/talks/10002526/",
+  "path": "https://cppconf.ru/en/archive/2019%20Piter/talks/10002526/",
+  "title": "C++ exceptions through the prism of compiler optimizations",
+  "type": "Talk",
+  "datetime": "",
+  "date_text": "",
+  "topics": [],
+  "tags": [
+   "#exceptions",
+   "#llvm",
+   "#optimizations"
+  ],
+  "description": "21 century is outside, non-productive implementation of C++ exception handling based on setjmp/longjmp is a past. Modern compilers such as gcc and clang use an advanced implementation of C++ exceptions called zero-cost exception handling. But is this real zero-cost? Yes, we pay by increasing the size of binary file and also in the case when the exception is thrown starting the stack unwinding process calling destructors for local objects, etc. But do we lose performance if an exception isn't thrown? Are there any restrictions on compiler optimizations?\n\nThis talk describes how C++ exceptions affect compiler optimizations. Which optimizations can't be applied if the function can throw exceptions and which optimizations become more difficult to apply.\n\nExamples of exceptions implementations and compiler optimizations are considered based on LLVM.\n\nTalk aims to give an understanding of when it makes sense to build your application with -fno-exceptions and when you can enjoy C ++ exceptions, knowing that the code has not significantly lost performance compared to code where exceptions are disabled.",
+  "speakers": [
+   {
+    "name": "Roman Rusyaev",
+    "company": "Samsung",
+    "role": "Speakers"
+   }
+  ],
+  "materials": [
+   {
+    "href": "https://squidex.jugru.team/api/assets/srm/6Q09SPvX2Rsveiayc1VkcC/100693-477384438-roman-rusyayev-isklyucheniya-c-cherez-prizmu-kompilyatornykh-optimizatsiy.pdf",
+    "text": "Presentation pdf"
+   }
+  ],
+  "video_state": "RECThe activity was not recorded",
+  "lang": "RU",
+  "talk_lang": ""
+ }
+}

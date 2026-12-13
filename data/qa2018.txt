@@ -1,0 +1,35 @@
+andrei-alexandrescu | ru= | en=Fastware | ruD=0 enD=1
+arno-schodl | ru= | en=From Iterators To Ranges — The Upcoming  | ruD=0 enD=1
+daveed-vandevoorde | ru= | en=Reflective Metaprogramming in C++ | ruD=0 enD=1
+dietmar-kuhl | ru= | en=Concept Based Testing | ruD=0 enD=1
+evgenij-zuev | ru= | en=Semantic API for C++ programms | ruD=0 enD=0
+herb-sutter | ru= | en=New in C++20: The spaceship operator (op | ruD=0 enD=1
+ivan-cukic | ru= | en=2020: A void_t odyssey | ruD=0 enD=1
+mikhail-matrosov | ru= | en=Versatile C++ applied | ruD=0 enD=1
+rainer-grimm | ru= | en=Best Practices for Concurrency in Modern | ruD=0 enD=1
+simon-brand | ru= | en=Modern C++ Parallelism from CPU to GPU | ruD=0 enD=1
+vadim-vinnik | ru= | en=Collection Processing. Single essence, m | ruD=0 enD=1
+victor-ciura | ru= | en=Enough string_view to hang ourselves | ruD=0 enD=1
+viktor-kirilov | ru= | en=Interactive C++ Compilation (REPL): The  | ruD=0 enD=1
+jonathan-boccara | ru=105 STL Algorithms in Less Than an Hour | en=105 STL Algorithms in Less Than an Hour | ruD=0 enD=1
+jon-kalb | ru=C++ Today: The Beast is Back | en=C++ Today: The Beast is Back | ruD=0 enD=1
+ivan-ponomarev | ru=Crash репорты Android NDK | en= | ruD=1 enD=0
+borislav-stanimirov | ru=DynaMix: A New Take on Polymorphism | en=DynaMix: A New Take on Polymorphism | ruD=0 enD=1
+alexey-salmin | ru=Memory Management Tips & Tricks | en= | ruD=1 enD=0
+evgeniy-okhotnikov | ru=Акторы на C++: стоило ли оно того? | en= | ruD=1 enD=0
+ivan-puzyrevskiy | ru=Асинхронность в программировании | en= | ruD=1 enD=0
+ilya-shishkov | ru=Как научить языку C++: опыт создания кур | en= | ruD=1 enD=0
+sergey-shambir | ru=Когда хорош процедурный C++ | en= | ruD=1 enD=0
+dmitrij-sokolov | ru=Кодогенерация как рефлексия для бедных | en= | ruD=1 enD=0
+alexey-malov | ru=Опыт применения современного C++ в разра | en= | ruD=1 enD=0
+anastasia-kazakova | ru=Отладка кода на C++, без запуска и компи | en= | ruD=1 enD=0
+fedor-korotkiy | ru=Память – идеальная абстракция | en= | ruD=1 enD=0
+pavel-bulatov | ru=Переход на WebAssembly: стоит ли игра св | en= | ruD=1 enD=0
+dmitriy-kozhevnikov | ru=Подводные камни CMake и где они обитают | en= | ruD=1 enD=0
+denis-panin | ru=Практическое метапрограммирование: пишем | en= | ruD=1 enD=0
+dmitry-banschikov | ru=Разделяемые библиотеки без внешних завис | en= | ruD=1 enD=0
+evgenij-luk'janec | ru=Сборка в Docker с использованием Conan | en= | ruD=1 enD=0
+sergey-vasiliev | ru=Статический анализ: ищем ошибки... и уяз | en= | ruD=1 enD=0
+aleksandr-granin | ru=Функциональный подход к Software Transac | en= | ruD=1 enD=0
+andrey-karpov | ru=Эффективный C++(Маерс тут ни при чём :) | en= | ruD=1 enD=0
+catalog desc: both=373 onlyRu=30 onlyEn=68 none=1

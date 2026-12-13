@@ -1,0 +1,937 @@
+{
+ "edition": "2020 Piter",
+ "index_url": "https://cppconf.ru/archive/2020%20Piter/talks/",
+ "candidates": [
+  "2020%20Piter/talks/"
+ ],
+ "talks": [
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/favorites/",
+   "path": "/archive/2020%20Piter/talks/favorites/",
+   "title": "Доклады",
+   "type": "",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "",
+   "speakers": [],
+   "materials": [],
+   "video_state": "",
+   "lang": "RU",
+   "site_has_recording": null
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10004214-windows-macos-and-the-web-lessons-from-cross-platform-development-at-think-cell/",
+   "path": "/archive/2020%20Piter/talks/10004214-windows-macos-and-the-web-lessons-from-cross-platform-development-at-think-cell/",
+   "title": "Windows, macOS and the Web: Lessons from cross-platform development at think-cell",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#cross platform",
+    "#qt"
+   ],
+   "description": "For twelve years, think-cell had been a Windows-only software company and their codebase of approximately 700k lines of code had accumulated many unintentional platform dependencies. Six years ago, the company decided to port their application to the Mac. This change has affected every part of the development process: the project organization, build system, and the way they program in C++ today.\n\nThe commonly used cross-platform libraries such as Qt and boost were good tools to build on, but by themselves were not enough. For many concepts, such as mutexes, semaphores, or shared memory, they only offer a common interface to platform-specific objects with very different semantics and lifetimes. The team wanted light-weight, platform-independent C++ abstractions with identical semantics for rendering, internationalization, file I/O, mouse event handling, RPC calls, and error reporting. Developing these was challenging, firstly, because they had to define which semantics application needed and, secondly, the team had to implement them on each platform. This was not an easy process but Sebastian would argue it has improved the quality of code very much.\n\nBy now, think-cell has moved on to the next challenge and has started to move some functionality to web applications. They wanted to reuse the existing code-base of course, and that meant writing web applications in expressive, type-safe C++. Definitely an advantage in the book! They have built web applications using emscripten, but thanks to a student intern, they generate type-safe C++ bindings, beyond those provided by emscripten, from any TypeScript interface definition.\n\nIn this talk, Sebastian will give you an overview of the C++ abstractions think-cell have implemented, focusing on the cross-platform problem areas where common semantics were hard to define due to limitations of either one of the operating systems, and of course, Sebastian will show you tools that let the company write a web application in C++.",
+   "speakers": [
+    {
+     "name": "Sebastian Theophil",
+     "company": "think-cell",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Михаил Матросов",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4sKKbsDJRTce7SDUEbN2z1/sebastian-theophil-windows-macos-and-the-web-lessons-from-cross-platform-development-at-think-cell-2020-11-12-17-30-47.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10004750-everything-you-know-about-colour-is-wrong/",
+   "path": "/archive/2020%20Piter/talks/10004750-everything-you-know-about-colour-is-wrong/",
+   "title": "Everything you know about colour is wrong",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#color",
+    "#linearalgebra",
+    "#standardization"
+   ],
+   "description": "Colour representation seems easy but is in fact really, really hard. So hard that almost no libraries get it right. This talk will outline the history of colorimetry, how colour spaces work, how to transform between them, and why the Linear Algebra proposal will fix everything.",
+   "speakers": [
+    {
+     "name": "Guy Davidson",
+     "company": "Creative Assembly",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Пирогов",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4JE7FzfkWIEZAqnImXMY1m/everything-you-know-about-colour-is-wrong.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10004831-constructors-and-destructors-a-few-things-you-might-want-to-know/",
+   "path": "/archive/2020%20Piter/talks/10004831-constructors-and-destructors-a-few-things-you-might-want-to-know/",
+   "title": "Конструкторы и деструкторы: Несколько вещей, которые вы, возможно, захотите узнать",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#best practices",
+    "#languages",
+    "#standards"
+   ],
+   "description": "Кажется, что в C++ нет ничего проще, чем конструктор и деструктор. Но и здесь есть несколько интересных вещей, которые могут сделать вашу жизнь лучше, если вы знаете о них и держите их в уме, когда пишете код.\n\nВ докладе в рамках объединяющей темы конструкторов и деструкторов рассмотрим как некоторые трюки и ловушки при кодировании, так и более широкие темы, такие как дизайн типов.\n\nНапример, какая разница между приватно объявленным и deleted-конструктором? (Спойлер: никакой.)\n\nТакже обсудим:",
+   "speakers": [
+    {
+     "name": "Павел Новиков",
+     "company": "Align Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Карина Дорожкина",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/3sHdxjIT7ibJ1V8pYJ6gup/pavel-novikov-konstruktory-i-destruktory-neskolko-veshchey-kotoryye-vy-vozmozhno-zakhotite-uznat-2020-11-11-02-07-22.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10004923-hacking-modern-cmake/",
+   "path": "/archive/2020%20Piter/talks/10004923-hacking-modern-cmake/",
+   "title": "Hacking modern CMake",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#cmake",
+    "#tooling"
+   ],
+   "description": "Рассказы о современном CMake зачастую ограничиваются описанием преимуществ target-based подхода и как теперь правильно готовить CMake. Однако на практике в сложных проектах появляются разные нетривиальные задачи: нестандартные этапы сборки, генерируемые исходники, PCH, дистрибуция отладочных символов и т.д.\n\nВ данном докладе автор делится практическим опытом решения данных задач средствами современного CMake. Ориентируемся на CMake 3.12+. Предполагается, что слушатель уже знаком с современным CMake, знает, что такое imported interface targets, хорошо понимает, как работают области видимости переменных CMake.",
+   "speakers": [
+    {
+     "name": "Александр Воронков",
+     "company": "Align Technology Inc.",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Надежда Чурикова",
+     "company": "B2Broker",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Антон Токарь",
+     "company": "Align Technology",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4XoNzzYO7nsgExvgXtZyTq/aleksandr-voronkov-hacking-modern-cmake-2020-11-10-16-35-13.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10004926-simd-performance-you-have-already-paid-for/",
+   "path": "/archive/2020%20Piter/talks/10004926-simd-performance-you-have-already-paid-for/",
+   "title": "SIMD. Производительность, за которую вы уже заплатили",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#benchmarks",
+    "#performance",
+    "#simd"
+   ],
+   "description": "В прошлом году Ашот рассказывал о способах программирования для видеокарт. Они могут обсчитать большую data-parallel задачу существенно быстрее центрального процессора, но их едва ли можно назвать универсальным решением. Когда данные приходят маленькими пакетами или задача имеет суб-линейную сложность, их слишком долго пересылать по PCI-E шине.\n\nЧто делать? Использовать SIMD-инструкции. Они есть в большинстве современных процессоров и вы уже заплатили за их наличие высокую цену. В железе появились большие регистры, раздулся CISC-RISC транслятор, да и планировщик задач стал сложнее... А компиляторы так и не научились самостоятельно подставлять сложные инструкции. Значит, будем писать руками!\n\nАшот расскажет о ключевых правилах использования векторизованных инструкций, покажет несколько примеров оптимизаций и «анти-оптимизаций», с которыми ему пришлось столкнуться при работе над Unum.",
+   "speakers": [
+    {
+     "name": "Ашот Варданян",
+     "company": "UNUM",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Масленников",
+     "company": "Intel",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4LVSTrr0cggoEKQNPau9Av/ashot-vardanyan-simd.-proizvoditelnost-za-kotoruyu-vy-uzhe-zaplatili-2020-11-13-17-13-26.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10004945-lambda-you-keep-using-that-letter/",
+   "path": "/archive/2020%20Piter/talks/10004945-lambda-you-keep-using-that-letter/",
+   "title": "Lambda? You keep using that letter",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#cs"
+   ],
+   "description": "Lambdas. All the cool kid languages have them. But does lambda mean what C++ and other languages, from Java to Python, mean by lambda? Where did lambdas come from? What were they originally for? What is their relationship to data abstraction?\n\nIn this session, we will into the history, the syntax, the uses and abuses of lambdas, and how lambda constructs in C++ and other languages do (or do not) match the original construct introduced in lambda calculus.",
+   "speakers": [
+    {
+     "name": "Kevlin Henney",
+     "company": "Curbralan",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Ivan Čukić",
+     "company": "KDAB and KDE",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/7ev0Mva3liCM8VHwWFDP91/lambda-you-keep-using-that-letter.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10004997-embedded-problems-or-how-we-left-sqlite/",
+   "path": "/archive/2020%20Piter/talks/10004997-embedded-problems-or-how-we-left-sqlite/",
+   "title": "Проблемы embedded или как мы от SQLite ушли",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#embedded"
+   ],
+   "description": "При embedded-разработке существует очень большая проблема — это весьма ограниченные ресурсы устройства, на котором выполняется твой код. И в ходе разработки, когда запросы клиентов растут, а ресурсы embedded-устройства на исходе, очень часто стандартные и проверенные решения не подходят. Разработчик сталкивается с выбором: сказать, что устройство не может справиться с требуемыми задачами, или сделать нестандартный ход и выиграть. Об этом процессе перехода от использования SQLite к собственному хранилищу данных, которое позволяет читать и писать данные значительно быстрее, Михаилу хотелось бы поведать другим разработчикам, которые, может быть, столкнулись с данной проблемой, но отступили. Показать не только проблематику, но и процесс становления архитектуры хранилища, как Прософт-Системы пришли к итоговой архитектуре.\n\nВ докладе Михаил постарается рассказать с какими проблемами его команда столкнулась при разработке программного обеспечения для промышленных контроллеров ARIS и как рождалась архитектура хранилища данных, которое позволило не только заменить SQLite, но и получить значительный прирост производительности устройств.\n\nСлушатели познакомятся с проблемами embedded-разработки, узнают о процессе решения проблем с производительностью при работе с данными (запись/чтение/хранение). Также зрители узнают о развитии и текущей архитектуре хранилища данных Прософт-Системы и, при желании, смогут использовать его в своих проектах, поскольку это открытый проект.",
+   "speakers": [
+    {
+     "name": "Михаил Беляев",
+     "company": "Прософт-Системы",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Бычук",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4tN7JnUHZJaVWbiUE6RrKs/mikhail-belyayev-problemy-embedded-ili-kak-my-ot-sqlite-ushli-2020-10-02-18-19-59.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005006-interview-and-q-a-reluctantly-a-verb/",
+   "path": "/archive/2020%20Piter/talks/10005006-interview-and-q-a-reluctantly-a-verb/",
+   "title": "Interview and Q&A: Reluctantly a Verb",
+   "type": "Интервью",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#compilers",
+    "#interview",
+    "#optimizations"
+   ],
+   "description": "In the last eight years, Compiler Explorer has gone from an obscure gcc-only compiler website to a verb in its own right supporting hundreds of compilers, libraries, and tools. In this interview, we'll discuss how Compiler Explorer started, how it has been used over the years, and talk about some of the features and tools it has to offer. Along the way, we'll discuss some clever optimizations that modern compilers can do, and how to use the site to best shine a light on them.",
+   "speakers": [
+    {
+     "name": "Matt Godbolt",
+     "company": "Aquatic Capital Management",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Анастасия Казакова",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005020-crowdsourced-bug-detection-in-production-gwp-asan-and-beyond/",
+   "path": "/archive/2020%20Piter/talks/10005020-crowdsourced-bug-detection-in-production-gwp-asan-and-beyond/",
+   "title": "Ищем баги в продакшене всем миром: GWP-ASan и что дальше",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#fuzzing",
+    "#sanitizer"
+   ],
+   "description": "Несмотря на продолжительные усилия по тестированию и фаззингу, ошибки продолжают пробираться в продакшн код. Улучшая тестирование и фаззинг, нам необходим еще слой тестирования: обнаружение ошибок в продакшене. Использование «очищенных» или «отладочных» сборок, упрощающих нахождение ошибок, обычно чрезмерно дорогостоящее предприятие. GWP-ASan использует основанный на выборке подход в обнаружении ошибок в продакшене. В частности, GWP-ASan обнаруживает ошибки heap-use-after-free и heap-buffer-overflow в бинарниках C/C++ с очень низкой вероятностью, но также с небольшой затратой. Мы преодолеваем низкую вероятность обнаружения ошибок при большом масштабе развертывания.\n\nВ этом докладе мы обсудим, как работает GWP-ASan, что он может найти и как его развернуть. Также мы поразмышляем о будущем использовании того же подхода для других классов ошибок и других языков программирования. Интересная тема для исследования в этой области — могут ли GWP-ASan подобные инструменты рассматриваться как средства защиты. Да, они не защищают каждое выполнение, но что будут делать злоумышленники, если их атаки будут обнаруживать с вероятностью в 0.1% на каждый инстанс?\n\nВ конце мы коротко обсудим Arm MTE — ожидаемое хардварное расширение, которое позволит обнаруживать ошибки использования памяти с высокой вероятностью и низкими накладными расходами.",
+   "speakers": [
+    {
+     "name": "Константин Серебряный",
+     "company": "Google",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Веселовский",
+     "company": "Align Technology",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/Rq21VTBlLGneXCBHsE4L5/konstantin-serebryanyy-ishchem-bagi-v-prodakshene-vsem-mirom-gwp-asan-i-chto-dalshe-2020-11-12-05-24-04.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005054-c-before-and-after-concepts/",
+   "path": "/archive/2020%20Piter/talks/10005054-c-before-and-after-concepts/",
+   "title": "С++: До и после концептов",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#c++20",
+    "#concepts"
+   ],
+   "description": "В С++20 появилось целое море новых инструментов: тут нам и корутины, и модули, и диапазоны, и spaceship, и конечно же, один из самых ожидаемых тулов — концепты.\n\nВ ходе выступления мы рассмотрим что же такое концепты и какой спектр проблем они решают, разберем несколько примеров использования и подумаем, достаточно ли удобен и ультимативен этот инструмент.",
+   "speakers": [
+    {
+     "name": "Александр Ганюхин",
+     "company": "Orion Innovation",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Надежда Чурикова",
+     "company": "B2Broker",
+     "role": "Приглашенные эксперты"
+    },
+    {
+     "name": "Александр Громцев",
+     "company": "B2Broker",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://alex-ganyukhin.github.io/cpp-russia-2020-piter/reveal.js/index.html",
+     "text": "Презентация https"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005073-annotating-elf-files-with-compile-time-information/",
+   "path": "/archive/2020%20Piter/talks/10005073-annotating-elf-files-with-compile-time-information/",
+   "title": "Аннотирование ELF-файлов compile-time информацией для последующего анализа",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#abi",
+    "#elf"
+   ],
+   "description": "В этом докладе вы узнаете, как с помощью вставки специальных меток в тела ELF-файлов определять различные характеристики, например, ABI-совместимость на этапе линковки и загрузки, формат типов данных и их совместимость, атрибуты функций и их покрытие, требования времени выполнения и многое другое.\n\nМихаил расскажет, для чего это может пригодится, как создаётся на этапе компиляции и дальнейшее применение, как Самсунг встроили данную технологию у себя в компилятор GNU GCC и как они ею пользуются.",
+   "speakers": [
+    {
+     "name": "Михаил Кашкаров",
+     "company": "Samsung R&D Russia",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/27k8Gtexj4mvK7Eqn7SeD8/mikhail-kashkarov-annotirovaniye-elf-faylov-compile-time-informatsiyey-dlya-posleduyushchego-analiza-2020-11-14-14-58-47.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005134-workshop-metaprogramming-in-action-part-1/",
+   "path": "/archive/2020%20Piter/talks/10005134-workshop-metaprogramming-in-action-part-1/",
+   "title": "Воркшоп: Метапрограммирование в действии (часть 1)",
+   "type": "Воркшоп",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#compile time",
+    "#metaprogramming",
+    "#sfinae"
+   ],
+   "description": "Мастер-класс посвящён метапрограммированию и охватывает следующий круг тем:\n\nУчастникам требуется наличие компилятора С++.",
+   "speakers": [
+    {
+     "name": "Вадим Винник",
+     "company": "N-able Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "Системы компьютерного зрения",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/4OX0YBu9pflfqrTzTR4NAz/vadim-vinnik-metaprogrammirovaniye-v-deystvii-2020-11-11-10-19-24-1-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005197-itm-my-least-favorite-anti-pattern/",
+   "path": "/archive/2020%20Piter/talks/10005197-itm-my-least-favorite-anti-pattern/",
+   "title": "ITM: My least favorite anti-pattern",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#cs",
+    "#designpatterns"
+   ],
+   "description": "There is one anti-pattern that is pervasive — it shows up everywhere all the time: the ITM anti-pattern. This is Conor's least favorite anti-pattern and avoiding it can lead to more readable, understandable, and beautiful code. ITM stands for \"initialize then modify\". When Sean Parent says \"no raw loops\" — that is an application of avoiding ITM. When Ben Deane says \"avoid the initialization declaration split\" — that is an application of avoiding ITM. And when Jason Turner walks you through different code smells to avoid — a lot of them are examples of ITM.\n\nThis talk will introduce the ITM anti-pattern, walk you through the story of Conor's discovery of it, and highlight/demonstrate how to avoid it.",
+   "speakers": [
+    {
+     "name": "Conor Hoekstra",
+     "company": "NVIDIA",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Евгений Горбачев",
+     "company": "EPAM",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://github.com/codereport/Talks/blob/master/2020-11-C%2B%2BRussia/ITMMyLeastFavoriteAntiPattern/My%20Least%20Favorite%20Anti-Pattern%20-%20C%2B%2B%20Russia.pdf?fbclid=IwAR0EydA6ext3u-Qm_Ck275Fu3Bqa2u6EyE1NhC7kD-IpMow4SmgbM9NkH6o",
+     "text": "Презентация https"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005201-interview-and-q-a-abi-change-and-the-future/",
+   "path": "/archive/2020%20Piter/talks/10005201-interview-and-q-a-abi-change-and-the-future/",
+   "title": "Interview and Q&A: ABI, change, and the future",
+   "type": "Интервью",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#compatibility",
+    "#interview",
+    "#performance",
+    "#standardization"
+   ],
+   "description": "An interview with Titus Winters discussing the issues of C++ ABI stability and what it means for change to the C++ standard, how the C++ ecosystem will evolve, and why you should care.",
+   "speakers": [
+    {
+     "name": "Titus Winters",
+     "company": "Google",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005202-unique-pseudofunction-n-overloads-for-the-price-of-one/",
+   "path": "/archive/2020%20Piter/talks/10005202-unique-pseudofunction-n-overloads-for-the-price-of-one/",
+   "title": "Unique_pseudofunction — N overloads for the price of one",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#metaprogramming"
+   ],
+   "description": "This talk will present a class template that behaves almost like any_invocable, but lacks one of its key restrictions: having just one overload of operator(). std::function is an excellent tool for interface design. It encapsulates almost any object that is invocable the right way. any_invocable is an even better tool. It can encapsulate some types that std::function can't — the ones that are move-only. Unfortunately, it is still invocable in just one way. You get one list of argument types and that's what you must pass.\n\nWhat if the object you want to pass is invocable in more than one way? What if it's operator() is a template that you will instantiate with N different types? What if it is a variadic template to which you will pass 0-N arguments? What if you use tag dispatch to do N different things? If you want these things, as well as the type erasure offered by std::function and the move-only support offered by any_invocable, then unique_pseudofunction is the class for you.\n\nFollow the path Filipp took towards realizing that unique_pseudofunction is the solution to most problems. We'll break this down into the following steps:\n\nWe will also look in close detail at several problems solved along the way, and several others that are still unsolved. This talk involves small amounts of C++17 and large amounts of template metaprogramming, function references, and type erasure.",
+   "speakers": [
+    {
+     "name": "Filipp Gelman",
+     "company": "Bloomberg LP",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Егор Суворов",
+     "company": "НИУ ВШЭ — Санкт-Петербург",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/5nkk6m99j4Xh2zVahxHcwG/filipp-gelman-unique-pseudofunction-n-overloads-for-the-price-of-one-2020-11-13-12-58-32.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005212-variable-length-array-is-it-really-that-scary/",
+   "path": "/archive/2020%20Piter/talks/10005212-variable-length-array-is-it-really-that-scary/",
+   "title": "Variable Length Array: Так ли страшен черт, как его малюют?",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#low level",
+    "#memory"
+   ],
+   "description": "Variable Length Array или VLA, фича из стандарта С99, которую мы имеем в GCC, и clang как нестандартное расширение. При всей своей простоте, эта языковая фича вызывает бурю эмоций среди многих C++ разработчиков. Кто-то считает ее медленной, кто-то просто вредной. Но Евгений попробует убедить вас, что это не так!",
+   "speakers": [
+    {
+     "name": "Евгений Ерохин",
+     "company": "Huawei",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Михаил Матросов",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/nahQJOWOvMw2vcfAxBCMV/vla-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005219-first-steps-in-simd-implementing-stl-algorithms-with-avx2-vector-extensions/",
+   "path": "/archive/2020%20Piter/talks/10005219-first-steps-in-simd-implementing-stl-algorithms-with-avx2-vector-extensions/",
+   "title": "Первые шаги в SIMD. Реализация STL-алгоритмов с помощью AVX2 vector extensions",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#performance",
+    "#simd"
+   ],
+   "description": "Денис видел довольно много отличных докладов про SIMD, но в них не рассказывали про то, как использовать SIMD для написания алгоритмов. Как, например, работает strlen? Что на счет векторизованной сортировки из std::unseq?\n\nВ этом докладе спикер поверхностно расскажет про реализацию некоторых алгоритмов с помощью AVX2 — x86 SIMD extensions. Все алгоритмы аккуратно реализованы и померены. В идеале слушатели доклада получат общее представление о том, как работают SIMD-алгоритмы, что возможно и какого ускорения можно добиться.",
+   "speakers": [
+    {
+     "name": "Денис Ярошевский",
+     "company": "Bloomberg",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Евгений Горбачев",
+     "company": "EPAM",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://denisyaroshevskiy.github.io/my_first_simd_1_presentation/#",
+     "text": "Презентация https"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005235-workshop-metaprogramming-in-action-part-2/",
+   "path": "/archive/2020%20Piter/talks/10005235-workshop-metaprogramming-in-action-part-2/",
+   "title": "Воркшоп: Метапрограммирование в действии (часть 2)",
+   "type": "Воркшоп",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#compile time",
+    "#metaprogramming",
+    "#sfinae"
+   ],
+   "description": "Мастер-класс посвящён метапрограммированию и охватывает следующий круг тем:\n\nУчастникам требуется наличие компилятора С++.",
+   "speakers": [
+    {
+     "name": "Вадим Винник",
+     "company": "N-able Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "Системы компьютерного зрения",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005259-about-memory/",
+   "path": "/archive/2020%20Piter/talks/10005259-about-memory/",
+   "title": "Про память",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Доклад для тех, кто не писал своих аллокаторов и не обгонял «стандартные» (включая «быстрые» типа jemalloc). Рассмотрим основные аспекты их устройства.",
+   "speakers": [
+    {
+     "name": "Андрей Аксенов",
+     "company": "Авито && Sphinx",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Веселовский",
+     "company": "Align Technology",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/7DzBoxgvWS9ncuMUVSZZWI/andrey-aksenov-pro-pamyat-2020-11-13-16-37-44.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005264-c-compilation-architecture-problems-and-solutions/",
+   "path": "/archive/2020%20Piter/talks/10005264-c-compilation-architecture-problems-and-solutions/",
+   "title": "Архитектура компиляции С++: Проблемы и решения",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#cs"
+   ],
+   "description": "В докладе пойдет речь о двадцатилетнем опыте разработки и использования оригинального компилятора стандарта С++. Обсуждаются побудительные причины создания компилятора, кратко прослеживается его история и трудозатраты.\n\nКлючевая тема доклада — эволюция взглядов на цели и задачи компиляции и соответствующие изменения в архитектуре и функциональности компиляторов ЯП. Будут рассмотрены некоторые технические аспекты, связанные с влиянием особенностей языка С++ на принципы построения компилятора этого языка.\n\nВ заключении кратко затрагивается более общая и дискуссионная тема, связанная с созданием оригинальных инструментов разработки в условиях жесткой конкуренции с производителями «свободно-доступного» ПО.",
+   "speakers": [
+    {
+     "name": "Евгений Зуев",
+     "company": "Университет Иннополис",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/6LFZc8pBgswXDNzyZdBOWB/yevgeniy-zuyev-arkhitektura-kompilyatsii-s-problemy-i-resheniya-2020-11-10-19-12-03-1-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005275-trying-to-build-an-open-source-browser-in-2020/",
+   "path": "/archive/2020%20Piter/talks/10005275-trying-to-build-an-open-source-browser-in-2020/",
+   "title": "Trying to build an open source browser in 2020",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [
+    "#browser",
+    "#ci",
+    "#dependencies",
+    "#libraries"
+   ],
+   "description": "A lot of things have been developed over the last 15 years that should make the process of making a browser easier. In this talk, we will explore a bunch of different tools, platforms, and libraries that could go into making a browser in 2020.\n\nWe will also see a live demo of a simple browser built with these OSS projects. We will also discuss the limitations and future work needed to make this work in practice.",
+   "speakers": [
+    {
+     "name": "Patricia Aas",
+     "company": "TurtleSec",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Анастасия Казакова",
+     "company": "JetBrains",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/vCfQSTTdmLgrmjvod0gTW/trying-to-build-an-open-source-browser-in-2020-c-russia-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005312-discussion-c-interview/",
+   "path": "/archive/2020%20Piter/talks/10005312-discussion-c-interview/",
+   "title": "Дискуссия: Собеседование С++",
+   "type": "Собеседование",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Хотите попробовать свои силы на тестовом собеседовании с представителями компании, для которых C++ значит многое? Тогда у вас есть шанс! На С++ Russia мы приглашаем участников пройти тестовое собеседование с представителями Yandex, Kaspersky и Samsung.\n\nВас не только будут бомбардировать вопросами с собеседования, но и устроят разбор полетов. Покажут сильные и слабые стороны ответов и порекомендуют области для совершенствования.",
+   "speakers": [
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Илья Шишков",
+     "company": "Яндекс",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Роман Русяев",
+     "company": "Samsung",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005448-conference-opening/",
+   "path": "/archive/2020%20Piter/talks/10005448-conference-opening/",
+   "title": "Открытие",
+   "type": "Обсуждение",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Узнайте, что вас ждет в ближайшие 4 дня. Члены Программного комитета расскажут о расписании, интересных докладах и о том, в каком формате они пройдут. А команда организаторов конференции в свою очередь расскажет, как работает наша платформа, где будут проходить дискуссионные зоны, как подключаться к чатам и где задавать вопросы спикерам.",
+   "speakers": [
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Елизавета Шаманина",
+     "company": "JUG Ru Group",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005449-conference-closing/",
+   "path": "/archive/2020%20Piter/talks/10005449-conference-closing/",
+   "title": "Закрытие",
+   "type": "Обсуждение",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Присоединяйтесь к подведению итогов С++ Russia 2020 Piter.",
+   "speakers": [
+    {
+     "name": "Руслан Ахметзянов",
+     "company": "JUG Ru Group",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Глеб Смирнов",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005495-introduction-to-heterogeneous-programming-with-data-parallel-c/",
+   "path": "/archive/2020%20Piter/talks/10005495-introduction-to-heterogeneous-programming-with-data-parallel-c/",
+   "title": "Введение в гетерогенное программирование с Data Parallel C++",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Введение в гетерогенное программирование с Data Parallel C++.",
+   "speakers": [
+    {
+     "name": "Игорь Воробцов",
+     "company": "Intel",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005500-interview-part-2/",
+   "path": "/archive/2020%20Piter/talks/10005500-interview-part-2/",
+   "title": "Интервью (часть 2)",
+   "type": "Интервью",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Продолжение интервью с ПК C++ Russia.",
+   "speakers": [
+    {
+     "name": "C++ Russia team",
+     "company": "С++ Russia",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005501-interview/",
+   "path": "/archive/2020%20Piter/talks/10005501-interview/",
+   "title": "Интервью",
+   "type": "Интервью",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Небольшое интервью с ПК С++ Russia.",
+   "speakers": [
+    {
+     "name": "C++ Russia team",
+     "company": "С++ Russia",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2020%20Piter/talks/10005507-lightning-talks/",
+   "path": "/archive/2020%20Piter/talks/10005507-lightning-talks/",
+   "title": "Lightning talks",
+   "type": "Доклад",
+   "datetime": "",
+   "date_text": "",
+   "topics": [],
+   "tags": [],
+   "description": "Lightning talks — это мини-доклады.\n\nЗдесь действуют 2 правила:\n\nПримеры возможных тем:",
+   "speakers": [
+    {
+     "name": "Secret person",
+     "company": "",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+# C++ Russia — архив конференции (зеркало)
+
+Статическое зеркало архива C++ Russia 2015–2026: все сезоны, доклады, описания,
+презентации, видеозаписи, спикеры, расписание и карта площадок.
+
+**Сайт:** https://cpprussia-mirror.github.io/confarchive/
+
+## Что внутри
+
+```
+mirror/                 готовый статический сайт (его и отдаёт GitHub Pages)
+├── index.html          оболочка SPA
+├── data.js             доклады, описания, темы, материалы
+├── people.js           профили спикеров
+├── venues.js           площадки и координаты
+├── photos.js           фотоподборки по сезонам
+└── assets/             стили и логика
+
+site_build/             скрипты сборки данных
+data/                   исходные JSON/HTML, из которых собирается сайт
+_work/                  общие HTTP-хелперы для скраперов
+```
+
+## Локальный запуск
+
+Открыть `mirror/index.html` можно напрямую, но встроенный YouTube-плеер на
+`file://` не работает (ошибка 153 — YouTube не принимает origin `null`).
+Чтобы плеер работал, поднимите локальный сервер:
+
+```
+cd mirror
+serve.cmd            # Windows: http://localhost:8000/
+# или
+python -m http.server 8000
+```
+
+## Сборка данных
+
+```
+pip install lxml
+python site_build/build_site_data.py
+python site_build/build_people.py
+python site_build/build_site_data.py
+python site_build/build_venues.py
+python site_build/build_photos.py
+```
+
+`build_site_data.py` запускается дважды: первый проход создаёт `data/site.json`,
+второй — проставляет `personId` из свежего `data/people_map.json`.
+
+## GitHub Pages
+
+Workflow `.github/workflows/pages.yml` на каждый пуш в `main`:
+
+1. ставит Python и `lxml`;
+2. пересобирает `data.js`, `people.js`, `venues.js`, `photos.js`;
+3. публикует содержимое `mirror/` на GitHub Pages.
+
+Пуш в `main` → автоматическая пересборка и деплой. Ручной запуск —
+вкладка **Actions → Build and deploy C++ Russia mirror → Run workflow**.
+
+## Источники
+
+- архив конференции: https://cppconf.ru/archive/
+- YouTube-канал: https://www.youtube.com/@CppRussiaConf
+- VK: https://vk.ru/cpp_russia
+- Telegram-канал: https://t.me/cpprussia_channel
+
+Сайт не копирует PDF, видео и фотографии: ссылки и изображения ведут на
+первоисточники. Карта — OpenLayers + тайлы Esri (нужен интернет).

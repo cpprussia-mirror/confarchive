@@ -1,0 +1,167 @@
+{
+ "playlistId": "PLZN9ZGiWZoZruMY-MlkAd-nHzdP9TfLRC",
+ "title": "C++ Russia 2020 Moscow: открытый плейлист",
+ "count": 32,
+ "items": [
+  {
+   "videoId": "hPlEN_UtJSI",
+   "title": "Guy Davidson — Teaching linear algebra to C++",
+   "duration": "1:14:35"
+  },
+  {
+   "videoId": "TsHDECQ6jYw",
+   "title": "Bjarne Stroustrup — Interview and Q&A with Bjarne Stroustrup",
+   "duration": "1:15:21"
+  },
+  {
+   "videoId": "GPAGiXNVED4",
+   "title": "Михаил Матросов — Как объявить константу в С++?",
+   "duration": "1:13:10"
+  },
+  {
+   "videoId": "n1Ufg-gTYYw",
+   "title": "Алексей Ткаченко — Имитация регистровых интерфейсов в embedded с помощью исключений",
+   "duration": "1:13:04"
+  },
+  {
+   "videoId": "m77B1qsg444",
+   "title": "Вячеслав Борилин — Поговорим про KasperskyOS",
+   "duration": "14:44"
+  },
+  {
+   "videoId": "Bq-GDDfCNB4",
+   "title": "Андрей Карпов — Статический анализ кода в 2020 году",
+   "duration": "20:00"
+  },
+  {
+   "videoId": "iOeVIkyLGc0",
+   "title": "Сергей Козлов, Евгений Алексеев — C++: Темная сторона",
+   "duration": "22:59"
+  },
+  {
+   "videoId": "nu8JJEJtsVE",
+   "title": "Евгений Захаров — ECS в UI — правда или вымысел?",
+   "duration": "23:39"
+  },
+  {
+   "videoId": "9-P7rRbsoZc",
+   "title": "Александр Гранин — Как в Haskell: Final Tagless и eDSL на концептах",
+   "duration": "1:12:46"
+  },
+  {
+   "videoId": "zxLFbPiBb0k",
+   "title": "Дискуссия: Обучение C++",
+   "duration": "1:14:33"
+  },
+  {
+   "videoId": "pe962IGfL_0",
+   "title": "Анастасия Казакова — Экосистема языка C++, новое пришествие",
+   "duration": "1:12:29"
+  },
+  {
+   "videoId": "XzDPfw2W1OA",
+   "title": "Михаил Кашкаров — Применение санитайзеров для полного дистрибутива Linux",
+   "duration": "1:13:59"
+  },
+  {
+   "videoId": "kJSXhZzEyZU",
+   "title": "Елена Степанова — Как обновить компилятор и не тронуться",
+   "duration": "1:12:44"
+  },
+  {
+   "videoId": "a0OlDqtiPs4",
+   "title": "Денис Кормалев — DIY: Thread pool своими руками",
+   "duration": "1:14:09"
+  },
+  {
+   "videoId": "7WyBAUJ8UA8",
+   "title": "Алексей Веселовский — Анатомия AddressSanitizer",
+   "duration": "1:14:33"
+  },
+  {
+   "videoId": "e41KdZ3RTJo",
+   "title": "Антон Квятковский — Type loopholes in C++: Убербаг уровня стандарта",
+   "duration": "1:14:27"
+  },
+  {
+   "videoId": "xCv84sSz204",
+   "title": "Иван Афанасьев — std::to_string faster than light",
+   "duration": "1:14:31"
+  },
+  {
+   "videoId": "NalyO0Rg868",
+   "title": "Роман Русяев, Антон Полухин — Настоящее и будущее copy elision",
+   "duration": "1:14:07"
+  },
+  {
+   "videoId": "RnVWON7JmQ0",
+   "title": "JeanHeyd Meneide — Burning Silicon: Speed for transcoding in C++23",
+   "duration": "1:12:18"
+  },
+  {
+   "videoId": "TY-JzplAbD0",
+   "title": "Victor Zverovich — For your in format ion",
+   "duration": "1:14:30"
+  },
+  {
+   "videoId": "wW8Smv-Z5zQ",
+   "title": "Mateusz Pusz — Rethinking the way we do templates in C++",
+   "duration": "1:14:12"
+  },
+  {
+   "videoId": "QPoNyMqexuc",
+   "title": "Евгений Ерохин — Thread Local в C++ как он есть",
+   "duration": "1:14:26"
+  },
+  {
+   "videoId": "ifQMVC8fAdE",
+   "title": "Danila Kutenin — C++ STL best and worst performance features and how to learn from them",
+   "duration": "1:13:28"
+  },
+  {
+   "videoId": "tNSAoUxMZcw",
+   "title": "Вадим Винник — Три этюда о буферизации",
+   "duration": "1:12:54"
+  },
+  {
+   "videoId": "Z7WuUhPJ-cU",
+   "title": "Алексей Миловидов — Как собирать переносимые бинарники для Linux",
+   "duration": "1:12:31"
+  },
+  {
+   "videoId": "z0SpyIkvqlU",
+   "title": "Jason McGuiness — A detailed performance analysis of a simple low-latency trading system",
+   "duration": "1:14:19"
+  },
+  {
+   "videoId": "vGWw2YBQzwY",
+   "title": "Sergey Nepomnyachiy — Applying the \"hourglass\" principle in library design",
+   "duration": "1:13:19"
+  },
+  {
+   "videoId": "2yIGCKHGPOE",
+   "title": "Evgeny Pats — Effective continuous fuzzing — C++",
+   "duration": "1:13:37"
+  },
+  {
+   "videoId": "4NvRnkz6jVM",
+   "title": "John Lakos — Introducing large-scale C++, volume I: Process and architecture",
+   "duration": "1:13:47"
+  },
+  {
+   "videoId": "LYr4VcErHU8",
+   "title": "Руслан Манаев — Рефлексия настоящего и будущего",
+   "duration": "1:11:25"
+  },
+  {
+   "videoId": "6pb-dqETCwo",
+   "title": "Interview and Q&A with Herb Sutter",
+   "duration": "1:14:21"
+  },
+  {
+   "videoId": "OE45F3iKtv4",
+   "title": "Павел Новиков — Учимся готовить C++ корутины на практике",
+   "duration": "1:13:12"
+  }
+ ]
+}

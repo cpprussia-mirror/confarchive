@@ -1,0 +1,664 @@
+[
+ {
+  "date": "2022-06-06T13:40:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Трек 1",
+    "en": "Трек 1"
+   },
+   {
+    "n": 2,
+    "ru": "Трек 2",
+    "en": "Трек 2"
+   },
+   {
+    "n": 3,
+    "ru": "Трек 3",
+    "en": "Трек 3"
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Трек 4"
+   },
+   {
+    "n": 5,
+    "ru": "Трек 5",
+    "en": "Трек 5"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20000122",
+    "start": "2022-06-06T13:40:00Z",
+    "end": "2022-06-06T14:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие конференции C++ Russia 2022",
+     "en": "Opening of C++ Russia 2022 Conference"
+    }
+   },
+   {
+    "id": "10008780",
+    "start": "2022-06-06T14:00:00Z",
+    "end": "2022-06-06T15:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Автоматизация программирования в СССР: субъективный обзор незаслуженно забытых теоретических результатов",
+     "en": "Programming Automation in the USSR: subjective overview of unfairly forgotten theoretical results"
+    }
+   },
+   {
+    "id": "20000208",
+    "start": "2022-06-06T14:45:00Z",
+    "end": "2022-06-06T15:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Разговор в студии про C++ в ML",
+     "en": "Conversation in the studio about C++ in ML"
+    }
+   },
+   {
+    "id": "20000185",
+    "start": "2022-06-06T15:00:00Z",
+    "end": "2022-06-06T15:25:00Z",
+    "track": 5,
+    "title": {
+     "ru": "Pattern matching для бедных, или Пишем свой `std::visit` для AST.",
+     "en": " Poor man's pattern matching, or how to write your own `std::visit` for AST."
+    }
+   },
+   {
+    "id": "10008805",
+    "start": "2022-06-06T15:30:00Z",
+    "end": "2022-06-06T16:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Взгляд с обратной стороны: как смотрит на код реверсер",
+     "en": "An alternate view: how a reverser looks at code"
+    }
+   },
+   {
+    "id": "10008541",
+    "start": "2022-06-06T15:30:00Z",
+    "end": "2022-06-06T16:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Embedded software bus: платформонезависимая библиотека публикации-подписки для встраиваемых систем реального времени",
+     "en": "Embedded software bus: platform-agnostic pub/sub library for real-time embedded systems"
+    }
+   },
+   {
+    "id": "10008557",
+    "start": "2022-06-06T15:30:00Z",
+    "end": "2022-06-06T16:30:00Z",
+    "track": 4,
+    "title": {
+     "ru": "С++ лямбда идиомы",
+     "en": "C++ lambda idioms"
+    }
+   },
+   {
+    "id": "20000125",
+    "start": "2022-06-06T16:00:00Z",
+    "end": "2022-06-06T17:10:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Техническое интервью: Алгоритмическая секция",
+     "en": "Technical interview: Algorithmic section"
+    }
+   },
+   {
+    "id": "20000021",
+    "start": "2022-06-06T17:00:00Z",
+    "end": "2022-06-06T18:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Что происходит внутри браузера",
+     "en": "Inside the Browser"
+    }
+   },
+   {
+    "id": "10008240",
+    "start": "2022-06-06T17:00:00Z",
+    "end": "2022-06-06T18:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Межмодульный анализ C++ проектов",
+     "en": "Intermodule analysis of C++ projects"
+    }
+   },
+   {
+    "id": "10008003",
+    "start": "2022-06-06T17:00:00Z",
+    "end": "2022-06-06T18:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Учимся готовить C++ корутины на практике, часть 2: генераторы",
+     "en": "Understanding C++ coroutines by example, part 2: generators"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2022-06-07T13:50:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Трек 1",
+    "en": "Трек 1"
+   },
+   {
+    "n": 2,
+    "ru": "Трек 2",
+    "en": "Трек 2"
+   },
+   {
+    "n": 3,
+    "ru": "Трек 3",
+    "en": "Трек 3"
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Трек 4"
+   },
+   {
+    "n": 7,
+    "ru": "Трек 7. BoF-сессии",
+    "en": "Трек 7. BoF-сессии"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20000130",
+    "start": "2022-06-07T13:50:00Z",
+    "end": "2022-06-07T14:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие",
+     "en": "Opening"
+    }
+   },
+   {
+    "id": "20000054",
+    "start": "2022-06-07T14:00:00Z",
+    "end": "2022-06-07T15:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Декларативное метапрограммирование: обработка списков на этапе компиляции",
+     "en": "Declarative metaprogramming: processing lists at compilation time"
+    }
+   },
+   {
+    "id": "10008774",
+    "start": "2022-06-07T14:00:00Z",
+    "end": "2022-06-07T15:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Nobody Can Program Correctly: Lessons from 20 Years of Debugging C++ Code",
+     "en": "Nobody Can Program Correctly: Lessons from 20 Years of Debugging C++ Code"
+    }
+   },
+   {
+    "id": "20000186",
+    "start": "2022-06-07T14:15:00Z",
+    "end": "2022-06-07T15:15:00Z",
+    "track": 7,
+    "title": {
+     "ru": "Как не надо писать фронтенд компилятора",
+     "en": "How not to write a compiler frontend"
+    }
+   },
+   {
+    "id": "20000223",
+    "start": "2022-06-07T14:45:00Z",
+    "end": "2022-06-07T15:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Разговор об автопилотах",
+     "en": "Talk about autopilots"
+    }
+   },
+   {
+    "id": "10008051",
+    "start": "2022-06-07T15:30:00Z",
+    "end": "2022-06-07T16:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "(Core) библиотеки: идеи и примеры",
+     "en": "(Core) Libraries: thoughts and samples"
+    }
+   },
+   {
+    "id": "10008765",
+    "start": "2022-06-07T15:30:00Z",
+    "end": "2022-06-07T16:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Reflection TS: будущее рефлексии в C++",
+     "en": "Reflection TS: The Future of Reflection in C++"
+    }
+   },
+   {
+    "id": "10008585",
+    "start": "2022-06-07T15:30:00Z",
+    "end": "2022-06-07T16:30:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Go и мир системного программирования",
+     "en": "Go and the world of system programming"
+    }
+   },
+   {
+    "id": "20000124",
+    "start": "2022-06-07T16:00:00Z",
+    "end": "2022-06-07T17:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Техническое интервью: Архитектурная секция",
+     "en": "Technical Interview: System Design"
+    }
+   },
+   {
+    "id": "10008808",
+    "start": "2022-06-07T17:00:00Z",
+    "end": "2022-06-07T18:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Экосистема вокруг ОС: какие инструменты нужны разработчику? ",
+     "en": "Ecosystem around the OS: What tools does the developer need? "
+    }
+   },
+   {
+    "id": "20000022",
+    "start": "2022-06-07T17:00:00Z",
+    "end": "2022-06-07T18:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Сырые безопасные указатели в Chromium. MiraclePtr ",
+     "en": "Raw Safe Pointers in Chromium. MiraclePtr "
+    }
+   },
+   {
+    "id": "10008788",
+    "start": "2022-06-07T17:00:00Z",
+    "end": "2022-06-07T18:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Практики оптимизации производительности на примере ClickHouse",
+     "en": "Practices for performance optimization with ClickHouse as an example"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2022-06-08T13:50:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Трек 1",
+    "en": "Трек 1"
+   },
+   {
+    "n": 2,
+    "ru": "Трек 2",
+    "en": "Трек 2"
+   },
+   {
+    "n": 3,
+    "ru": "Трек 3",
+    "en": "Трек 3"
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Трек 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20000131",
+    "start": "2022-06-08T13:50:00Z",
+    "end": "2022-06-08T14:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие",
+     "en": "Opening"
+    }
+   },
+   {
+    "id": "10008800",
+    "start": "2022-06-08T14:00:00Z",
+    "end": "2022-06-08T15:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Безопасный дизайн на С++",
+     "en": "Secure By Design in C++"
+    }
+   },
+   {
+    "id": "20000004",
+    "start": "2022-06-08T14:00:00Z",
+    "end": "2022-06-08T15:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Доклад про декомпилятор GPGPU",
+     "en": "GPGPU decompiler talk"
+    }
+   },
+   {
+    "id": "10008275",
+    "start": "2022-06-08T14:00:00Z",
+    "end": "2022-06-08T15:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "A Practical Approach to Error Handling",
+     "en": "A Practical Approach to Error Handling"
+    }
+   },
+   {
+    "id": "20000197",
+    "start": "2022-06-08T14:45:00Z",
+    "end": "2022-06-08T15:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Разговор о C++ в мобильной разработке",
+     "en": "Talking about C++ in mobile development"
+    }
+   },
+   {
+    "id": "10008126",
+    "start": "2022-06-08T15:30:00Z",
+    "end": "2022-06-08T16:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Голый Rust",
+     "en": "Naked Rust"
+    }
+   },
+   {
+    "id": "10008798",
+    "start": "2022-06-08T15:30:00Z",
+    "end": "2022-06-08T16:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Украшаем молоток: как автоматизировать разбор проблем в дебаггере",
+     "en": "Decorating the hammer: how to automate problem parsing in the debugger"
+    }
+   },
+   {
+    "id": "10008132",
+    "start": "2022-06-08T15:30:00Z",
+    "end": "2022-06-08T16:30:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Why Сlean Сode is not the Norm?",
+     "en": "Why Сlean Сode is not the Norm?"
+    }
+   },
+   {
+    "id": "20000123",
+    "start": "2022-06-08T16:30:00Z",
+    "end": "2022-06-08T16:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Подведение итогов online-части конференции",
+     "en": "Summing up online part of the conference"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2022-06-26T07:10:00Z",
+  "format": "offline",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Эфир",
+    "en": "Эфир"
+   },
+   {
+    "n": 2,
+    "ru": "Зал 1",
+    "en": "Room 1"
+   },
+   {
+    "n": 3,
+    "ru": "Зал 2",
+    "en": "Room 2"
+   },
+   {
+    "n": 4,
+    "ru": "Зал 3",
+    "en": "Room 3"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20000160",
+    "start": "2022-06-26T07:10:00Z",
+    "end": "2022-06-26T07:25:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Открытие офлайн-части конференций C++ Russia 2022 и Hydra 2022",
+     "en": "C++ Russia 2022 & Hydra 2022 in-person opening"
+    }
+   },
+   {
+    "id": "20000049",
+    "start": "2022-06-26T07:30:00Z",
+    "end": "2022-06-26T08:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Монолит vs Микросервисы, и Как эффективно работать с последними в C++",
+     "en": "Monolith vs Microservices, and How to Work Effectively with the Latter in C++"
+    }
+   },
+   {
+    "id": "20000154",
+    "start": "2022-06-26T07:30:00Z",
+    "end": "2022-06-26T08:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Distributed transactions implementation trade-offs",
+     "en": "Distributed transactions implementation trade-offs"
+    }
+   },
+   {
+    "id": "20000267",
+    "start": "2022-06-26T08:15:00Z",
+    "end": "2022-06-26T09:05:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Вадимом Цесько",
+     "en": "Interview with Vadim Tsesko"
+    }
+   },
+   {
+    "id": "20000046",
+    "start": "2022-06-26T09:00:00Z",
+    "end": "2022-06-26T10:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Память как концепция в гетерогенных системах",
+     "en": "Memory as a Concept in Heterogeneous Systems"
+    }
+   },
+   {
+    "id": "20000155",
+    "start": "2022-06-26T09:00:00Z",
+    "end": "2022-06-26T10:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Parallel Asynchronous Replication between YDB Database Instances",
+     "en": "Parallel Asynchronous Replication between YDB Database Instances"
+    }
+   },
+   {
+    "id": "20000349",
+    "start": "2022-06-26T09:30:00Z",
+    "end": "2022-06-26T10:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Есть ли жизнь без RTTI, или Пишем свой dynamic_cast",
+     "en": "Is there life without RTTI or how to write your own dynamic_cast"
+    }
+   },
+   {
+    "id": "20000183",
+    "start": "2022-06-26T10:00:00Z",
+    "end": "2022-06-26T11:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Антоном Полухиным",
+     "en": "Interview with Anton Polukhin"
+    }
+   },
+   {
+    "id": "20000044",
+    "start": "2022-06-26T11:00:00Z",
+    "end": "2022-06-26T12:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Файловый и сетевой стек в Userland: почему их нужно использовать в 2022 году ",
+     "en": "File system and network stacks in Userland: why we must use them in 2022"
+    }
+   },
+   {
+    "id": "20000157",
+    "start": "2022-06-26T11:00:00Z",
+    "end": "2022-06-26T12:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "What about Binary Search Trees?",
+     "en": "What about Binary Search Trees?"
+    }
+   },
+   {
+    "id": "20000138",
+    "start": "2022-06-26T11:00:00Z",
+    "end": "2022-06-26T11:30:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Использование машинного обучения для улучшения инлайнинга в LLVM",
+     "en": "Using machine learning to improve inlining in LLVM"
+    }
+   },
+   {
+    "id": "20000173",
+    "start": "2022-06-26T11:30:00Z",
+    "end": "2022-06-26T12:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "C++ компиляторы и оптимизация программ для открытой и свободной процессорной архитектуры RISC-V",
+     "en": "C++ compiler and optimizations for open RISC-V instruction set architecture"
+    }
+   },
+   {
+    "id": "20000177",
+    "start": "2022-06-26T11:45:00Z",
+    "end": "2022-06-26T12:35:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Константином Владимировым",
+     "en": "Interview with Konstantin Vladimirov"
+    }
+   },
+   {
+    "id": "10008794",
+    "start": "2022-06-26T12:30:00Z",
+    "end": "2022-06-26T13:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Как упростить себе жизнь при разработке клиентского приложения на современном С++: пример VK Звонков",
+     "en": "How to make your life easier when developing a client application in modern C++: an example of VK Calls"
+    }
+   },
+   {
+    "id": "20000156",
+    "start": "2022-06-26T12:30:00Z",
+    "end": "2022-06-26T13:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Thread pools: variety of algorithms and features",
+     "en": "Thread pools: variety of algorithms and features"
+    }
+   },
+   {
+    "id": "20000303",
+    "start": "2022-06-26T13:00:00Z",
+    "end": "2022-06-26T13:30:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Type Sanitizer: способ обнаружения нарушений правил strict aliasing в C++",
+     "en": "Type Sanitizer: a way to detect violations of strict aliasing rules in C++"
+    }
+   },
+   {
+    "id": "20000275",
+    "start": "2022-06-26T13:15:00Z",
+    "end": "2022-06-26T14:05:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Андреем Фомичевым",
+     "en": "Interview with Andrey Fomichev"
+    }
+   },
+   {
+    "id": "20000042",
+    "start": "2022-06-26T14:00:00Z",
+    "end": "2022-06-26T15:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Что следует помнить C++ разработчику об архитектуре процессора",
+     "en": "What a C++ developer should keep in mind about processor architecture"
+    }
+   },
+   {
+    "id": "20000158",
+    "start": "2022-06-26T14:00:00Z",
+    "end": "2022-06-26T15:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "OK S3",
+     "en": "OK S3"
+    }
+   },
+   {
+    "id": "20000172",
+    "start": "2022-06-26T14:20:00Z",
+    "end": "2022-06-26T15:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Обзор последних исследований в области подбора оптимальных последовательностей оптимизационных проходов с помощью ML",
+     "en": "Overview of recent research in the field of selection of optimal sequences of optimization passes using ML"
+    }
+   },
+   {
+    "id": "20000331",
+    "start": "2022-06-26T15:30:00Z",
+    "end": "2022-06-26T16:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Круглый стол. Concurrency",
+     "en": "Roundtable. Concurrency"
+    }
+   },
+   {
+    "id": "20000161",
+    "start": "2022-06-26T16:35:00Z",
+    "end": "2022-06-26T16:50:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Закрытие конференций C++ Russia 2022 и Hydra 2022",
+     "en": "C++ Russia 2022 & Hydra 2022 closing"
+    }
+   }
+  ]
+ }
+]

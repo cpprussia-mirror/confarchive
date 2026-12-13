@@ -1,0 +1,11 @@
+2018: talks=34 cand=34 matched=32
+2019: talks=28 cand=35 matched=24
+2019 Piter: talks=30 cand=39 matched=28
+2020 Moscow: talks=36 cand=40 matched=32
+2020 Piter: talks=28 cand=34 matched=25
+2021: talks=50 cand=51 matched=39
+2022: talks=54 cand=43 matched=42
+2023: talks=64 cand=60 matched=58
+2024: talks=51 cand=49 matched=48
+2025: talks=47 cand=44 matched=44
+2026: talks=50 cand=84 matched=12

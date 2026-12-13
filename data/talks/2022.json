@@ -1,0 +1,1871 @@
+{
+ "edition": "2022",
+ "index_url": "https://cppconf.ru/archive/2022/schedule/table/",
+ "candidates": [
+  "2022/schedule/table/",
+  "2022/schedule/days/",
+  "2022/talks/"
+ ],
+ "talks": [
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000122-opening-of-c-russia-2022-conference/",
+   "path": "/archive/2022/talks/20000122-opening-of-c-russia-2022-conference/",
+   "title": "Открытие конференции C++ Russia 2022",
+   "type": "Обсуждение",
+   "datetime": "2022-06-06T13:40:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Говорим о расписании, сессиях и активностях. Подключайтесь, чтобы узнать, что вас будет ждать в эфире в ближайшее время!",
+   "speakers": [
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008780-programming-automation-in-the-ussr-subjective-overview-of-unfairly-forgotten-theoretical-results/",
+   "path": "/archive/2022/talks/10008780-programming-automation-in-the-ussr-subjective-overview-of-unfairly-forgotten-theoretical-results/",
+   "title": "Автоматизация программирования в СССР: субъективный обзор незаслуженно забытых теоретических результатов",
+   "type": "Доклад",
+   "datetime": "2022-06-06T14:00:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Software Design"
+   ],
+   "tags": [
+    "#compiler_history",
+    "#compilers",
+    "#ershov_number",
+    "#graph_rewriting",
+    "#instruction_scheduling",
+    "#register_allocation",
+    "#value_numbering",
+    "#программирующие_программы"
+   ],
+   "description": "Этот доклад является первой частью цикла докладов, посвященных обзору советских достижений из области компиляции, метавычислений и синтеза программ. Речь идет о тех теоретических результатах, которые, по мнению докладчика, и сегодня не утратили своей актуальности. Рассматривается самый, пожалуй, плодотворный период с 50-х по 70-е годы. Изложение иллюстрируется рядом практических примеров. Первая часть называется \"Программирующие программы (50-е годы)\" .",
+   "speakers": [
+    {
+     "name": "Петр Советов",
+     "company": "РТУ МИРЭА",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/147fd989-103a-4d42-a03f-42b24ac0e6bd/pp.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000208-conversation-in-the-studio-about-c-in-ml/",
+   "path": "/archive/2022/talks/20000208-conversation-in-the-studio-about-c-in-ml/",
+   "title": "Разговор в студии про C++ в ML",
+   "type": "Обсуждение",
+   "datetime": "2022-06-06T14:45:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "ML"
+   ],
+   "tags": [
+    "#с++"
+   ],
+   "description": "На C++ пишут в очень разных сферах — с разными требованиями, особенностями, сложностями. И если вы не причастны к ML, то можете иметь довольно смутное представление о том, чем работа разработчиков там отличается от вашей. Может быть, стоит бросить всё и перейти туда? Или наоборот, это совершенно не ваше, да и вообще «плюсам» в этой сфере осталось недолго?\n\nРазобраться в этом помогут опытные люди. Поэтому на конференции поговорим об особенностях этой сферы с теми, кто провёл в ней не один год: Ашотом Варданяном, Станисловом Кирилловым. А провести эту беседу поможет Павел Филонов.",
+   "speakers": [
+    {
+     "name": "Ашот Варданян",
+     "company": "UNUM",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Станислав Кириллов",
+     "company": "Yandex",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000185-poor-man-s-pattern-matching-or-how-to-write-your-own-std-visit-for-ast/",
+   "path": "/archive/2022/talks/20000185-poor-man-s-pattern-matching-or-how-to-write-your-own-std-visit-for-ast/",
+   "title": "Pattern matching для бедных, или Пишем свой `std::visit` для AST.",
+   "type": "Доклад от партнера",
+   "datetime": "2022-06-06T15:00:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#partner",
+    "#techtalk"
+   ],
+   "description": "Никто не любит простыни if else if. Во многих языках для решения проблемы существует pattern matching. К сожалению, в C++ он есть только для std::variant через std::visit. Мы рассмотрим, как можно реализовать свой простой pattern matching на примере работы с узлами AST.",
+   "speakers": [
+    {
+     "name": "Сергей Ларин",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008805-an-alternate-view-how-a-reverser-looks-at-code/",
+   "path": "/archive/2022/talks/10008805-an-alternate-view-how-a-reverser-looks-at-code/",
+   "title": "Взгляд с обратной стороны: как смотрит на код реверсер",
+   "type": "Доклад",
+   "datetime": "2022-06-06T15:30:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#reverse_engineering",
+    "#security"
+   ],
+   "description": "Денис покажет, как софт видит реверсер. Обычно он не собирает исходный код, как программист (хотя случается и такое), а разбирает бинарный. Сидя в дизассемблере и отладчике, разработчики думают много «хорошего» про STL, boost, новые стандарты С++, множественное наследование и прочие прекрасные вещи. Один из аспектов работы Дениса — разбор целевых вредоносов. Справедливости ради, редкий из них написан на современном С++. Есть много кода на Си, еще больше «Си с классами с добавлением std::string», порой встречаются более новые языки: Go, Nim, Rust. Иногда попадается промышленного вида код, авторы которого явно писали не только вредоносы.\n\nНа паре таких (современный С++ и Си с классами) целевых вредоносов спикер и сосредоточится в выступлении. Не претендуя на экспертизу в разработке, он предлагает альтернативный взгляд — от бинарей к исходникам.",
+   "speakers": [
+    {
+     "name": "Денис Легезо",
+     "company": "Яндекс",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Константин Зыков",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/6f3c1eb4-1d57-4a1e-90aa-655aed456657/legezo.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008541-embedded-software-bus-platform-agnostic-pub-sub-library-for-real-time-embedded-systems/",
+   "path": "/archive/2022/talks/10008541-embedded-software-bus-platform-agnostic-pub-sub-library-for-real-time-embedded-systems/",
+   "title": "Embedded software bus: платформонезависимая библиотека публикации-подписки для встраиваемых систем реального времени",
+   "type": "Доклад",
+   "datetime": "2022-06-06T15:30:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Software Design"
+   ],
+   "tags": [
+    "#architecture",
+    "#embedded",
+    "#ipc",
+    "#microcontrollers",
+    "#rtos"
+   ],
+   "description": "Решается проблема переносимости программных функций между различными платформами (OS + HW) для распределенных встраиваемых систем с требованиями по быстродействию и отказобезопасности.\n\nБибилиотека обобщает взаимодействие функций на уровне внутрипоточного, межпоточного, межпроцессного взаимодействия. Такая библиотека может быть фактически единственной зависимостью для проекта и единственным IPC.\n\nДоклад будет интересен разработчикам отказобезопасных встраиваемых систем и систем реального времени.",
+   "speakers": [
+    {
+     "name": "Иван Макаров",
+     "company": "Catalyst Aerospace Technologies",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Кирилл Тихонов",
+     "company": "JettyCloud",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/54fe58ac-3bda-4d75-a3e1-b6de1f6e791c/eswb-cpp-russia-slides.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008557-c-lambda-idioms/",
+   "path": "/archive/2022/talks/10008557-c-lambda-idioms/",
+   "title": "С++ лямбда идиомы",
+   "type": "Доклад",
+   "datetime": "2022-06-06T15:30:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Практичный C++"
+   ],
+   "tags": [
+    "#lambda",
+    "#standard_c++"
+   ],
+   "description": "Появившиеся в С++11 лямбда-выражения являются одним из наиболее мощных и полезных инструментов в языке. Каждое последующее обновление стандарта добавляет новые возможности для лямбд: в С++14 появились generic лямбды и захваты с инициализатором, в С++17 constexpr лямбды, в С++20 default-construction и assignment лямбд, явные шаблонные параметры и другое, а в грядущем стандарте С++23 будет еще больше интересных возможностей.\n\nВ докладе рассматривается ряд интересных паттернов программирования с лямбдами. Некоторые из них уже хорошо известные идиомы; другие менее известные и даже неожиданные. Обсуждается наследование от лямбд с использованием pack expansion, три разных метода вызвать лямбду рекурсивно, ответ на вопрос «что произойдет, если мы присвоим немедленно вызываемое лямбда-выражение статическому объекту» и многое другое.",
+   "speakers": [
+    {
+     "name": "Тимур Думлер",
+     "company": "JetBrains",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Платонов",
+     "company": "gapfruit",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/ee6bf8eb-4fc8-44d1-8117-a4eec0892d46/talk.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000125-technical-interview-algorithmic-section/",
+   "path": "/archive/2022/talks/20000125-technical-interview-algorithmic-section/",
+   "title": "Техническое интервью: Алгоритмическая секция",
+   "type": "Собеседование",
+   "datetime": "2022-06-06T16:00:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Техническое интервью — сложная штука сама по себе, и не все представляют, как оно проходит. А когда интервью имеет узкую направленность, то тем более.\n\nЕгор Суворов проведет собеседование с Анатолием Томиловым, который условно будет работать с алгоритмической секцией. Цель — показать, как оно обычно проходит, какие знания и навыки нужны кандидату, а заодно разобрать ошибки, которые могут допустить обе стороны.",
+   "speakers": [
+    {
+     "name": "Егор Суворов",
+     "company": "НИУ ВШЭ — Санкт-Петербург",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Анатолий Томилов",
+     "company": "Yandex",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000021-inside-the-browser/",
+   "path": "/archive/2022/talks/20000021-inside-the-browser/",
+   "title": "Что происходит внутри браузера",
+   "type": "Доклад",
+   "datetime": "2022-06-06T17:00:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Практичный C++"
+   ],
+   "tags": [
+    "#browsers",
+    "#v8"
+   ],
+   "description": "В докладе описывается современный процесс отображения интернет-страниц в браузере. Алексей расскажет, что там скрывается под капотом и как JS, HTML и CSS-код преобразуется в C++. Как это все компонуется вместе, управляется, рисуется и отображается. Будет и погружение в V8, Blink, Render и View.\n\nВ процессе будет возможность написать свое расширение стандарта для HTML-кода.\n\nДоклад подойдет тем, кто хочет узнать, как в современном мире работает браузер.",
+   "speakers": [
+    {
+     "name": "Алексей Кузнецов",
+     "company": "VK",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Жиров",
+     "company": "VK",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/08a92a91-45dd-48f1-ab72-1befd8720281/blink-2.0.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008240-intermodule-analysis-of-c-projects/",
+   "path": "/archive/2022/talks/10008240-intermodule-analysis-of-c-projects/",
+   "title": "Межмодульный анализ C++ проектов",
+   "type": "Доклад",
+   "datetime": "2022-06-06T17:00:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Tooling"
+   ],
+   "tags": [
+    "#compilation",
+    "#compilers",
+    "#linkage",
+    "#linker",
+    "#lto",
+    "#optimizations",
+    "#static analysis",
+    "#staticcheck"
+   ],
+   "description": "Рассмотрим технологию межмодульного анализа C++ проектов. Поговорим о том, как эта технология влияет на качество предупреждений, выдаваемых компиляторами и анализаторами кода. Во время работы анализатор проверяет только один исходный файл, не имея информации о том, что находится в других файлах проекта. Межмодульный анализ позволяет дать информацию анализатору о полной структуре проекта, делая анализ более точным и качественным. Это очень схоже с задачей оптимизации на этапе компоновки (Link Time Optimization, LTO). Таким образом, анализатор может узнать поведение той или иной внешней функции из другого файла проекта и выдать срабатывание, к примеру, на разыменование нулевого указателя, переданного как аргумент внешней функции.\n\nДоклад будет интересен С++ программистам, которые хотят больше узнать о возможностях компилятора, посмотреть на технологии, которые используются в статическом анализе, и посмотреть интересные ошибки, найденные в известных проектах с помощью этих технологий.",
+   "speakers": [
+    {
+     "name": "Олег Лысый",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Иван Афанасьев",
+     "company": "Unipro",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/ab40b9a5-6c6c-4c0f-8e25-4dd918d1b85f/mezhmodulsnyi-analiz-c-cpprussia2.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008003-understanding-c-coroutines-by-example-part-2-generators/",
+   "path": "/archive/2022/talks/10008003-understanding-c-coroutines-by-example-part-2-generators/",
+   "title": "Учимся готовить C++ корутины на практике, часть 2: генераторы",
+   "type": "Доклад",
+   "datetime": "2022-06-06T17:00:00.000Z",
+   "date_text": "Дата: 06.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Возможности новых стандартов"
+   ],
+   "tags": [
+    "#c++20",
+    "#coroutines",
+    "#generators"
+   ],
+   "description": "Корутины — мощный инструмент, добавленный в C++20. В стандартной библиотеке нет готовых удобных пользователю средств, которые можно было бы сразу начать использовать, но в то же время уже есть несколько библиотек, реализующих такие примитивы.\n\nТакже теперь есть лучшие практики в части использования корутин в C++, которые появились во время их изучения и о которых следует знать разработчикам.\n\nВ этот раз доклад посвящен части корутин, отвечающей за генераторы.\n\nБудет рассказ о том, как работают корутины, о ключевом слове co_yield и о том, как концептуально работают простые и асинхронные генераторы.",
+   "speakers": [
+    {
+     "name": "Павел Новиков",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Карина Дорожкина",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/8f85f2f5-7a44-44fb-a4a3-2d400c2f662d/understanding-c-coroutines-by-example-2-generators.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000130-opening/",
+   "path": "/archive/2022/talks/20000130-opening/",
+   "title": "Открытие",
+   "type": "Обсуждение",
+   "datetime": "2022-06-07T13:50:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Говорим о расписании, сессиях и активностях. Подключайтесь, чтобы узнать, что вас будет ждать в эфире в ближайшее время!",
+   "speakers": [
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Александр Воронков",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000054-declarative-metaprogramming-processing-lists-at-compilation-time/",
+   "path": "/archive/2022/talks/20000054-declarative-metaprogramming-processing-lists-at-compilation-time/",
+   "title": "Декларативное метапрограммирование: обработка списков на этапе компиляции",
+   "type": "Доклад",
+   "datetime": "2022-06-07T14:00:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Метапрограммирование"
+   ],
+   "tags": [
+    "#compile time",
+    "#metaprogramming"
+   ],
+   "description": "Механизм шаблонов в языке C++ позволяет построить библиотеку достаточно сложных алгоритмов обработки списков, включающих поэлементное преобразование, фильтрацию, поиск и сортировку. Для реализации таких алгоритмов подходит декларативный стиль. На примере обработки списков демонстрируется метод декларативного метапрограммирования.",
+   "speakers": [
+    {
+     "name": "Вадим Винник",
+     "company": "N-able Technology",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Аяз Салихов",
+     "company": "Project Jupyter",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/82225779-e251-4fbf-a40d-74f6516c4410/22-06-cppru-vinnik-compile-time-lists.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008774-nobody-can-program-correctly-lessons-from-20-years-of-debugging-c-code/",
+   "path": "/archive/2022/talks/10008774-nobody-can-program-correctly-lessons-from-20-years-of-debugging-c-code/",
+   "title": "Nobody Can Program Correctly: Lessons from 20 Years of Debugging C++ Code",
+   "type": "Доклад",
+   "datetime": "2022-06-07T14:00:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Tooling"
+   ],
+   "tags": [
+    "#best practices",
+    "#bugs",
+    "#debugging"
+   ],
+   "description": "We like to write code, but—despite our best efforts—we make mistakes. Our program will contain bugs. Sometimes, we don’t write what we mean to write, sometimes we don’t understand an aspect of our programming language, and at other times we lack—or fail to consider—some critical information about our program’s system environment. As a result, our program will not behave correctly. What do we do now?\n\nIn this talk, the speaker would like to take you through the entire debugging process, starting with a program that crashes. What do we do next? Which questions do we have to ask? What information do we need? What can we do to find the cause of the crash? Which tools can help us in this quest? And last but not least, what can we do to make sure this bug never happens again?\n\nThanks to real-world examples that we have encountered (and debugged) at think-cell over the years, you will learn how to reproduce, locate, understand, and fix even the most difficult bugs.",
+   "speakers": [
+    {
+     "name": "Sebastian Theophil",
+     "company": "think-cell",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Антон Квятковский",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/83d698c5-bb13-427f-b279-ccc914826f78/debugging.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000186-how-not-to-write-a-compiler-frontend/",
+   "path": "/archive/2022/talks/20000186-how-not-to-write-a-compiler-frontend/",
+   "title": "Как не надо писать фронтенд компилятора",
+   "type": "BOF-сессия от партнера",
+   "datetime": "2022-06-07T14:15:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#partner",
+    "#smoking_room"
+   ],
+   "description": "Все знают про Clang и что на нем приятно писать свой тулинг. Но где же был Clang 15 лет назад? На заре PVS-Studio приходилось выкручиваться. В итоге архитектура вышла неоднозначной. Разработчики расскажут вам, как не стоит писать фронтенд и как теперь бороться с последствиями.",
+   "speakers": [
+    {
+     "name": "Сергей Ларин",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Юрий Минаев",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Филипп Хандельянц",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "RECАктивность не записывалась",
+   "lang": "RU",
+   "site_has_recording": false
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000223-talk-about-autopilots/",
+   "path": "/archive/2022/talks/20000223-talk-about-autopilots/",
+   "title": "Разговор об автопилотах",
+   "type": "Обсуждение",
+   "datetime": "2022-06-07T14:45:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Разговор в главной студии об особенностях разработки автопилотов.",
+   "speakers": [
+    {
+     "name": "Карина Дорожкина",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Иван Макаров",
+     "company": "Catalyst Aerospace Technologies",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Панченко",
+     "company": "Huawei",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Дмитрий Полищук",
+     "company": "Wildberries",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Александр Воронков",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008051-core-libraries-thoughts-and-samples/",
+   "path": "/archive/2022/talks/10008051-core-libraries-thoughts-and-samples/",
+   "title": "(Core) библиотеки: идеи и примеры",
+   "type": "Доклад",
+   "datetime": "2022-06-07T15:30:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Software Design"
+   ],
+   "tags": [
+    "#api",
+    "#design",
+    "#libraries"
+   ],
+   "description": "Мы рассмотрим дизайн ришения для Core библиотек на примерах из Google и Facebook.",
+   "speakers": [
+    {
+     "name": "Александр Еналдиев",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Козлов",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/cc62b713-6907-46ae-bc87-8e7aaa23b93c/core-biblioteki20.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008765-reflection-ts-the-future-of-reflection-in-c/",
+   "path": "/archive/2022/talks/10008765-reflection-ts-the-future-of-reflection-in-c/",
+   "title": "Reflection TS: будущее рефлексии в C++",
+   "type": "Доклад",
+   "datetime": "2022-06-07T15:30:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Возможности новых стандартов"
+   ],
+   "tags": [
+    "#reflection",
+    "#standarts"
+   ],
+   "description": "Нельзя сказать, что в C++ рефлексии совсем нет: можно узнать, существуют ли между классами отношения наследования, является ли некий тип перечислением, и даже возможно получить список типов аргументов функции, но, конечно, до Python/C# далеко. С появлением Reflection TS дистанция наконец-то начала уменьшаться. В докладе подробно рассматриваются изменения, которые привносит эта спецификация, и обсуждаются новые возможности и ограничения. Также будет возможность опробовать новинку в деле и обсудить, чего по-прежнему не хватает.",
+   "speakers": [
+    {
+     "name": "Александр Ганюхин",
+     "company": "Orion Innovation",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Павел Косов",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/8279afe6-1387-43cb-aa7d-39869266b260/reflectionts.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008585-go-and-the-world-of-system-programming/",
+   "path": "/archive/2022/talks/10008585-go-and-the-world-of-system-programming/",
+   "title": "Go и мир системного программирования",
+   "type": "Доклад",
+   "datetime": "2022-06-07T15:30:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Системное программирование"
+   ],
+   "tags": [],
+   "description": "Часто Go, наряду с C, C++, Rust и Zig, называют «системным ЯП». В докладе обсудим, насколько это правда, и что вообще подразумевается под термином «системный ЯП». Будет возможность написать пару несложных приложений и библиотек, которые обычно пишут на «системных ЯП», и посмотреть, какую цену за это придется заплатить.",
+   "speakers": [
+    {
+     "name": "Александр Бычук",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/be15b719-00b2-41c6-b61a-dc1aa65d939e/go-i-mir-sistemnogo-programmirovaniya.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000124-technical-interview-system-design/",
+   "path": "/archive/2022/talks/20000124-technical-interview-system-design/",
+   "title": "Техническое интервью: Архитектурная секция",
+   "type": "Собеседование",
+   "datetime": "2022-06-07T16:00:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Техническое интервью — сложная штука сама по себе, и не все представляют, как оно проходит. А когда интервью имеет узкую направленность, то тем более.\n\nАрхитектурное собеседование — одно из самых сложных, как для кандидата, так и для интервьюера. В рамках эфира из главной студии одно из таких собеседований проведет Александр Поломодов. Он будет рассматривать кандидата на позицию C++ разработчика по направлению работы с архитектурой.\n\nПосмотрим, как обычно проходит интервью, какие знания и навыки нужны кандидату, и заодно разберем ошибки, которые могут допустить обе стороны.",
+   "speakers": [
+    {
+     "name": "Александр Поломодов",
+     "company": "Тинькофф",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Владимир Иванов",
+     "company": "2GIS",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Воронков",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008808-ecosystem-around-the-os-what-tools-does-the-developer-need/",
+   "path": "/archive/2022/talks/10008808-ecosystem-around-the-os-what-tools-does-the-developer-need/",
+   "title": "Экосистема вокруг ОС: какие инструменты нужны разработчику?",
+   "type": "Доклад",
+   "datetime": "2022-06-07T17:00:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Tooling"
+   ],
+   "tags": [
+    "#android",
+    "#android sdk",
+    "#buildtools",
+    "#embedded",
+    "#fuchsiasdk",
+    "#kos",
+    "#mobile",
+    "#sdk",
+    "#tizensdk",
+    "#tools"
+   ],
+   "description": "Операционная система здорового человека должна не просто исполнять запросы программ, их загрузку, выполнение и прочее — она должна еще и предоставлять экосистему для разработчиков, упрощающую разработку ПО под неё.\n\nВ докладе будет дан обзор нескольких экосистем вокруг ОС (Android NDK, Fuchsia IDK, Tizen SDK и прочие), на примере которых спикер сформирует представление об идеальной экосистеме С++ разработчика. Также речь пойдет о новинках в KasperskyOS SDK и о том, как там стараются упростить жизнь разработчику.",
+   "speakers": [
+    {
+     "name": "Арсений Сапелкин",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Руслан Морозов",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/1ce67114-7973-4f2d-a63d-1c496d1ceb5d/arseny-sapelkin-ppt-cpp-2022.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000022-raw-safe-pointers-in-chromium-miracleptr/",
+   "path": "/archive/2022/talks/20000022-raw-safe-pointers-in-chromium-miracleptr/",
+   "title": "Сырые безопасные указатели в Chromium. MiraclePtr",
+   "type": "Доклад",
+   "datetime": "2022-06-07T17:00:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Самая большая проблема безопасности в браузерах на основе Chromium — это ошибки, связанные с использованием объектов после их освобождения/уничтожения. Некоторые из данных багов удается эксплуатировать. Для решения этой проблемы в настоящее время активно внедряется и используется MiraclePtr aka raw_ptr aka BackupRefPtr.",
+   "speakers": [
+    {
+     "name": "Александр Жиров",
+     "company": "VK",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Кузнецов",
+     "company": "VK",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/a92c469c-22ce-4801-950d-0866040b899c/miracleptr.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008788-practices-for-performance-optimization-with-clickhouse-as-an-example/",
+   "path": "/archive/2022/talks/10008788-practices-for-performance-optimization-with-clickhouse-as-an-example/",
+   "title": "Практики оптимизации производительности на примере ClickHouse",
+   "type": "Доклад",
+   "datetime": "2022-06-07T17:00:00.000Z",
+   "date_text": "Дата: 07.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Производительность"
+   ],
+   "tags": [
+    "#инфраструктура",
+    "#не тормозит!",
+    "#оптимизация производительности",
+    "#перформанс-тесты"
+   ],
+   "description": "ClickHouse — база данных, которая не тормозит. Вопрос оптимизации производительности — самый главный.\n\nМаксим расскажет, как оптимизируют производительность в ClickHouse: перформанс-тесты и практики. Расскажет про инфраструктуру, которая используется для анализа производительности запросов и нахождения мест, которые следует оптимизировать. Обсуждается выбор структуры данных, библиотек, написание специализаций.\n\nЕщё в докладе описаны нестандартные трюки — как на ровном месте можно ускорить неускоряемые вещи.",
+   "speakers": [
+    {
+     "name": "Максим Кита",
+     "company": "ClickHouse",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Миловидов",
+     "company": "ClickHouse",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/c9c80855-9904-454b-853c-0de321b71c15/clickhouse-performance-optimization-practices-1-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000131-opening/",
+   "path": "/archive/2022/talks/20000131-opening/",
+   "title": "Открытие",
+   "type": "Обсуждение",
+   "datetime": "2022-06-08T13:50:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Говорим о расписании, сессиях и активностях. Подключайтесь, чтобы узнать, что вас будет ждать в эфире в ближайшее время!",
+   "speakers": [
+    {
+     "name": "Александр Воронков",
+     "company": "",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008800-secure-by-design-in-c/",
+   "path": "/archive/2022/talks/10008800-secure-by-design-in-c/",
+   "title": "Безопасный дизайн на С++",
+   "type": "Доклад",
+   "datetime": "2022-06-08T14:00:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Security"
+   ],
+   "tags": [
+    "#designpatterns"
+   ],
+   "description": "В докладе делается обзор подхода «secure by design», при котором безопасность (security/safety) достигается путем изначально правильного проектирования, а не за счет устранения уязвимостей по факту их выявления. Будут рассмотрены паттерны безопасного дизайна и примеры их использования на С++.",
+   "speakers": [
+    {
+     "name": "Сергей Талантов",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Кузнецов",
+     "company": "VK",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/1a952ec6-36f9-4239-b4bd-be4e80fd696e/secure-by-design-cpp-russia-2022-v2.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000004-gpgpu-decompiler-talk/",
+   "path": "/archive/2022/talks/20000004-gpgpu-decompiler-talk/",
+   "title": "Доклад про декомпилятор GPGPU",
+   "type": "Доклад",
+   "datetime": "2022-06-08T14:00:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Производительность"
+   ],
+   "tags": [
+    "#gpu",
+    "#performance",
+    "#reverseengineering"
+   ],
+   "description": "Продолжение доклада «Программируем видеокарты: введение в основные виды GPGPU-оптимизаций».\n\nМихаил и Кристина расскажут, что можно делать после того, как разработчик применил все классические оптимизации, про которые рассказывают на курсах по GPGPU. А ещё в докладе рассказывается про несколько алгоритмов, применяемых в декомпиляторах, и их адаптации для архитектуры видеокарт.\n\nДоклад будет интересен тем, кто любит копаться в ассемблере или интересуется GPGPU.",
+   "speakers": [
+    {
+     "name": "Михаил Лукин",
+     "company": "Судо",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Кристина Михайленко",
+     "company": "Судо",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Сергей Рыкованов",
+     "company": "GPU Audio",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/bfd1bd40-8472-4b99-bcad-4d118039edfc/doklad-pro-dekompilyatory-mk2.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008275-a-practical-approach-to-error-handling/",
+   "path": "/archive/2022/talks/10008275-a-practical-approach-to-error-handling/",
+   "title": "A Practical Approach to Error Handling",
+   "type": "Доклад",
+   "datetime": "2022-06-08T14:00:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Практичный C++"
+   ],
+   "tags": [
+    "#error_handling"
+   ],
+   "description": "Every program may encounter errors, some originating from internal bugs in the program, others coming from the environment the program is operating in. Ignoring all errors will make the program utterly unreliable, while treating every conceivable one introduces lots of extra complexity with little benefit. At think-cell, we have been using and refining our own principled approach to error handling, which we have not seen elsewhere. This talk describes our method, so that in your next project you can write more reliable software with less effort.",
+   "speakers": [
+    {
+     "name": "Arno Schödl",
+     "company": "think-cell Software",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Ашот Варданян",
+     "company": "UNUM",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000197-talking-about-c-in-mobile-development/",
+   "path": "/archive/2022/talks/20000197-talking-about-c-in-mobile-development/",
+   "title": "Разговор о C++ в мобильной разработке",
+   "type": "Обсуждение",
+   "datetime": "2022-06-08T14:45:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#c++",
+    "#mobile"
+   ],
+   "description": "На C++ пишут в очень разных сферах, с разными требованиями, особенностями, сложностями. И если вы не причастны к мобильной разработке, то можете иметь довольно смутное представление о том, чем работа разработчиков там отличается от вашей. Может быть, стоит бросить всё и перейти туда? Или наоборот, это совершенно не ваше, да и вообще «плюсам» в этой сфере осталось недолго?\n\nРазобраться в этом помогут опытные люди. Поэтому на конференции поговорим об особенностях этой сферы с теми, кто провёл в ней не один год: с Владимиром Ивановым и Русланом Морозовым.",
+   "speakers": [
+    {
+     "name": "Владимир Иванов",
+     "company": "2GIS",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Руслан Морозов",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008126-naked-rust/",
+   "path": "/archive/2022/talks/10008126-naked-rust/",
+   "title": "Голый Rust",
+   "type": "Доклад",
+   "datetime": "2022-06-08T15:30:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Системное программирование"
+   ],
+   "tags": [
+    "#low level",
+    "#rust"
+   ],
+   "description": "Роман покажет внутреннее устройство std/core языка Rust, примитивы и подходы, которые можно применить для низкоуровневого программирования (модуля ядра Linux, под микроконтроллеры). Бонусом будет объяснение принципов работы безопасной многопоточности.",
+   "speakers": [
+    {
+     "name": "Роман Проскуряков",
+     "company": "Parity Technologies",
+     "role": "Спикеры"
+    },
+    {
+     "name": "hirrolot",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/0cff016a-e49c-44ff-a1ef-5f4f5cb932d0/golyi-rust.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008798-decorating-the-hammer-how-to-automate-problem-parsing-in-the-debugger/",
+   "path": "/archive/2022/talks/10008798-decorating-the-hammer-how-to-automate-problem-parsing-in-the-debugger/",
+   "title": "Украшаем молоток: как автоматизировать разбор проблем в дебаггере",
+   "type": "Доклад",
+   "datetime": "2022-06-08T15:30:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Tooling"
+   ],
+   "tags": [
+    "#gdb",
+    "#linux",
+    "#Security",
+    "#windbg",
+    "#windows"
+   ],
+   "description": "Спикер покажет подходы к автоматизации разбора проблем и проведет лайвкодинг-демонстрацию нескольких скриптов в отладчике.\n\nПоиск исключений, произошедших в потоке ранее (Win). Вывод стеков 32-битного приложения для 64-битного kernel-mode дампа (Win). Поиск потребителей большого количества памяти:\n\nЧто делать, если упали в boost::coroutine (GDB). Будут рассмотрены жизненные примеры, взятые из реальных продов, которые отвечают текущим запросам индустрии разработки. Распределение демонстрируемых кейсов между Windows и Linux ~ 50/50.",
+   "speakers": [
+    {
+     "name": "Сергей Козлов",
+     "company": "Лаборатория Касперского",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Еремкин",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/3191c8f1-129c-4bb6-ba83-80a5c436576b/presentation.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008132-why-lean-ode-is-not-the-norm/",
+   "path": "/archive/2022/talks/10008132-why-lean-ode-is-not-the-norm/",
+   "title": "Why Сlean Сode is not the Norm?",
+   "type": "Доклад",
+   "datetime": "2022-06-08T15:30:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Software Design"
+   ],
+   "tags": [
+    "#architecture",
+    "#cleancode",
+    "#communication",
+    "#lifestyle"
+   ],
+   "description": "Why is clean code still the exception and not the norm? An intriguing question I read recently. Most of the answers are so human, but also so wrong. It's them! The project managers, the junior developers...\n\nProject managers care only about delivering more and more features, while they don't even understand what technical debt is, not to mention clean code. At the same time, the number of new developers doubles every five years, they don't learn how to code in a clean way, and obviously, there cannot be enough senior developers to mentor them.\n\nThese answers are so human but so wrong. Blaming others is never the answer. They lack any responsibility. We have to find a way to warn the stakeholders around us that if they continue like that, they'd shoot themselves in the leg. Even as an individual contributor, we have to raise awareness. Sometimes we have to say no, or even sometimes we'll have to step aside and look for another project. After all, if management doesn't trust you to do your job, why would they keep you?\n\nClean Code is hard. It requires serious effort in the beginning and discipline. At the moment, it's easier to be lazy. You need a framework, you have to push yourself and others to be better, to improve all the time. We have to drive these changes, we have to step up.\n\nWhat we have to keep in mind is that the responsible party is always us. Never them. We have to raise our voices, we have to explain and educate. And just in case, we have to step aside. That's the only way towards more maintainable and reliable code bases. You might think it's an exaggeration today, but tomorrow you might understand that it can be a matter of life and death, not just professional pride!",
+   "speakers": [
+    {
+     "name": "Sandor Dargo",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Денис Панин",
+     "company": "NVIDIA",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/d930b74e-8d6e-4ba6-a667-cb1474e7b5b5/why-clean-code-is-not-the-norm-cpprussia2022.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000123-summing-up-online-part-of-the-conference/",
+   "path": "/archive/2022/talks/20000123-summing-up-online-part-of-the-conference/",
+   "title": "Подведение итогов online-части конференции",
+   "type": "Обсуждение",
+   "datetime": "2022-06-08T16:30:00.000Z",
+   "date_text": "Дата: 08.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Подводим итоги, вспоминаем яркие моменты и рассказываем о дальнейших планах. Заходите на трансляцию, чтобы ничего не пропустить!",
+   "speakers": [
+    {
+     "name": "Александр Воронков",
+     "company": "",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Екатерина Абросимова",
+     "company": "JUG Ru Group",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000160-c-russia-2022-hydra-2022-in-person-opening/",
+   "path": "/archive/2022/talks/20000160-c-russia-2022-hydra-2022-in-person-opening/",
+   "title": "Открытие офлайн-части конференций C++ Russia 2022 и Hydra 2022",
+   "type": "Обсуждение",
+   "datetime": "2022-06-26T07:10:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Говорим о расписании, сессиях и делимся информацией. Приходите в зал или подключайтесь онлайн, чтобы узнать, что вас будет ждать в ближайшее время!",
+   "speakers": [
+    {
+     "name": "Алексей Федоров",
+     "company": "JUG Ru Group",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000049-monolith-vs-microservices-and-how-to-work-effectively-with-the-latter-in-c/",
+   "path": "/archive/2022/talks/20000049-monolith-vs-microservices-and-how-to-work-effectively-with-the-latter-in-c/",
+   "title": "Монолит vs Микросервисы, и Как эффективно работать с последними в C++",
+   "type": "Доклад",
+   "datetime": "2022-06-26T07:30:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Практичный C++"
+   ],
+   "tags": [
+    "#microservices",
+    "#userver",
+    "#yaml"
+   ],
+   "description": "Давным-давно, лет 5 назад, в Такси была монолитная архитектура. И жили с этим нормально... пока монолит не стал огромных размеров, и не начались проблемы.\n\nКак эти проблемы преодолевали, к чему пришли, для чего нужен собственный фреймворк userver, а также о его устройстве — расскажет Антон в своем докладе.",
+   "speakers": [
+    {
+     "name": "Антон Полухин",
+     "company": "Яндекс Go",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/80799f29-239d-4803-b57b-dc85078c8de4/from-monolith.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000154-distributed-transactions-implementation-trade-offs/",
+   "path": "/archive/2022/talks/20000154-distributed-transactions-implementation-trade-offs/",
+   "title": "Distributed transactions implementation trade-offs",
+   "type": "Доклад",
+   "datetime": "2022-06-26T07:30:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#consistency",
+    "#hydra_part",
+    "#timeoracles",
+    "#transactions"
+   ],
+   "description": "This is educational first speech. Let's see why ACID transaction properties are important and how they are implemented in distributed databases with sharding and replication. What about geo-distributed databases? Is it possible to achieve fault tolerance (high availability) and support strong consistency in such databases. What are trade offs for performance. discuss famous CAP theorem and what it means for data indexing and DB transactions.",
+   "speakers": [
+    {
+     "name": "Артем Алиев",
+     "company": "SPBU",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Иван Пономарёв",
+     "company": "Synthesized / МФТИ",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000267-interview-with-vadim-tsesko/",
+   "path": "/archive/2022/talks/20000267-interview-with-vadim-tsesko/",
+   "title": "Интервью с Вадимом Цесько",
+   "type": "Интервью",
+   "datetime": "2022-06-26T08:15:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#hydra_part"
+   ],
+   "description": "Эфир из главной студии площадки C++ Russia и Hydra.",
+   "speakers": [
+    {
+     "name": "Вадим Цесько",
+     "company": "Одноклассники",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Федоров",
+     "company": "JUG Ru Group",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Дмитрий Иванов",
+     "company": "",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000046-memory-as-a-concept-in-heterogeneous-systems/",
+   "path": "/archive/2022/talks/20000046-memory-as-a-concept-in-heterogeneous-systems/",
+   "title": "Память как концепция в гетерогенных системах",
+   "type": "Доклад",
+   "datetime": "2022-06-26T09:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Производительность"
+   ],
+   "tags": [
+    "#gpgpu",
+    "#иерархия_памяти",
+    "#кеш",
+    "#приватная_память"
+   ],
+   "description": "Память это то, что программисты на C++ хорошо знают и полагают, что имеют над ней контроль. Но много ли известно о памяти на GPU?\n\nВнезапно многие привычные концепции из мира C++ ломаются, а создание single-source слоев абстракции (таких как SYCL) требует введения большого количества странных для CPU понятий и терминов. И все это влияет на производительность. В докладе Константин рассмотрит память, как ее понимают в C++ и как ее понимают для графики, и покажет много примеров на SYCL.",
+   "speakers": [
+    {
+     "name": "Константин Владимиров",
+     "company": "Syntacore",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Юлия Головчанская",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000155-parallel-asynchronous-replication-between-ydb-database-instances/",
+   "path": "/archive/2022/talks/20000155-parallel-asynchronous-replication-between-ydb-database-instances/",
+   "title": "Parallel Asynchronous Replication between YDB Database Instances",
+   "type": "Доклад",
+   "datetime": "2022-06-26T09:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#change-data-capture",
+    "#databases",
+    "#distributed",
+    "#hydra_part",
+    "#open source",
+    "#replication"
+   ],
+   "description": "Asynchronous replication is a well-known technique to provide an independent replica of a database for different purposes including disaster recovery, geo-replication or scaling read workload. Traditionally, a log of changes from source replica is treated as an input for target replica database. If source and target replicas are distributed databases that handle high workload, putting all updates to a single log of changes could be nearly impossible. For instance, YDB is a Distributed SQL Database that is built out of reliable components called tablets, each tablet has its own recovery log, and user update may modify data in different tablets in one transaction. Multi tablet transactions provide ACID guarantees via an internal mechanism of distributed transaction execution.\n\nSo, there is no single log of changes that could be transferred to the target database. In this talk we present an approach to asynchronous replication in YDB that provides the following characteristics:",
+   "speakers": [
+    {
+     "name": "Андрей Фомичев",
+     "company": "Яндекс",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Ильназ Низаметдинов",
+     "company": "Яндекс",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Ivan Prisyazhniy",
+     "company": "Workato",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000349-is-there-life-without-rtti-or-how-to-write-your-own-dynamic-cast/",
+   "path": "/archive/2022/talks/20000349-is-there-life-without-rtti-or-how-to-write-your-own-dynamic-cast/",
+   "title": "Есть ли жизнь без RTTI, или Пишем свой dynamic_cast",
+   "type": "Доклад от партнера",
+   "datetime": "2022-06-26T09:30:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#partner",
+    "#techtalk"
+   ],
+   "description": "C++ разработчики не любят платить за то, что не используют. Но есть нюанс — RTTI. Стоит написать в коде dynamic_cast, и вам приходится платить за информацию о типах на рантайме. Рассмотрим, как можно уменьшить накладные расходы, реализовав свой dynamic_cast без RTTI.",
+   "speakers": [
+    {
+     "name": "Владислав Столяров",
+     "company": "PVS-Studio",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000183-interview-with-anton-polukhin/",
+   "path": "/archive/2022/talks/20000183-interview-with-anton-polukhin/",
+   "title": "Интервью с Антоном Полухиным",
+   "type": "Интервью",
+   "datetime": "2022-06-26T10:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Эфир из главной студии площадки C++ Russia и Hydra.",
+   "speakers": [
+    {
+     "name": "Антон Полухин",
+     "company": "Яндекс Go",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000044-file-system-and-network-stacks-in-userland-why-we-must-use-them-in-2022/",
+   "path": "/archive/2022/talks/20000044-file-system-and-network-stacks-in-userland-why-we-must-use-them-in-2022/",
+   "title": "Файловый и сетевой стек в Userland: почему их нужно использовать в 2022 году",
+   "type": "Доклад",
+   "datetime": "2022-06-26T11:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Производительность"
+   ],
+   "tags": [
+    "#linux",
+    "#software_stack",
+    "#userland"
+   ],
+   "description": "IO-перформанс становится все популярнее, и вот почему:\n\nСтеки которые были «ну, ок» в прошлом — теперь не ок. Невозможно увеличивать мощность железа и в то же время заниматься переключением контекста и прочим. И то, что раньше было «одним из вариантов», сейчас то, что нужно для приложений с высокой производительностью.",
+   "speakers": [
+    {
+     "name": "Константин Ушаков",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Тимур Сафин",
+     "company": "Tarantool Core Team",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/28103a0d-5e82-4890-8269-5922772ac3bc/fai-lovyi-i-setevoi-steki-v-userland.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000157-what-about-binary-search-trees/",
+   "path": "/archive/2022/talks/20000157-what-about-binary-search-trees/",
+   "title": "What about Binary Search Trees?",
+   "type": "Доклад",
+   "datetime": "2022-06-26T11:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#data-structures",
+    "#hydra_part",
+    "#theory"
+   ],
+   "description": "In this talk, we cover on how to design concurrent Binary Search Trees starting from the simplest ones. Hopefully, after this talk the attendee will understand the standard tricks necessary for the implementation of Binary Search Trees. These tricks are important and can help to implement other more complex data structures.",
+   "speakers": [
+    {
+     "name": "Виталий Аксенов",
+     "company": "Университет ИТМО",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Федоров",
+     "company": "JUG Ru Group",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000138-using-machine-learning-to-improve-inlining-in-llvm/",
+   "path": "/archive/2022/talks/20000138-using-machine-learning-to-improve-inlining-in-llvm/",
+   "title": "Использование машинного обучения для улучшения инлайнинга в LLVM",
+   "type": "Доклад",
+   "datetime": "2022-06-26T11:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Встраивание функций (инлайнинг) — это оптимизация, которая основана на эвристиках, использующихся для принятия итогового решения о встраивании функции. Эти эвристики призваны сделать эффективное решение в общем случае, но, как следствие, могут привести к далеким от эффективности решениям в отличающихся от общих случаев. Для решения этой проблемы в LLVM была добавлена поддержка использования модели машинного обучения, которая на основе анализа компилируемого кода отвечает на вопрос, нужно ли встраивать функцию в рассматриваемое место вызова.\n\nВ докладе разберем, как устроен этот механизм определения необходимости встраивания функций с использованием машинного обучения, как он может улучшить вашу программу и какие ограничения имеет.",
+   "speakers": [
+    {
+     "name": "Павел Косов",
+     "company": "",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/5ec674fa-e912-44f5-b3d8-fa144c489187/mlinline-june2022.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000173-c-compiler-and-optimizations-for-open-risc-v-instruction-set-architecture/",
+   "path": "/archive/2022/talks/20000173-c-compiler-and-optimizations-for-open-risc-v-instruction-set-architecture/",
+   "title": "C++ компиляторы и оптимизация программ для открытой и свободной процессорной архитектуры RISC-V",
+   "type": "Доклад",
+   "datetime": "2022-06-26T11:30:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Tooling"
+   ],
+   "tags": [],
+   "description": "Сергей расскажет о С/C++ компиляторе и оптимизации приложений для открытой и свободной процессорной архитектуры RISC-V — новом стандарте, меняющем мир микропроцессоров. Вы узнаете об истории развития архитектуры, современном состоянии и планах развития в международном сообществе RISC-V, поддержке архитектуры в инструментах разработки, оптимизациях и трансформациях кода на уровне исходного кода и компилятора, подсказках позволяющих улучшить производительность и использовании расширений системы команд.",
+   "speakers": [
+    {
+     "name": "Сергей Якушкин",
+     "company": "Syntacore",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/0da0d67a-b102-4bfe-a22d-0047229b175a/cppru2022-yakushkin.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000177-interview-with-konstantin-vladimirov/",
+   "path": "/archive/2022/talks/20000177-interview-with-konstantin-vladimirov/",
+   "title": "Интервью с Константином Владимировым",
+   "type": "Интервью",
+   "datetime": "2022-06-26T11:45:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Эфир из главной студии площадки C++ Russia и Hydra.",
+   "speakers": [
+    {
+     "name": "Константин Владимиров",
+     "company": "Syntacore",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/10008794-how-to-make-your-life-easier-when-developing-a-client-application-in-modern-c-an-example-of-vk-calls/",
+   "path": "/archive/2022/talks/10008794-how-to-make-your-life-easier-when-developing-a-client-application-in-modern-c-an-example-of-vk-calls/",
+   "title": "Как упростить себе жизнь при разработке клиентского приложения на современном С++: пример VK Звонков",
+   "type": "Доклад",
+   "datetime": "2022-06-26T12:30:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Практичный C++"
+   ],
+   "tags": [
+    "#abseil",
+    "#asio",
+    "#boost",
+    "#conan",
+    "#practical_approach",
+    "#qt",
+    "#vk",
+    "#webrtc"
+   ],
+   "description": "Десктопное приложение VK Звонки — это специализированное приложение для видеозвонков между пользователями социальной сети ВКонтакте и групповых звонков, в которых может принять участие каждый.Его разработка была настоящим челленджем. Команда поставила перед собой сразу несколько целей: предоставить нативные сборки под Windows, macOS и Linux, добиться максимальной производительности и качества и снять при этом ограничение на число участников в звонке. А еще сделать все это в максимально сжатые сроки. Для этого пришлось заранее продумать, как срезать некоторые острые углы, неизбежно возникающие при разработке на C++.\n\nПавел расскажет:\n\n\n\n",
+   "speakers": [
+    {
+     "name": "Павел Мацула",
+     "company": "VK",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Жиров",
+     "company": "VK",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/b614a1a3-06c7-4d1a-8fdc-a4aba59a9533/macula-p.-kak-uprostits-sebe-zhizns-na-primere-vk-zvonkov.-cpp-russia-2022.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "EN",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000156-thread-pools-variety-of-algorithms-and-features/",
+   "path": "/archive/2022/talks/20000156-thread-pools-variety-of-algorithms-and-features/",
+   "title": "Thread pools: variety of algorithms and features",
+   "type": "Доклад",
+   "datetime": "2022-06-26T12:30:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#hydra_part",
+    "#scheduling"
+   ],
+   "description": "Working at a certain runtime, we often put on blinders and do not notice that we can change the world of the familiar: for example, that we can use a great variety of thread pooling algorithms.This talk will help you dive into the various algorithms that have been implemented in Java, .NET, and other runtimes:",
+   "speakers": [
+    {
+     "name": "Станислав Сидристый",
+     "company": "Speech Technology Center",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Дмитрий Иванов",
+     "company": "",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000303-type-sanitizer-a-way-to-detect-violations-of-strict-aliasing-rules-in-c/",
+   "path": "/archive/2022/talks/20000303-type-sanitizer-a-way-to-detect-violations-of-strict-aliasing-rules-in-c/",
+   "title": "Type Sanitizer: способ обнаружения нарушений правил strict aliasing в C++",
+   "type": "Доклад",
+   "datetime": "2022-06-26T13:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#llvm",
+    "#динамический_анализ",
+    "#компиляторы"
+   ],
+   "description": "Одними из наиболее неочевидных и трудноуловимых правил стандарта языка С++ являются правила strict aliasing, которые создают множество проблем (например, таких как «каламбур типов» (type punning)). Из-за этого многие приложения собираются с опцией -fno-strict-aliasing, которая запрещает компилятору полагаться на использование этих правил. В свою очередь, это ведет к снижению производительности программ, т. к. компиляторные оптимизации, полагающиеся на анализ типов, не могут в полной мере произвести оптимизацию кода. Вместо этого было бы полезно иметь способ обнаружения нарушений strict aliasing-правил, который бы позволил избежать использования опции -fno-strict-aliasing при сборке программы.В данном докладе обсуждается способ динамического анализа приложений, который позволит обнаружить нарушения strict aliasing-правил, не замеченных компилятором. Данный доклад нацелен по большей части на компиляторную аудиторию, т. к. затрагивает детали реализации внутренностей LLVM.",
+   "speakers": [
+    {
+     "name": "Роман Русяев",
+     "company": "",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000275-interview-with-andrey-fomichev/",
+   "path": "/archive/2022/talks/20000275-interview-with-andrey-fomichev/",
+   "title": "Интервью с Андреем Фомичевым",
+   "type": "Интервью",
+   "datetime": "2022-06-26T13:15:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#hydra_part"
+   ],
+   "description": "Эфир из главной студии площадки C++ Russia и Hydra.",
+   "speakers": [
+    {
+     "name": "Андрей Фомичев",
+     "company": "Yandex",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Виталий Аксенов",
+     "company": "Университет ИТМО",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Ivan Prisyazhniy",
+     "company": "Workato",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000042-what-a-c-developer-should-keep-in-mind-about-processor-architecture/",
+   "path": "/archive/2022/talks/20000042-what-a-c-developer-should-keep-in-mind-about-processor-architecture/",
+   "title": "Что следует помнить C++ разработчику об архитектуре процессора",
+   "type": "Доклад",
+   "datetime": "2022-06-26T14:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [
+    "Производительность"
+   ],
+   "tags": [
+    "#hardware",
+    "#ILP",
+    "#low level",
+    "#иерархия_памяти",
+    "#конвейер"
+   ],
+   "description": "При больших нагрузках повышение эффективности кода может оказаться куда лучшей инвестицией, чем закупка новых ресурсов. Заглянем в «подкапотное пространство» процессора. Увидим, для чего там кэш, конвейер, векторные инструкции, а также посмотрим, что там есть ещё. Разглядим отличия x86 и ARM. Обсудим, каким должен быть код, который способен выжать из процессора все соки, а не ждать сотни циклов пока загрузится вон тот байт.",
+   "speakers": [
+    {
+     "name": "Александр Коботов",
+     "company": "Huawei",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Александр Еналдиев",
+     "company": "Лаборатория Касперского",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/e4feb37c-c323-4191-8da8-4f65918c14cc/202206-archforcpp-v006.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000158-ok-s3/",
+   "path": "/archive/2022/talks/20000158-ok-s3/",
+   "title": "OK S3",
+   "type": "Доклад",
+   "datetime": "2022-06-26T14:00:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [
+    "#hydra_part"
+   ],
+   "description": "Odnoklassniki team has been developing and maintaining distributed fault-tolerant custom storages for many years. Our hot/cold blob storages provides efficient handling and processing of binary data (video, photo, music, etc.) approaching 1EB in size. Cassandra-based NewSQL supports our transactional workloads in numerous high-performance distributed clusters. Apart from custom homemade systems we have been using a fleet of deployed on-premises external products to store and deliver build and test artifacts, libraries, images, packages, logs, backups, etc. External Amazon S3 or on-premises S3 compatible storage service may fit the role of the common storage backend for all those products. S3 provides a high level object API and an evolved ecosystem of tools and SDKs for the most popular languages and platforms. In his talk Vadim will describe implementation of S3 compatible storage service based on battle-tested blob and NewSQL storages at Odnoklassniki. The talk will cover the architecture and data model, features and trade-offs, performance and optimization, some intricacies and surprises. The ideas and experience presented in the talk might be useful to designers and developers of distributed storage services, especially S3-compatible and/or Cassandra-based ones.",
+   "speakers": [
+    {
+     "name": "Вадим Цесько",
+     "company": "Одноклассники",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Алексей Федоров",
+     "company": "JUG Ru Group",
+     "role": "Приглашенные эксперты"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/ab4f582f-3576-466a-9da9-6deb6cb9d96d/ok-s3.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000172-overview-of-recent-research-in-the-field-of-selection-of-optimal-sequences-of-optimization-passes-us/",
+   "path": "/archive/2022/talks/20000172-overview-of-recent-research-in-the-field-of-selection-of-optimal-sequences-of-optimization-passes-us/",
+   "title": "Обзор последних исследований в области подбора оптимальных последовательностей оптимизационных проходов с помощью ML",
+   "type": "Доклад",
+   "datetime": "2022-06-26T14:20:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Сейчас последовательность оптимизационных проходов выбирается с помощью экспертной оценки разработчиков компилятора с использованием определенного набора бенчмарков. Это очень сложная задача и огромное пространство поиска, в решении которой может помочь ML.\n\nРоман и Мария рассмотрят подходы для решения этой проблемы. Сделают обзоры исследовательских работ и используемых инструментов и моделей, опишут их достоинства и недостатки. А также покажут, какие практические результаты достижимы с использованием машинного обучения для подбора оптимальной последовательности оптимизационных проходов.",
+   "speakers": [
+    {
+     "name": "Мария Дзюба",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Роман Карху",
+     "company": "",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [
+    {
+     "href": "https://squidex.jugru.team/api/assets/srm/fd39a867-b034-4a5c-b326-0e8ee326771b/ml-conf-fin-1-.pdf",
+     "text": "Презентация pdf"
+    }
+   ],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000331-roundtable-concurrency/",
+   "path": "/archive/2022/talks/20000331-roundtable-concurrency/",
+   "title": "Круглый стол. Concurrency",
+   "type": "Обсуждение",
+   "datetime": "2022-06-26T15:30:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Concurrency в теории. Concurrency на практике. Concurrency у нас на продакшене.\n\nОбсуждаем только реальные проблемы. Рассуждаем о грядущих инновациях.",
+   "speakers": [
+    {
+     "name": "Николай Марков",
+     "company": "Aligned Research Group",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Даниил Подольский",
+     "company": "",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Иван Пономарёв",
+     "company": "Synthesized / МФТИ",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Виталий Аксенов",
+     "company": "Университет ИТМО",
+     "role": "Спикеры"
+    },
+    {
+     "name": "Ivan Prisyazhniy",
+     "company": "Workato",
+     "role": "Спикеры"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  },
+  {
+   "url": "https://cppconf.ru/archive/2022/talks/20000161-c-russia-2022-hydra-2022-closing/",
+   "path": "/archive/2022/talks/20000161-c-russia-2022-hydra-2022-closing/",
+   "title": "Закрытие конференций C++ Russia 2022 и Hydra 2022",
+   "type": "Обсуждение",
+   "datetime": "2022-06-26T16:35:00.000Z",
+   "date_text": "Дата: 26.06 / Начало: 00:00 – Конец: 00:00",
+   "topics": [],
+   "tags": [],
+   "description": "Подводим итоги конференций C++ Russia и Hydra, вспоминаем яркие моменты и рассказываем о дальнейших планах. Заходите в зал или подключайтесь к трансляции, чтобы ничего не пропустить!",
+   "speakers": [
+    {
+     "name": "Алексей Федоров",
+     "company": "JUG Ru Group",
+     "role": "Ведущие"
+    },
+    {
+     "name": "Павел Филонов",
+     "company": "Независимый консультант",
+     "role": "Ведущие"
+    }
+   ],
+   "materials": [],
+   "video_state": "Авторизуйтесь для просмотра видеоВойти",
+   "lang": "RU",
+   "site_has_recording": true
+  }
+ ]
+}

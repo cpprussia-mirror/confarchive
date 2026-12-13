@@ -1,0 +1,17 @@
+{
+ "playlistId": "PLZN9ZGiWZoZqGpW06BGvOgson-ojSm1lT",
+ "title": "C++ Russia 2022: партнерские доклады",
+ "count": 2,
+ "items": [
+  {
+   "videoId": "gTnd_l75938",
+   "title": "Сергей Ларин (PVS-Studio) — Pattern matching для бедных, или Пишем свой `std::visit` для AST.",
+   "duration": "16:20"
+  },
+  {
+   "videoId": "tWj0ZdnBL2o",
+   "title": "Владислав Столяров (PVS-Studio) — Есть ли жизнь без RTTI, или Пишем свой dynamic_cast",
+   "duration": "12:59"
+  }
+ ]
+}

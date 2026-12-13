@@ -1,0 +1,147 @@
+{
+ "playlistId": "PLZN9ZGiWZoZp8_XKK1WMcAt2Dr9-QkfU6",
+ "title": "C++ Russia 2019 Piter: открытый плейлист",
+ "count": 28,
+ "items": [
+  {
+   "videoId": "Xtk_JXDqmxo",
+   "title": "Sean Parent — Better code: Relationships",
+   "duration": "1:07:28"
+  },
+  {
+   "videoId": "zzkpTbJiFPM",
+   "title": "Arno Schoedl — The C++ rvalue lifetime disaster",
+   "duration": "59:42"
+  },
+  {
+   "videoId": "FuRtboUjCag",
+   "title": "Кирилл Тихонов — Автоматизируй это",
+   "duration": "58:26"
+  },
+  {
+   "videoId": "ItemByR4PRg",
+   "title": "Роман Русяев — Исключения C++ через призму компиляторных оптимизаций",
+   "duration": "51:29"
+  },
+  {
+   "videoId": "LLCgPUYLkSE",
+   "title": "Guy Davidson — Teaching geometry to C++",
+   "duration": "58:53"
+  },
+  {
+   "videoId": "woqF70Gjhlc",
+   "title": "Денис Панин — Как мы начали использовать vcpkg",
+   "duration": "53:55"
+  },
+  {
+   "videoId": "Yv4nMocX78Q",
+   "title": "Карина Дорожкина — BareMetal C++",
+   "duration": "45:17"
+  },
+  {
+   "videoId": "r_ZASJFQGQI",
+   "title": "Hana Dusíková — A state of сompile time regular expressions",
+   "duration": "1:00:18"
+  },
+  {
+   "videoId": "LuMNzUaAuhI",
+   "title": "Adi Shavit — Generators, coroutines and other brain-unrolling sweetness",
+   "duration": "56:48"
+  },
+  {
+   "videoId": "oZwPQte3za8",
+   "title": "Александр Бычук — С++ Enterprise Edition — брокеры сообщений",
+   "duration": "52:10"
+  },
+  {
+   "videoId": "mkPTreWiglk",
+   "title": "Антон Полухин — C++ трюки из Такси",
+   "duration": "59:19"
+  },
+  {
+   "videoId": "e2-FRFEx8CA",
+   "title": "Juan Pedro Bolívar Puente — Squaring the circle: value oriented design in an object oriented system",
+   "duration": "1:00:39"
+  },
+  {
+   "videoId": "X-UWzqCMEtM",
+   "title": "Андрей Карпов — Преждевременная оптимизация — зло! Да здравствует преждевременная оптимизация!",
+   "duration": "54:33"
+  },
+  {
+   "videoId": "z7fPxjZKsBY",
+   "title": "Bryce Adelstein Lelbach — The C++20 synchronization library",
+   "duration": "1:07:17"
+  },
+  {
+   "videoId": "2XsLJ34hzuU",
+   "title": "Павел Новиков — Под капотом стандартной библиотеки C++",
+   "duration": "1:00:04"
+  },
+  {
+   "videoId": "AA4RI6o0h1U",
+   "title": "Ashot Vardanian — Dive into the general purpose GPU programming",
+   "duration": "1:00:12"
+  },
+  {
+   "videoId": "iQb6EOk1RM0",
+   "title": "Дмитрий Кожевников — Модули в С++20 — правда или вымысел?",
+   "duration": "58:52"
+  },
+  {
+   "videoId": "XBUXBYpEedI",
+   "title": "Björn Fahller — Modern techniques for keeping your code DRY",
+   "duration": "55:05"
+  },
+  {
+   "videoId": "X8ouX2xRMv4",
+   "title": "Тимофей Лавренюк — Dart как возможность перенести C++ приложение в web",
+   "duration": "44:55"
+  },
+  {
+   "videoId": "TW9WeVjwEC4",
+   "title": "Rainer Grimm — The Big Four of C++20",
+   "duration": "1:00:34"
+  },
+  {
+   "videoId": "EmWsNZqM8Cc",
+   "title": "Александр Ганюхин — Сериализация объектов с блэкджеком и метапрограммированием",
+   "duration": "42:30"
+  },
+  {
+   "videoId": "whXYNz0wB6o",
+   "title": "Александр Масленников — Алгоритмическая и микроархитектурная оптимизация C++ приложений",
+   "duration": "46:57"
+  },
+  {
+   "videoId": "p9iyaU-jP-8",
+   "title": "Ivan Čukić — Compile time type tagging",
+   "duration": "59:34"
+  },
+  {
+   "videoId": "h-ExnuD6jms",
+   "title": "Eric Niebler — A unifying abstraction for async in C++",
+   "duration": "59:47"
+  },
+  {
+   "videoId": "1iHs_K2HpGo",
+   "title": "Marshall Clow — Hardening the C++ standard template library",
+   "duration": "1:01:03"
+  },
+  {
+   "videoId": "5A9NZADhTwc",
+   "title": "Timur Doumler — Type punning in modern C++",
+   "duration": "58:56"
+  },
+  {
+   "videoId": "iE6TpS8UG_w",
+   "title": "Андрей Давыдов — Модули: Изменения в core language",
+   "duration": "1:01:04"
+  },
+  {
+   "videoId": "G_jcBrrYPAs",
+   "title": "Михаил Матросов — Спецификаторы, квалификаторы и шаблоны",
+   "duration": "58:55"
+  }
+ ]
+}

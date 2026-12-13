@@ -1,0 +1,571 @@
+[
+ {
+  "date": "2026-05-07T07:45:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Главная студия",
+    "en": "Главная студия"
+   },
+   {
+    "n": 2,
+    "ru": "Доклады",
+    "en": "Доклады"
+   },
+   {
+    "n": 3,
+    "ru": "Доклады",
+    "en": "Доклады"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20010109",
+    "start": "2026-05-07T07:45:00Z",
+    "end": "2026-05-07T08:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие конференции С++ Russia 2026",
+     "en": "Opening of C++ Russia 2026 Conference"
+    }
+   },
+   {
+    "id": "20009892",
+    "start": "2026-05-07T08:00:00Z",
+    "end": "2026-05-07T09:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "LLVM MemProf + TCMalloc hot/cold на практике",
+     "en": "LLVM MemProf + TCMalloc Hot/Cold in Practice"
+    }
+   },
+   {
+    "id": "20010202",
+    "start": "2026-05-07T08:00:00Z",
+    "end": "2026-05-07T09:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Visual Studio как фронтенд для графического движка",
+     "en": "Visual Studio as a Frontend for a Graphics Engine"
+    }
+   },
+   {
+    "id": "20010623",
+    "start": "2026-05-07T08:55:00Z",
+    "end": "2026-05-07T09:35:00Z",
+    "track": 1,
+    "title": {
+     "ru": "100 к 1",
+     "en": "100 to 1"
+    }
+   },
+   {
+    "id": "20009882",
+    "start": "2026-05-07T09:30:00Z",
+    "end": "2026-05-07T10:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Что компилятор может сделать с вашей памятью",
+     "en": "What the Compiler Can Do with Your Memory"
+    }
+   },
+   {
+    "id": "20010208",
+    "start": "2026-05-07T09:30:00Z",
+    "end": "2026-05-07T10:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "RVV: любишь меняться, люби и страдать",
+     "en": "RVV: Variable Length, Variable Pain"
+    }
+   },
+   {
+    "id": "20010624",
+    "start": "2026-05-07T10:25:00Z",
+    "end": "2026-05-07T11:05:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Константином Владимировым",
+     "en": "ГС 2"
+    }
+   },
+   {
+    "id": "20009772",
+    "start": "2026-05-07T11:00:00Z",
+    "end": "2026-05-07T12:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "КоРутинная практика: пишем свой TPC-C на корутинах",
+     "en": "CoRoutine Practice: Writing TPC-C on Coroutines"
+    }
+   },
+   {
+    "id": "20010268",
+    "start": "2026-05-07T11:00:00Z",
+    "end": "2026-05-07T12:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Тулинг в C++, и как мы до такого докатились",
+     "en": "C++ Tooling, and How We Got to This Point"
+    }
+   },
+   {
+    "id": "20010625",
+    "start": "2026-05-07T11:55:00Z",
+    "end": "2026-05-07T12:35:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Database Internals в гостях у C++ Russia",
+     "en": "Database Internals Meet C++ Russia"
+    }
+   },
+   {
+    "id": "20010276",
+    "start": "2026-05-07T12:30:00Z",
+    "end": "2026-05-07T13:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Файберизуем, не привлекая внимания санитаров",
+     "en": "Fiberization Without Attracting Excessive Attention"
+    }
+   },
+   {
+    "id": "20010250",
+    "start": "2026-05-07T12:30:00Z",
+    "end": "2026-05-07T13:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Фотограмметрия: построение 3D-двойника города при 16 ГБ памяти",
+     "en": "Photogrammetry: Building a 3D City Digital Twin Under a 16 GB Memory Limit"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-05-16T07:00:00Z",
+  "format": "offline_online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Зал 1",
+    "en": "Hall 1"
+   },
+   {
+    "n": 2,
+    "ru": "Зал 2",
+    "en": "Hall 2"
+   },
+   {
+    "n": 3,
+    "ru": "Зал 3",
+    "en": "Hall 3"
+   },
+   {
+    "n": 4,
+    "ru": "Зал 4",
+    "en": "Hall 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20010111",
+    "start": "2026-05-16T07:00:00Z",
+    "end": "2026-05-16T07:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие офлайн-части конференции С++ Russia 2026",
+     "en": "Opening of the Offline Part of the C++ Russia 2026 Conference"
+    }
+   },
+   {
+    "id": "20010240",
+    "start": "2026-05-16T07:20:00Z",
+    "end": "2026-05-16T08:20:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Перегрузка и вывод: проблемы жизни вместе",
+     "en": "Overload and Inference: The Challenge of Coexisting"
+    }
+   },
+   {
+    "id": "20010556",
+    "start": "2026-05-16T08:20:00Z",
+    "end": "2026-05-16T09:50:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Ускоряем LLM с помощью своего расширения для PyTorch. Часть 1",
+     "en": "Speeding Up LLM with Our PyTorch Extension. Part 1"
+    }
+   },
+   {
+    "id": "20009730",
+    "start": "2026-05-16T08:45:00Z",
+    "end": "2026-05-16T09:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Современный C++ в задачах космической баллистики",
+     "en": "Modern C++ in Space Ballistics Problems"
+    }
+   },
+   {
+    "id": "20009639",
+    "start": "2026-05-16T08:45:00Z",
+    "end": "2026-05-16T09:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Производительность языка Rust",
+     "en": "Rust Performance"
+    }
+   },
+   {
+    "id": "20009694",
+    "start": "2026-05-16T08:45:00Z",
+    "end": "2026-05-16T09:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Верификация конкурентных структур данных на C++",
+     "en": "Verification of Competitive Data Structures in C++"
+    }
+   },
+   {
+    "id": "20009810",
+    "start": "2026-05-16T10:15:00Z",
+    "end": "2026-05-16T11:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Branch prediction, или Откуда процессор берет производительность (Часть 2)",
+     "en": "Branch Prediction, or Where the Processor Gets Its Performance From (Part 2)"
+    }
+   },
+   {
+    "id": "20009732",
+    "start": "2026-05-16T10:15:00Z",
+    "end": "2026-05-16T11:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Почти прикладная рефлексия: формализуем паттерны программирования на C++26",
+     "en": "Almost Applied Reflection: Formalizing Programming Patterns in C++26"
+    }
+   },
+   {
+    "id": "20010234",
+    "start": "2026-05-16T10:15:00Z",
+    "end": "2026-05-16T11:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "FFmpeg без боли: архитектура видеотранскодера на C++23",
+     "en": "Pain-Free FFmpeg: C++23 Video Transcoder Architecture"
+    }
+   },
+   {
+    "id": "20010114",
+    "start": "2026-05-16T10:15:00Z",
+    "end": "2026-05-16T11:45:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Ускоряем LLM с помощью своего расширения для PyTorch. Часть 2",
+     "en": "Speeding Up LLM with Our PyTorch Extension. Part 2"
+    }
+   },
+   {
+    "id": "20009965",
+    "start": "2026-05-16T12:15:00Z",
+    "end": "2026-05-16T13:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Векторизация в C++: от ассемблерных вставок к переносимой производительности со std::simd",
+     "en": "Vectorization in C++: From Inline Assembly to Portable Performance with std::simd"
+    }
+   },
+   {
+    "id": "20010050",
+    "start": "2026-05-16T12:15:00Z",
+    "end": "2026-05-16T13:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "State machine на стероидах: серверные протоколы MySQL и PostgreSQL на Boost.Asio",
+     "en": "State Machine on Steroids: MySQL and PostgreSQL Server Protocols on Boost.Asio"
+    }
+   },
+   {
+    "id": "20010259",
+    "start": "2026-05-16T12:15:00Z",
+    "end": "2026-05-16T13:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Slang: конвертируем тысячи шейдеров для кроссплатформенного рендерера",
+     "en": "Slang: Converting Thousands of Shaders for a Cross-Platform Renderer"
+    }
+   },
+   {
+    "id": "20010290",
+    "start": "2026-05-16T13:30:00Z",
+    "end": "2026-05-16T15:00:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Кросс-разработка в режиме live Linux-драйвера символьного дисплея LCD1602",
+     "en": "Live Cross-Development of Linux LCD1602 Character Display Driver"
+    }
+   },
+   {
+    "id": "20010305",
+    "start": "2026-05-16T13:45:00Z",
+    "end": "2026-05-16T14:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Эластичность в распределенных системах обработки потоковых данных",
+     "en": "Elasticity in Distributed Streaming Data Processing Systems"
+    }
+   },
+   {
+    "id": "20010157",
+    "start": "2026-05-16T13:45:00Z",
+    "end": "2026-05-16T14:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Ursa — ClickHouse Research Fork",
+     "en": "Ursa — ClickHouse Research Fork"
+    }
+   },
+   {
+    "id": "20010048",
+    "start": "2026-05-16T13:45:00Z",
+    "end": "2026-05-16T14:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "JIT-библиотеки для симуляции CPU: сложности выбора",
+     "en": "JIT Libraries for CPU Simulation: Difficulties of Choice"
+    }
+   },
+   {
+    "id": "20010088",
+    "start": "2026-05-16T15:15:00Z",
+    "end": "2026-05-16T16:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "BOLT: магия посткомпиляционной оптимизации бинарных файлов",
+     "en": "BOLT: The Magic of Post-Compilation Optimization of Binary Files"
+    }
+   },
+   {
+    "id": "20010096",
+    "start": "2026-05-16T15:15:00Z",
+    "end": "2026-05-16T16:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Как я написала свое отладочное расширение для VS Code, и почему оно работает лучше всех остальных",
+     "en": "How I Wrote My Debugging Extension for VS Code, and Why It Works Better Than the Others"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-05-17T07:30:00Z",
+  "format": "offline_online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Зал 1",
+    "en": "Hall 1"
+   },
+   {
+    "n": 2,
+    "ru": "Зал 2",
+    "en": "Hall 2"
+   },
+   {
+    "n": 3,
+    "ru": "Зал 3",
+    "en": "Hall 3"
+   },
+   {
+    "n": 4,
+    "ru": "Зал 4",
+    "en": "Hall 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20010252",
+    "start": "2026-05-17T07:30:00Z",
+    "end": "2026-05-17T08:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Алиасинг памяти в C++: прошлое, настоящее и будущее",
+     "en": "Memory Aliasing in C++: Past, Present and Future"
+    }
+   },
+   {
+    "id": "20010047",
+    "start": "2026-05-17T07:30:00Z",
+    "end": "2026-05-17T08:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Киберпанк C++77. Применение рефлексии на коленке с конкретными примерами и сценариями",
+     "en": "Cyberpunk C++77. Applying Fast and Simple Reflection with Specific Examples and Scenarios"
+    }
+   },
+   {
+    "id": "20010029",
+    "start": "2026-05-17T07:30:00Z",
+    "end": "2026-05-17T08:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Алгебра адресных пространств: представление памяти при анализе кода",
+     "en": "Algebra of Address Spaces: Memory Representation in Code Analysis"
+    }
+   },
+   {
+    "id": "20010113",
+    "start": "2026-05-17T08:45:00Z",
+    "end": "2026-05-17T10:15:00Z",
+    "track": 4,
+    "title": {
+     "ru": "userver. Часть 1",
+     "en": "userver. Part 1"
+    }
+   },
+   {
+    "id": "20009955",
+    "start": "2026-05-17T09:00:00Z",
+    "end": "2026-05-17T10:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Скрестить ежа с ужом",
+     "en": "Mixing Oil and Water"
+    }
+   },
+   {
+    "id": "20010277",
+    "start": "2026-05-17T09:00:00Z",
+    "end": "2026-05-17T10:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Защита игрового клиента на C++: контент, обфускация кода и базовые античит-подходы",
+     "en": "C++ Game Client Protection: Content, Code Obfuscation, and Basic Anti-Cheat Approaches"
+    }
+   },
+   {
+    "id": "20010012",
+    "start": "2026-05-17T09:00:00Z",
+    "end": "2026-05-17T10:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Linux вам не компилятор: ускоряем eBPF в полтора раза с помощью LLVM",
+     "en": "Don't Call Linux a Compiler: How to Speed Up eBPF by 1.5 times With LLVM"
+    }
+   },
+   {
+    "id": "20010301",
+    "start": "2026-05-17T11:00:00Z",
+    "end": "2026-05-17T12:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Игровой сетевой КОД, или Как приготовить UDP",
+     "en": "Game Network CODE, or How to Cook UDP"
+    }
+   },
+   {
+    "id": "20010286",
+    "start": "2026-05-17T11:00:00Z",
+    "end": "2026-05-17T12:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Back to basics: неочевидные факты о базовых возможностях языка",
+     "en": "Back to Basics: The Unobvious Facts About Basic Language Possibilities"
+    }
+   },
+   {
+    "id": "20009897",
+    "start": "2026-05-17T11:00:00Z",
+    "end": "2026-05-17T12:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Инъекция ошибок, или Чем полезны прививки для кода",
+     "en": "Error Injection, or How Code Vaccinations Are Useful"
+    }
+   },
+   {
+    "id": "20010557",
+    "start": "2026-05-17T11:00:00Z",
+    "end": "2026-05-17T12:30:00Z",
+    "track": 4,
+    "title": {
+     "ru": "userver. Часть 2",
+     "en": "userver. Part 2"
+    }
+   },
+   {
+    "id": "20010307",
+    "start": "2026-05-17T12:30:00Z",
+    "end": "2026-05-17T13:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Стратегии слияния (compaction strategies) в LSM-деревьях",
+     "en": "Compaction Strategies in LSM Trees"
+    }
+   },
+   {
+    "id": "20009693",
+    "start": "2026-05-17T12:30:00Z",
+    "end": "2026-05-17T13:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Эффективный запуск compute-шейдеров в Adept",
+     "en": "Efficient Launch of Compute Shaders in Adept"
+    }
+   },
+   {
+    "id": "20010210",
+    "start": "2026-05-17T12:30:00Z",
+    "end": "2026-05-17T13:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Clang-tidy: С++ с акцентом вашей команды",
+     "en": "Clang tidy:  C++ with Your Team's Emphasis"
+    }
+   },
+   {
+    "id": "20010310",
+    "start": "2026-05-17T14:00:00Z",
+    "end": "2026-05-17T15:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Системные баги под нагрузкой, или Как мы пытались найти баг в ядре ОС",
+     "en": "System Bugs Under Load, or How We Tried to Track Down a Bug in the OS Kernel"
+    }
+   },
+   {
+    "id": "20010271",
+    "start": "2026-05-17T14:00:00Z",
+    "end": "2026-05-17T15:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Три с половиной варианта variant'a",
+     "en": "Three and a Half Variants of the variant"
+    }
+   },
+   {
+    "id": "20010019",
+    "start": "2026-05-17T14:00:00Z",
+    "end": "2026-05-17T15:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Создание настраиваемых возможностей среды разработки с помощью языкового сервера clangd",
+     "en": "Building Custom Development Environment Features with the clangd Language Server"
+    }
+   },
+   {
+    "id": "20010112",
+    "start": "2026-05-17T15:10:00Z",
+    "end": "2026-05-17T15:25:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Закрытие конференции С++ Russia 2026",
+     "en": "Closing Ceremony of С++ Russia 2026 Conference"
+    }
+   }
+  ]
+ }
+]

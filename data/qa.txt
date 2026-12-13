@@ -1,0 +1,18 @@
+2026: talks=50 nodesc=0 nospk=0 long=0
+2025: talks=47 nodesc=0 nospk=0 long=0
+2024: talks=51 nodesc=0 nospk=1 long=0
+   NOSPK  Yandex C++ Afterparty
+2023: talks=64 nodesc=0 nospk=0 long=0
+2022: talks=54 nodesc=0 nospk=0 long=0
+2021: talks=50 nodesc=0 nospk=0 long=0
+2020 Piter: talks=28 nodesc=0 nospk=0 long=0
+2020 Moscow: talks=36 nodesc=0 nospk=0 long=0
+2019 Piter: talks=30 nodesc=0 nospk=0 long=0
+2019: talks=28 nodesc=0 nospk=1 long=0
+   NOSPK  Шаблоны C++ и базы данных
+2018: talks=34 nodesc=1 nospk=32 long=0
+   NODESC Semantic API for C++ programms
+   NOSPK  105 STL Algorithms in Less Than an Hour
+   NOSPK  2020: A void_t odyssey
+   NOSPK  Best Practices for Concurrency in Modern C++
+   NOSPK  C++ Today: The Beast is Back

@@ -1,0 +1,11 @@
+2018: matched 32, distinct 32, dups 0
+2019: matched 24, distinct 24, dups 0
+2019 Piter: matched 29, distinct 29, dups 0
+2020 Moscow: matched 32, distinct 32, dups 0
+2020 Piter: matched 25, distinct 25, dups 0
+2021: matched 39, distinct 39, dups 0
+2022: matched 42, distinct 42, dups 0
+2023: matched 58, distinct 58, dups 0
+2024: matched 48, distinct 48, dups 0
+2025: matched 44, distinct 44, dups 0
+2026: matched 12, distinct 12, dups 0

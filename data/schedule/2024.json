@@ -1,0 +1,591 @@
+[
+ {
+  "date": "2024-05-24T08:30:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Трек 1",
+    "en": "Track 1"
+   },
+   {
+    "n": 2,
+    "ru": "Трек 2",
+    "en": "Track 2"
+   },
+   {
+    "n": 3,
+    "ru": "Трек 3",
+    "en": "Track 3"
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Track 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20004718",
+    "start": "2024-05-24T08:30:00Z",
+    "end": "2024-05-24T08:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие конференции С++ Russia ",
+     "en": "C++ Russia Conference Opening Session "
+    }
+   },
+   {
+    "id": "20004698",
+    "start": "2024-05-24T08:45:00Z",
+    "end": "2024-05-24T09:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Дерево смещений: работаем с динамически изменяемыми сегментированными массивами",
+     "en": "Offset Tree: Working with Dynamically Changing Segmented Arrays"
+    }
+   },
+   {
+    "id": "20004742",
+    "start": "2024-05-24T08:45:00Z",
+    "end": "2024-05-24T09:45:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Обзор C++26",
+     "en": "C++26 Overview"
+    }
+   },
+   {
+    "id": "20005041",
+    "start": "2024-05-24T09:45:00Z",
+    "end": "2024-05-24T10:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Выше вилки",
+     "en": "Above the Range"
+    }
+   },
+   {
+    "id": "20003382",
+    "start": "2024-05-24T10:15:00Z",
+    "end": "2024-05-24T11:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Применение GPU для решения задачи N тел на примере моделирования Большого взрыва и движения вещества в галактиках",
+     "en": "Application of GPUs in Solving the N-body Problem: Case Studies on the Big Bang Simulation and Galactic Matter Motion"
+    }
+   },
+   {
+    "id": "20004934",
+    "start": "2024-05-24T10:15:00Z",
+    "end": "2024-05-24T11:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Параллельный конь в вакууме, или Проблема выбора технологий параллелизации (для CPU и общей памяти)",
+     "en": "A Parallel Cow in a Vacuum, or a Problem of Choosing Parallelization Technology (for CPU and a Shared Memory)"
+    }
+   },
+   {
+    "id": "20004635",
+    "start": "2024-05-24T10:15:00Z",
+    "end": "2024-05-24T11:15:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Аптечка производительности для C/C++ серверов",
+     "en": "First Aid Kit for C/C++ server performance"
+    }
+   },
+   {
+    "id": "20005091",
+    "start": "2024-05-24T11:15:00Z",
+    "end": "2024-05-24T11:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Сергеем Платоновым",
+     "en": "An Interview with Sergey Platonov"
+    }
+   },
+   {
+    "id": "20004103",
+    "start": "2024-05-24T11:45:00Z",
+    "end": "2024-05-24T12:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Pets, cattle and automatic operations with code",
+     "en": "Pets, Cattle and Automatic Operations with Code"
+    }
+   },
+   {
+    "id": "20004530",
+    "start": "2024-05-24T11:45:00Z",
+    "end": "2024-05-24T12:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Опасность устарела, неопределенность недопустима: исследуем изменения в undefined behavior в С++20/23/26",
+     "en": "Danger Is Obsolete, Uncertainty Is Unacceptable: Exploring Changes to Undefined Behaviour in C++20/23/26"
+    }
+   },
+   {
+    "id": "20004435",
+    "start": "2024-05-24T11:45:00Z",
+    "end": "2024-05-24T12:45:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Адовая синхронизация. Как ходить на рандеву",
+     "en": "Ada Synchronisation. How to Go to a Rendezvous"
+    }
+   },
+   {
+    "id": "20005042",
+    "start": "2024-05-24T12:45:00Z",
+    "end": "2024-05-24T13:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "100 к 1",
+     "en": "100 to 1"
+    }
+   },
+   {
+    "id": "20004647",
+    "start": "2024-05-24T13:15:00Z",
+    "end": "2024-05-24T14:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Поиск самой быстрой MPMC-очереди",
+     "en": "The Quest for the Fastest Multiple Producers Multiple Consumers Queue"
+    }
+   },
+   {
+    "id": "20003526",
+    "start": "2024-05-24T13:15:00Z",
+    "end": "2024-05-24T14:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Как впихнуть невпихуемое, или Давайте параллелить дружно!",
+     "en": "How to Fit in What Can't Be Fitted in, or Let's Parallelise in Harmony!"
+    }
+   },
+   {
+    "id": "20003868",
+    "start": "2024-05-24T13:15:00Z",
+    "end": "2024-05-24T14:15:00Z",
+    "track": 4,
+    "title": {
+     "ru": "SYCL: Integrated Compiler Runtime for Accelerated Deep Learning",
+     "en": "SYCL: Integrated Compiler Runtime for Accelerated Deep Learning "
+    }
+   },
+   {
+    "id": "20005090",
+    "start": "2024-05-24T14:15:00Z",
+    "end": "2024-05-24T14:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Антоном Полухиным",
+     "en": "An Interview with Anton Polukhin"
+    }
+   },
+   {
+    "id": "20004703",
+    "start": "2024-05-24T14:45:00Z",
+    "end": "2024-05-24T16:05:00Z",
+    "track": 2,
+    "title": {
+     "ru": "LeakSanitizer и менеджмент памяти",
+     "en": "LeakSanitizer and Memory Management"
+    }
+   },
+   {
+    "id": "20004709",
+    "start": "2024-05-24T14:45:00Z",
+    "end": "2024-05-24T15:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Практика применения C++ в играх и игровых движках",
+     "en": "Practical Application of C++ in Games and Game Engines"
+    }
+   },
+   {
+    "id": "20003669",
+    "start": "2024-05-24T14:45:00Z",
+    "end": "2024-05-24T15:45:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Taskflow: A General-purpose Task-parallel Programming System",
+     "en": "Taskflow: A General-purpose Task-parallel Programming System "
+    }
+   },
+   {
+    "id": "20004719",
+    "start": "2024-05-24T15:45:00Z",
+    "end": "2024-05-24T16:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Подведение итогов online-части конференции С++ Russia 2024",
+     "en": "Summarising the Online Part of C++ Russia 2024"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2024-06-02T07:30:00Z",
+  "format": "offline",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Альфа",
+    "en": "Alpha "
+   },
+   {
+    "n": 2,
+    "ru": "Бета",
+    "en": "Beta"
+   },
+   {
+    "n": 3,
+    "ru": "Гамма",
+    "en": "Gamma"
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Track 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20004720",
+    "start": "2024-06-02T07:30:00Z",
+    "end": "2024-06-02T07:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие офлайн-части конференции С++ Russia 2024",
+     "en": "Opening of the Offline Part of the C++ Russia 2024 Conference"
+    }
+   },
+   {
+    "id": "20004412",
+    "start": "2024-06-02T07:50:00Z",
+    "end": "2024-06-02T08:50:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Грязные C++ трюки из userver и Boost",
+     "en": "Dirty C++ Tricks from userver and Boost"
+    }
+   },
+   {
+    "id": "20003746",
+    "start": "2024-06-02T09:15:00Z",
+    "end": "2024-06-02T10:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Нанять за неделю: как мы перевернули подход в подборе разработчиков на С++, и почему это выгодно всем",
+     "en": "Hire in a Week: How We've Revolutionised Our Approach to Recruiting C++ Developers, and Why It Benefits Everyone"
+    }
+   },
+   {
+    "id": "20003614",
+    "start": "2024-06-02T09:15:00Z",
+    "end": "2024-06-02T10:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Как не стать драконом",
+     "en": "How Not to Become a Dragon"
+    }
+   },
+   {
+    "id": "20004219",
+    "start": "2024-06-02T09:15:00Z",
+    "end": "2024-06-02T10:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Миллион падающих тестов, или Как мы запустили известный опенсорс-продукт на RISC-V и исправили его",
+     "en": "A Million Failing Tests, or How We Launched a Famous Open Source Product on RISC-V and Fixed It"
+    }
+   },
+   {
+    "id": "20003872",
+    "start": "2024-06-02T11:00:00Z",
+    "end": "2024-06-02T12:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Back Deep to Basics: Наследование и виртуальность в C++ (Часть 2)",
+     "en": "Back Deep to Basics: Inheritance and Virtualization in C++ (Part 2)"
+    }
+   },
+   {
+    "id": "20004137",
+    "start": "2024-06-02T11:00:00Z",
+    "end": "2024-06-02T12:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Добавляем большую языковую модель (LLM) в приложение на С++ с помощью llama.cpp на реальном примере",
+     "en": "Adding a Large Language Model (LLM) to a C++ Application with Llama.cpp Using a Real Example"
+    }
+   },
+   {
+    "id": "20004184",
+    "start": "2024-06-02T11:00:00Z",
+    "end": "2024-06-02T12:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Графический API Apple-устройств — теперь и на C++",
+     "en": "Graphics API for Apple Devices — Now Using C++"
+    }
+   },
+   {
+    "id": "20005092",
+    "start": "2024-06-02T12:15:00Z",
+    "end": "2024-06-02T12:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Эффективное использование памяти во встраиваемых системах",
+     "en": "Efficient Memory Utilisation in Embedded Systems"
+    }
+   },
+   {
+    "id": "20004539",
+    "start": "2024-06-02T13:30:00Z",
+    "end": "2024-06-02T14:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "О денотации: разрешение имен и его пересмотр в C++23",
+     "en": "On Denotation: Name Resolution and Its Revision in C++23"
+    }
+   },
+   {
+    "id": "20003896",
+    "start": "2024-06-02T13:30:00Z",
+    "end": "2024-06-02T14:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Нельзя так просто взять и автовекторизовать, или Ускоряем цифровую обработку сигналов с набором стандартных инструкций AVX-512",
+     "en": "You Can't Just Autovectorise, or Accelerating Digital Signal Processing with the AVX-512 Standard Instruction Set"
+    }
+   },
+   {
+    "id": "20004182",
+    "start": "2024-06-02T13:30:00Z",
+    "end": "2024-06-02T14:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Современные upscale-алгоритмы DLSS, MetalFX, FSR, XeSS",
+     "en": "Modern Upscale Algorithms DLSS, MetalFX, FSR, XeSS"
+    }
+   },
+   {
+    "id": "20003578",
+    "start": "2024-06-02T14:55:00Z",
+    "end": "2024-06-02T15:55:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Как работает профилирование",
+     "en": "How Profiling Works"
+    }
+   },
+   {
+    "id": "20004558",
+    "start": "2024-06-02T14:55:00Z",
+    "end": "2024-06-02T15:55:00Z",
+    "track": 2,
+    "title": {
+     "ru": "constexpr-аллокатор для контейнеров стандартной библиотеки",
+     "en": "Constexpr Allocator for Standard Library Containers"
+    }
+   },
+   {
+    "id": "20003654",
+    "start": "2024-06-02T14:55:00Z",
+    "end": "2024-06-02T15:55:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Нецелевое использование ONNX в качестве математической библиотеки",
+     "en": "Misusing ONNX as a Math Library"
+    }
+   },
+   {
+    "id": "20005214",
+    "start": "2024-06-02T16:10:00Z",
+    "end": "2024-06-02T19:55:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Yandex C++ Afterparty",
+     "en": "Yandex C++ Afterparty"
+    }
+   },
+   {
+    "id": "20005002",
+    "start": "2024-06-02T16:25:00Z",
+    "end": "2024-06-02T17:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Lightning Talks",
+     "en": "Lightning Talks"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2024-06-03T08:00:00Z",
+  "format": "offline",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Альфа",
+    "en": "Alpha "
+   },
+   {
+    "n": 2,
+    "ru": "Бета",
+    "en": "Beta"
+   },
+   {
+    "n": 3,
+    "ru": "Гамма",
+    "en": "Gamma"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20004692",
+    "start": "2024-06-03T08:00:00Z",
+    "end": "2024-06-03T09:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Полезные трюки С++ на примере организации пайплайна",
+     "en": "Useful C++ Tricks on the Example of Pipeline Organization"
+    }
+   },
+   {
+    "id": "20003785",
+    "start": "2024-06-03T08:00:00Z",
+    "end": "2024-06-03T09:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Динамические библиотеки и способы ускорения их работы",
+     "en": "Dynamic Libraries and Ways to Speed Them Up"
+    }
+   },
+   {
+    "id": "20004697",
+    "start": "2024-06-03T08:00:00Z",
+    "end": "2024-06-03T09:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Агностическая скриптовая система для игрового движка Nau Engine",
+     "en": "Agnostic Scripting System for the Nau Engine Game Engine"
+    }
+   },
+   {
+    "id": "20004639",
+    "start": "2024-06-03T09:30:00Z",
+    "end": "2024-06-03T10:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Не такие уж стандартные контейнеры, или Улучшенные версии STL-контейнеров из библиотеки Boost",
+     "en": "Not so Standard Containers, or Improved Versions of STL Containers from the Boost Library"
+    }
+   },
+   {
+    "id": "20004479",
+    "start": "2024-06-03T09:30:00Z",
+    "end": "2024-06-03T10:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Корутины для начинающих",
+     "en": "Coroutines for Beginners"
+    }
+   },
+   {
+    "id": "20003766",
+    "start": "2024-06-03T09:30:00Z",
+    "end": "2024-06-03T10:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Как подружиться с компиляторами Фортрана",
+     "en": "How to Make Friends with Fortran Compilers"
+    }
+   },
+   {
+    "id": "20003674",
+    "start": "2024-06-03T11:15:00Z",
+    "end": "2024-06-03T12:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "JSON в C++: проектируем тип для работы с JSON-значениями",
+     "en": "JSON in C++: Designing a Type for Working with JSON values"
+    }
+   },
+   {
+    "id": "20004727",
+    "start": "2024-06-03T11:15:00Z",
+    "end": "2024-06-03T12:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Perforator: Yandex-wide Profiling",
+     "en": "Perforator: Yandex-wide Profiling"
+    }
+   },
+   {
+    "id": "20004702",
+    "start": "2024-06-03T11:15:00Z",
+    "end": "2024-06-03T12:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Коротко о Scalar Evolution: как LLVM справляется с проверками диапазонов",
+     "en": "Briefly on Scalar Evolution: How LLVM Handles Range Checks"
+    }
+   },
+   {
+    "id": "20004737",
+    "start": "2024-06-03T13:00:00Z",
+    "end": "2024-06-03T14:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Оптимизация B-дерева для численных in-memory индексов",
+     "en": "B-tree Optimisation for Numerical In-memory Indexes"
+    }
+   },
+   {
+    "id": "20004746",
+    "start": "2024-06-03T13:00:00Z",
+    "end": "2024-06-03T14:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Neat Gamedev Tricks and Beyond",
+     "en": "Neat Gamedev Tricks and Beyond"
+    }
+   },
+   {
+    "id": "20003668",
+    "start": "2024-06-03T13:00:00Z",
+    "end": "2024-06-03T14:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Автоматизация программирования в СССР: заключительная часть",
+     "en": "Programming Automation in the USSR: Final Part"
+    }
+   },
+   {
+    "id": "20003620",
+    "start": "2024-06-03T14:30:00Z",
+    "end": "2024-06-03T15:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Контракты для С++",
+     "en": "Contracts for C++"
+    }
+   },
+   {
+    "id": "20004721",
+    "start": "2024-06-03T15:35:00Z",
+    "end": "2024-06-03T15:50:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Закрытие конференции С++ Russia 2024",
+     "en": "C++ Russia 2024 Conference Closing Session"
+    }
+   }
+  ]
+ }
+]

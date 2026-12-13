@@ -1,0 +1,749 @@
+[
+ {
+  "date": "2023-05-11T11:00:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Трек 1",
+    "en": "Track 1"
+   },
+   {
+    "n": 2,
+    "ru": "Трек 2",
+    "en": "Track 2"
+   },
+   {
+    "n": 3,
+    "ru": "Трек 3",
+    "en": "Track 3"
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Track 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20002124",
+    "start": "2023-05-11T11:00:00Z",
+    "end": "2023-05-11T11:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие конференции C++ Russia 2023",
+     "en": "Opening of C++ Russia 2023 Conference"
+    }
+   },
+   {
+    "id": "20002022",
+    "start": "2023-05-11T11:15:00Z",
+    "end": "2023-05-11T12:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Designing Robust APIs: How to Write C++ Code that's Safe, Extensible, Efficient & Easy to Use",
+     "en": "Designing Robust APIs: How to Write C++ Code that's Safe, Extensible, Efficient & Easy to Use"
+    }
+   },
+   {
+    "id": "20002156",
+    "start": "2023-05-11T12:05:00Z",
+    "end": "2023-05-11T12:55:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Нужны ли профсоюзы в IT?",
+     "en": "Do We Need Unions in IT?"
+    }
+   },
+   {
+    "id": "20001892",
+    "start": "2023-05-11T12:45:00Z",
+    "end": "2023-05-11T13:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Учим Кукушку Летать, или ConcurrentHashMap with Seqlocks",
+     "en": "Teaching Cuckoo to Fly, or Concurrent Hash Map with Seqlocks"
+    }
+   },
+   {
+    "id": "20001864",
+    "start": "2023-05-11T12:45:00Z",
+    "end": "2023-05-11T13:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Как сделать фронтенд компилятора в домашних условиях",
+     "en": "How to Make a Compiler Frontend at Home"
+    }
+   },
+   {
+    "id": "20001955",
+    "start": "2023-05-11T12:45:00Z",
+    "end": "2023-05-11T13:45:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Демосцена: в погоне за wow-фактором",
+     "en": "Demoscene: In Pursuit of the Wow Factor"
+    }
+   },
+   {
+    "id": "20002199",
+    "start": "2023-05-11T13:35:00Z",
+    "end": "2023-05-11T14:25:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Техническое интервью: Архитектурная секция",
+     "en": "Technical Interview: Architectural Section"
+    }
+   },
+   {
+    "id": "20001948",
+    "start": "2023-05-11T14:15:00Z",
+    "end": "2023-05-11T15:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Про алгоритмы в поисковых движках",
+     "en": "On Algorithms in Search Engines"
+    }
+   },
+   {
+    "id": "20001507",
+    "start": "2023-05-11T14:15:00Z",
+    "end": "2023-05-11T15:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Вперед в прошлое, или Разрабатываем фреймворк под Windows 95 в 2023 году",
+     "en": "Fast Forward to the Past, or Developing a Framework for Windows 95 in 2023"
+    }
+   },
+   {
+    "id": "20001594",
+    "start": "2023-05-11T14:15:00Z",
+    "end": "2023-05-11T15:15:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Concurrency Patterns",
+     "en": "Concurrency Patterns"
+    }
+   },
+   {
+    "id": "20002264",
+    "start": "2023-05-11T15:10:00Z",
+    "end": "2023-05-11T15:55:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Тренды от HR",
+     "en": "Trends from HR"
+    }
+   },
+   {
+    "id": "20001876",
+    "start": "2023-05-11T15:45:00Z",
+    "end": "2023-05-11T16:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Элементы функционального программирования в языке C++",
+     "en": "Elements of Functional Programming in C++"
+    }
+   },
+   {
+    "id": "20001936",
+    "start": "2023-05-11T15:45:00Z",
+    "end": "2023-05-11T16:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Злые фреймворки и генерируемый ими позиционно-независимый код",
+     "en": "Evil Frameworks and the Position-Independent Code They Generate"
+    }
+   },
+   {
+    "id": "20001884",
+    "start": "2023-05-11T15:45:00Z",
+    "end": "2023-05-11T16:45:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Машина состояний: непридуманная история",
+     "en": "The State Machine: A Real-Life Story"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2023-05-12T07:10:00Z",
+  "format": "online",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Трек 1",
+    "en": "Track 1"
+   },
+   {
+    "n": 2,
+    "ru": "Трек 2",
+    "en": "Track 2"
+   },
+   {
+    "n": 3,
+    "ru": "Трек 3",
+    "en": "Track 3"
+   },
+   {
+    "n": 4,
+    "ru": "Трек 4",
+    "en": "Track 4"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20002129",
+    "start": "2023-05-12T07:10:00Z",
+    "end": "2023-05-12T07:20:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие",
+     "en": "Opening"
+    }
+   },
+   {
+    "id": "20001515",
+    "start": "2023-05-12T07:20:00Z",
+    "end": "2023-05-12T08:20:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Санитайзеры и стандарт не спасут",
+     "en": "Sanitizers and Standard Won’t Save Us"
+    }
+   },
+   {
+    "id": "20001931",
+    "start": "2023-05-12T07:20:00Z",
+    "end": "2023-05-12T08:20:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Advanced Linux Kernel Bypass Techniques in 2023",
+     "en": "Advanced Linux Kernel Bypass Techniques in 2023"
+    }
+   },
+   {
+    "id": "20001665",
+    "start": "2023-05-12T07:20:00Z",
+    "end": "2023-05-12T08:20:00Z",
+    "track": 4,
+    "title": {
+     "ru": "Имплементируем класс tuple в 100 строк кода",
+     "en": "Implementing Tuple in 100 Lines of Code"
+    }
+   },
+   {
+    "id": "20001817",
+    "start": "2023-05-12T08:15:00Z",
+    "end": "2023-05-12T08:55:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Как перейти от ученичества к работе",
+     "en": "How to Move from an Internship to a Job"
+    }
+   },
+   {
+    "id": "20001543",
+    "start": "2023-05-12T08:50:00Z",
+    "end": "2023-05-12T09:50:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Практическое применение dev-контейнеров",
+     "en": "Practical Application of Dev Containers"
+    }
+   },
+   {
+    "id": "20001862",
+    "start": "2023-05-12T08:50:00Z",
+    "end": "2023-05-12T09:50:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Почти полноценный RTTI с контролируемым overhead ",
+     "en": "Almost Full-Featured RTTI with Scaled Overhead"
+    }
+   },
+   {
+    "id": "20002202",
+    "start": "2023-05-12T09:40:00Z",
+    "end": "2023-05-12T10:25:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Интервью с Максимом Бабенко",
+     "en": "Interview with Maxim Babenko"
+    }
+   },
+   {
+    "id": "20001798",
+    "start": "2023-05-12T10:20:00Z",
+    "end": "2023-05-12T11:20:00Z",
+    "track": 2,
+    "title": {
+     "ru": "С Conan за кроссплатформенностью",
+     "en": "Conan Package Manager in Cross-Platform Development"
+    }
+   },
+   {
+    "id": "20001531",
+    "start": "2023-05-12T10:20:00Z",
+    "end": "2023-05-12T11:20:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Loop unrolling в деталях",
+     "en": "Loop Unrolling in Details"
+    }
+   },
+   {
+    "id": "20001820",
+    "start": "2023-05-12T10:20:00Z",
+    "end": "2023-05-12T11:20:00Z",
+    "track": 4,
+    "title": {
+     "ru": "С++ в мемах",
+     "en": "C++ in Memes"
+    }
+   },
+   {
+    "id": "20002126",
+    "start": "2023-05-12T11:15:00Z",
+    "end": "2023-05-12T11:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Подведение итогов online-части конференции",
+     "en": "Summing up online part of the conference"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2023-05-23T07:30:00Z",
+  "format": "offline",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Зал 1",
+    "en": "Room 1"
+   },
+   {
+    "n": 2,
+    "ru": "Зал 2",
+    "en": "Room 2"
+   },
+   {
+    "n": 3,
+    "ru": "Зал 3",
+    "en": "Room 3"
+   },
+   {
+    "n": 5,
+    "ru": "Каминный зал",
+    "en": "Fireplace room"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20002127",
+    "start": "2023-05-23T07:30:00Z",
+    "end": "2023-05-23T07:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Открытие офлайн-части конференции C++ Russia 2023",
+     "en": "C++ Russia 2023 in-person opening"
+    }
+   },
+   {
+    "id": "20001494",
+    "start": "2023-05-23T08:00:00Z",
+    "end": "2023-05-23T09:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "C++ трюки из userver",
+     "en": "C++ Tricks from Userver"
+    }
+   },
+   {
+    "id": "20001465",
+    "start": "2023-05-23T08:00:00Z",
+    "end": "2023-05-23T09:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Back to Basics: Lock-free",
+     "en": "Back to Basics: Lock-free"
+    }
+   },
+   {
+    "id": "20001972",
+    "start": "2023-05-23T08:00:00Z",
+    "end": "2023-05-23T09:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Максимально быстрый и максимально удобный С++ msgpack-кодек",
+     "en": "Fastest Possible and the Most Flexible С++ Msgpack Codec"
+    }
+   },
+   {
+    "id": "20001462",
+    "start": "2023-05-23T09:30:00Z",
+    "end": "2023-05-23T10:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Семантические процессы в C++",
+     "en": "Semantic Processes in C++"
+    }
+   },
+   {
+    "id": "20001601",
+    "start": "2023-05-23T09:30:00Z",
+    "end": "2023-05-23T10:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Производство ПО глазами разработчика и менеджера",
+     "en": "Software Production through the Eyes of a Developer and Manager"
+    }
+   },
+   {
+    "id": "20001865",
+    "start": "2023-05-23T09:30:00Z",
+    "end": "2023-05-23T10:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Компилятор LCC и оптимизация слияния кода",
+     "en": "LCC Compiler and Code Merge Optimization"
+    }
+   },
+   {
+    "id": "20002135",
+    "start": "2023-05-23T10:45:00Z",
+    "end": "2023-05-23T11:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Прокачиваем LLDB, или LLDB formatters",
+     "en": "Pumping LLDBs, or LLDB formatters"
+    }
+   },
+   {
+    "id": "20001941",
+    "start": "2023-05-23T10:45:00Z",
+    "end": "2023-05-23T11:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Идея по улучшению многопоточного кода",
+     "en": "An Idea on Improving Multithreaded Code"
+    }
+   },
+   {
+    "id": "20001467",
+    "start": "2023-05-23T10:45:00Z",
+    "end": "2023-05-23T11:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Мониторим FSM во встраиваемом ПО",
+     "en": "Monitoring FSM in Embedded Software"
+    }
+   },
+   {
+    "id": "20001458",
+    "start": "2023-05-23T12:00:00Z",
+    "end": "2023-05-23T13:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Про flat_map",
+     "en": "flat_map. Who Needs Them? They're Just Like std::map. We All Have Them"
+    }
+   },
+   {
+    "id": "20001833",
+    "start": "2023-05-23T12:00:00Z",
+    "end": "2023-05-23T13:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Исходный код: скрытое знание и как его показать?",
+     "en": "Source Code: Hidden Knowledge and How to Show It?"
+    }
+   },
+   {
+    "id": "20001887",
+    "start": "2023-05-23T12:00:00Z",
+    "end": "2023-05-23T13:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Ускоряем синтез: от TensorRT до CUDA C++",
+     "en": "Speeding Up Synthesis: From TensorRT to CUDA C++"
+    }
+   },
+   {
+    "id": "20001812",
+    "start": "2023-05-23T13:45:00Z",
+    "end": "2023-05-23T14:45:00Z",
+    "track": 1,
+    "title": {
+     "ru": "B-tree индексы в базах данных на примере SQLite и PostgreSQL",
+     "en": "B-tree Indexes in Databases Using SQLite and PostgreSQL as Examples"
+    }
+   },
+   {
+    "id": "20001743",
+    "start": "2023-05-23T13:45:00Z",
+    "end": "2023-05-23T14:45:00Z",
+    "track": 2,
+    "title": {
+     "ru": "C++ Experiments: The Battle Continues: Cpp2 vs Carbon",
+     "en": "C++ Experiments: The Battle Continues: Cpp2 vs Carbon"
+    }
+   },
+   {
+    "id": "20001886",
+    "start": "2023-05-23T13:45:00Z",
+    "end": "2023-05-23T14:45:00Z",
+    "track": 3,
+    "title": {
+     "ru": "YsonStruct: дешевая сериализация иерархических JSON-структур",
+     "en": "YsonStruct: Lightweight Serialization for Hierarchical JSON Structures"
+    }
+   },
+   {
+    "id": "20001512",
+    "start": "2023-05-23T15:15:00Z",
+    "end": "2023-05-23T16:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "С++ и безопасность: правда ли все так плохо?",
+     "en": "Secure C++: Is It Really That Bad?"
+    }
+   },
+   {
+    "id": "20002003",
+    "start": "2023-05-23T15:15:00Z",
+    "end": "2023-05-23T16:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Эффективное использование GPU на примере разработки игр",
+     "en": "GPU usage best practice from gamedev"
+    }
+   },
+   {
+    "id": "20001446",
+    "start": "2023-05-23T15:15:00Z",
+    "end": "2023-05-23T16:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "nocc — распределенный компилятор для гигантских проектов на C++",
+     "en": "nocc, a Distributed C++ Compiler: Like distcc, but Faster"
+    }
+   },
+   {
+    "id": "20002254",
+    "start": "2023-05-23T16:30:00Z",
+    "end": "2023-05-23T17:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Lightning Talks",
+     "en": "Lightning Talks"
+    }
+   },
+   {
+    "id": "20001804",
+    "start": "2023-05-23T16:30:00Z",
+    "end": "2023-05-23T17:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Вопросы преподавания языка в вузе",
+     "en": "About C++ teaching at University"
+    }
+   },
+   {
+    "id": "20001468",
+    "start": "2023-05-23T16:30:00Z",
+    "end": "2023-05-23T17:15:00Z",
+    "track": 5,
+    "title": {
+     "ru": "Актуальные проблемы GPGPU-разработки",
+     "en": "Current Problems of GPGPU Development"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2023-05-24T08:00:00Z",
+  "format": "offline",
+  "tracks": [
+   {
+    "n": 1,
+    "ru": "Зал 1",
+    "en": "Room 1"
+   },
+   {
+    "n": 2,
+    "ru": "Зал 2",
+    "en": "Room 2"
+   },
+   {
+    "n": 3,
+    "ru": "Зал 3",
+    "en": "Room 3"
+   }
+  ],
+  "slots": [
+   {
+    "id": "20001794",
+    "start": "2023-05-24T08:00:00Z",
+    "end": "2023-05-24T09:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "GPU Driven Rendering Pipeline, или Как пишется графика в современных видеоиграх",
+     "en": "GPU Driven Rendering Pipeline, or How Graphics are Written in Modern Video Games"
+    }
+   },
+   {
+    "id": "20001830",
+    "start": "2023-05-24T08:00:00Z",
+    "end": "2023-05-24T09:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Как правильно писать компараторы",
+     "en": "How to Write Comparators Correctly"
+    }
+   },
+   {
+    "id": "20001858",
+    "start": "2023-05-24T08:00:00Z",
+    "end": "2023-05-24T09:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Автоматизация программирования в СССР. Трансляторы (60–70-е годы)",
+     "en": "Programming Automation in the USSR. Translators (60-70s)"
+    }
+   },
+   {
+    "id": "20001816",
+    "start": "2023-05-24T09:30:00Z",
+    "end": "2023-05-24T10:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Back Deep to Basics: Наследование и виртуальность в C++ (Часть 1)",
+     "en": "Back Deep to Basics: Inheritance and Virtualization in C++ (Part 1)"
+    }
+   },
+   {
+    "id": "20001934",
+    "start": "2023-05-24T09:30:00Z",
+    "end": "2023-05-24T10:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Dynamic Libraries for Bare Metal",
+     "en": "Dynamic Libraries for Bare Metal"
+    }
+   },
+   {
+    "id": "20001953",
+    "start": "2023-05-24T09:30:00Z",
+    "end": "2023-05-24T10:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Практика программирования тензорных ядер",
+     "en": "The Practice of Tensor Kernel Programming"
+    }
+   },
+   {
+    "id": "20001966",
+    "start": "2023-05-24T11:15:00Z",
+    "end": "2023-05-24T12:15:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Что-то у меня тормозит: заглядываем внутрь С++ контейнеров",
+     "en": "Something's Lagging: Looking Inside C++ Containers"
+    }
+   },
+   {
+    "id": "20001924",
+    "start": "2023-05-24T11:15:00Z",
+    "end": "2023-05-24T12:15:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Кастомизируем ASIO",
+     "en": "Customizing ASIO"
+    }
+   },
+   {
+    "id": "20001959",
+    "start": "2023-05-24T11:15:00Z",
+    "end": "2023-05-24T12:15:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Опыт использования Bazel",
+     "en": "Bazel Experience"
+    }
+   },
+   {
+    "id": "20001526",
+    "start": "2023-05-24T13:00:00Z",
+    "end": "2023-05-24T14:00:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Модель асинхронности в C++: теория и практика",
+     "en": "Structured Concurrency in C++: Theory and Practice"
+    }
+   },
+   {
+    "id": "20002128",
+    "start": "2023-05-24T13:00:00Z",
+    "end": "2023-05-24T14:00:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Тот самый стендап от Павла Филонова ",
+     "en": "That Stand-up by Pavel Filonov"
+    }
+   },
+   {
+    "id": "20001946",
+    "start": "2023-05-24T13:00:00Z",
+    "end": "2023-05-24T14:00:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Безопасный компилятор: надежная оптимизация и улучшение защищенности кода",
+     "en": "Secure Compiler: Reliable Optimization and Improved Code Security"
+    }
+   },
+   {
+    "id": "20001904",
+    "start": "2023-05-24T14:30:00Z",
+    "end": "2023-05-24T15:30:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Roren — С++ фреймворк для описания пайплайнов распределенных вычислений",
+     "en": "Roren — C++ Framework for Describing Distributed Computing Pipelines"
+    }
+   },
+   {
+    "id": "20001995",
+    "start": "2023-05-24T14:30:00Z",
+    "end": "2023-05-24T15:30:00Z",
+    "track": 2,
+    "title": {
+     "ru": "Sizecoding: взгляд изнутри",
+     "en": "Sizecoding: A Look from the Inside"
+    }
+   },
+   {
+    "id": "20001760",
+    "start": "2023-05-24T14:30:00Z",
+    "end": "2023-05-24T15:30:00Z",
+    "track": 3,
+    "title": {
+     "ru": "Техники оптимизации производительности",
+     "en": "Performance Optimization Techniques"
+    }
+   },
+   {
+    "id": "20002130",
+    "start": "2023-05-24T15:35:00Z",
+    "end": "2023-05-24T15:50:00Z",
+    "track": 1,
+    "title": {
+     "ru": "Закрытие конференции C++ Russia 2023",
+     "en": "C++ Russia 2023 closing"
+    }
+   }
+  ]
+ }
+]

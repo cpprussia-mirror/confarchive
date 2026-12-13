@@ -1,0 +1,227 @@
+{
+ "playlistId": "PLZN9ZGiWZoZo5mN-LsyGRfkTdHMEXDVEV",
+ "title": "C++ Russia 2025",
+ "count": 44,
+ "items": [
+  {
+   "videoId": "Ec5pc0bUNvQ",
+   "title": "Открытие конференции С++ Russia 2025",
+   "duration": "14:37"
+  },
+  {
+   "videoId": "wtaprDiy2Kc",
+   "title": "Алексей Веселовский — LLVM MemProf и методы профилирования памяти",
+   "duration": "1:01:35"
+  },
+  {
+   "videoId": "v6iLefdZ6CA",
+   "title": "Захар Матвеев, Роман Беленов — LLVM: от дизассемблера к моделированию производительности",
+   "duration": "43:33"
+  },
+  {
+   "videoId": "UiUwbrhwask",
+   "title": "Александр Исхаков — Шардирование: оптимизируем синхронизацию в системах с частой записью",
+   "duration": "55:38"
+  },
+  {
+   "videoId": "hISccla0C0s",
+   "title": "Антон Полухин, Павел Новиков — Чему C++ может научиться?",
+   "duration": "28:36"
+  },
+  {
+   "videoId": "sghvqbU-IOU",
+   "title": "Сергей Ларин, Владислав Столяров — Эффективная защита кода с кастомизацией SAST-анализаторов",
+   "duration": "48:49"
+  },
+  {
+   "videoId": "9Gzm8WaIj44",
+   "title": "Максим Кита — Power of Small Optimizations",
+   "duration": "59:06"
+  },
+  {
+   "videoId": "YmL6orPRQrs",
+   "title": "Кирилл Гейзеров — Entity Component System вместо классического ООП в C++",
+   "duration": "1:02:44"
+  },
+  {
+   "videoId": "erNGiH3B8xI",
+   "title": "Интервью с Сергеем Платоновым",
+   "duration": "29:03"
+  },
+  {
+   "videoId": "S68IQyuvh0E",
+   "title": "Евгений Иванов — Секреты отладки производительности и ускорения YDB — распределенной СУБД на С++",
+   "duration": "58:35"
+  },
+  {
+   "videoId": "9PwFd8YGDW8",
+   "title": "Abhilash Majumder — Parallel Range Algorithms",
+   "duration": "53:20"
+  },
+  {
+   "videoId": "Uf45h1rYEwc",
+   "title": "Денис Ярошевский — Нетривиальные SIMD-алгоритмы (в картинках)",
+   "duration": "1:00:14"
+  },
+  {
+   "videoId": "MaE3AduuM0w",
+   "title": "Подведение итогов online-части конференции С++ Russia 2025",
+   "duration": "4:38"
+  },
+  {
+   "videoId": "A01mJdojhtk",
+   "title": "Открытие офлайн-части конференции С++ Russia 2025",
+   "duration": "14:58"
+  },
+  {
+   "videoId": "6liOt5rfT2c",
+   "title": "Антон Полухин — [Не]очевидные оптимизации и паттерны из userver",
+   "duration": "54:02"
+  },
+  {
+   "videoId": "EeGukmgrEv8",
+   "title": "Александр Корнилов — Системы сборки для C++ проектов",
+   "duration": "1:00:53"
+  },
+  {
+   "videoId": "YpmPmKb98HU",
+   "title": "Макс Казанцев — Как компиляторы на основе LLVM моделируют неопределенное поведение, извлекая пользу",
+   "duration": "1:00:09"
+  },
+  {
+   "videoId": "zP8PB7Q3z6o",
+   "title": "Савва Лебедев — Замеряем производительность для высоконагруженных проектов с Google Benchmark",
+   "duration": "58:59"
+  },
+  {
+   "videoId": "DK0bPIsyJY8",
+   "title": "Владислав Шпилевой — Алгоритм массово-параллельной работы с сокетами для C++",
+   "duration": "1:00:23"
+  },
+  {
+   "videoId": "W5XmdRLNIrk",
+   "title": "Василий Куликов — Уроки кодогенерации JSON Schema",
+   "duration": "56:07"
+  },
+  {
+   "videoId": "ENmSapNzs4I",
+   "title": "Никита Руденко — Использование Conan на практике: неочевидные проблемы и решения",
+   "duration": "53:43"
+  },
+  {
+   "videoId": "wjbBPJ_5oRc",
+   "title": "Дмитрий Ястребков — Как мы работаем над производительностью мобильного приложения в 2ГИС",
+   "duration": "58:27"
+  },
+  {
+   "videoId": "E9dPfp7gGhI",
+   "title": "Виктор Шампаров — PGO: как профиль используется для оптимизации",
+   "duration": "1:00:07"
+  },
+  {
+   "videoId": "QPuMHP99bZ8",
+   "title": "Евгений Григорчук — Оптимизации Unreal Engine под Oculus Quest",
+   "duration": "53:53"
+  },
+  {
+   "videoId": "BPNT662wjss",
+   "title": "Илья Казаков — В Asio за корутинами",
+   "duration": "1:01:06"
+  },
+  {
+   "videoId": "IZxmUZ1Usn0",
+   "title": "Александр Емеленко — Вам точно нужно многопоточное программирование?",
+   "duration": "58:27"
+  },
+  {
+   "videoId": "C6pHrKRPZ4Q",
+   "title": "Владислав Гордиенко, Филипп Белозёров — Video Games Profiling and Beyond",
+   "duration": "55:11"
+  },
+  {
+   "videoId": "606P1w5xRE0",
+   "title": "Егор Парошин — Range views: детали реализации, неочевидное поведение и влияние на производительность",
+   "duration": "42:44"
+  },
+  {
+   "videoId": "B1CowBLrfmA",
+   "title": "Георгий Панюшкин, Ольга Кузьмичева — Лицензии ПО: теория, которая спасает от финансовых катастроф",
+   "duration": "53:41"
+  },
+  {
+   "videoId": "f_z8kgmOms4",
+   "title": "Михаил Лукин — Code reordering для compute-bound задач на примере CUDA: ограничения и обходные пути",
+   "duration": "1:00:09"
+  },
+  {
+   "videoId": "4W-x_j1blDQ",
+   "title": "Антон Малахов — Объединяем алгоритмы mutex и refcount для динамических объектов в общей памяти",
+   "duration": "54:40"
+  },
+  {
+   "videoId": "cPI437vi44w",
+   "title": "Винсент Амбо — Ржавеющие плюсы: как внедрять современные проверки С++ в промышленных масштабах",
+   "duration": "1:00:35"
+  },
+  {
+   "videoId": "VdnhDXCbSRE",
+   "title": "Николай Карцев, Артур Ефремов — Еще один \"LRU\" кэш",
+   "duration": "45:16"
+  },
+  {
+   "videoId": "fQsYJYbin3Q",
+   "title": "Павел Сухов — Как заставить шаблоны компилироваться быстро и выглядеть опрятно",
+   "duration": "55:01"
+  },
+  {
+   "videoId": "eKv5Guqv6AQ",
+   "title": "Михаил Литвинов — Улучшаем сервис, не меняя ни одной строки исходного кода. Роль ML в компиляторах",
+   "duration": "58:53"
+  },
+  {
+   "videoId": "7HA7TmGk2a8",
+   "title": "Сергей Климкин — Сборка C++ библиотеки визуализации для использования в вебе",
+   "duration": "57:48"
+  },
+  {
+   "videoId": "bNAPVxvJPds",
+   "title": "Евгений Ерохин — Branch prediction, или Откуда процессор берет производительность (Часть 1)",
+   "duration": "59:36"
+  },
+  {
+   "videoId": "tzac3OWnJeA",
+   "title": "Антон Потапов — Файберы: чудо-технология или нано-костыль. Как ускорить легаси-код, (почти) не меняя",
+   "duration": "58:40"
+  },
+  {
+   "videoId": "7vV1l-MzJF8",
+   "title": "Евгений Зуев — Университетский курс Compiler Construction: задачи, философия, структура, опыт",
+   "duration": "59:32"
+  },
+  {
+   "videoId": "hv2aW3elTG0",
+   "title": "Павел Новиков — Веселье с type erasure: делаем обертку с семантикой значения для полиморфных типов",
+   "duration": "1:00:39"
+  },
+  {
+   "videoId": "PxEvYurPUoE",
+   "title": "Кирилл Колодяжный — Роль C++ в архитектуре современных платформ машинного обучения",
+   "duration": "55:28"
+  },
+  {
+   "videoId": "WTIMPL2nN64",
+   "title": "Юрий Минаев — Семантика C++ изнутри компилятора",
+   "duration": "54:35"
+  },
+  {
+   "videoId": "LvRQH8Gkl1E",
+   "title": "Константин Владимиров — Каша из топора: модули в C++, проблемы и решения",
+   "duration": "59:59"
+  },
+  {
+   "videoId": "MGexyv1FD6A",
+   "title": "Закрытие конференции С++ Russia 2025",
+   "duration": "8:04"
+  }
+ ]
+}

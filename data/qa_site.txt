@@ -1,0 +1,6 @@
+totals {"editions":14,"talks":537,"videos":450,"pdfs":270} noTitle=0 noDescRu=78 noDescEn=84 noSpk=7
+2018 first: {"ru":"","en":"Fastware","ruD":"","enD":"Optimization — making code faster — is an essential ingredie","spk":{"ru":[],"en":[{"name":"Andrei Alexandrescu","company":""}]}}
+2019 first: {"ru":"ABI compatibility is not a MAJOR problem","en":"ABI compatibility is not a MAJOR problem","ruD":"Too often, C++ developers tend to ignore ABI compatibility p","enD":"Too often, C++ developers tend to ignore ABI compatibility p","spk":{"ru":[{"name":"Javier García Sogo","company":"JFrog/Conan"}],"en":[{"name":"Javier García Sogo","company":"JFrog/Conan"}]}}
+2025 first: {"ru":"Открытие конференции С++ Russia 2025","en":"Opening of C++ Russia 2025 Conference","ruD":"Говорим о расписании, сессиях и активностях. Подключайтесь, ","enD":"We will talk about the schedule, sessions, and share the inf","spk":{"ru":[{"name":"Михаил Лукин","company":"Судо"},{"name":"Илья Казаков","company":"YADRO"}],"en":[{"name":"Mikhail Lukin","company":"Sudo"},{"name":"Ilya Kazakov","company":"YADRO"}]}}
+arno {"ru":"","en":"Fastware"}
+banschikov {"ru":"Разделяемые библиотеки без внешних зависимостей","en":""}

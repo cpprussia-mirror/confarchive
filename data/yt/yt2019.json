@@ -1,0 +1,127 @@
+{
+ "playlistId": "PLZN9ZGiWZoZo3hYXXOn6NZAi3YzUETzy2",
+ "title": "C++ Russia 2019: лучшее",
+ "count": 24,
+ "items": [
+  {
+   "videoId": "QOJ2hsop6hM",
+   "title": "Alexander Titov — Know your hardware: CPU memory hierarchy",
+   "duration": "59:04"
+  },
+  {
+   "videoId": "_1Nuae9EvhY",
+   "title": "Андрей Карпов — На что нужно обратить внимание при обзоре кода разрабатываемой библиотеки",
+   "duration": "55:53"
+  },
+  {
+   "videoId": "ZUmc45Njs9U",
+   "title": "Олег Фатхиев — Эволюция метапрограммирования: как правильно работать со списками типов",
+   "duration": "51:29"
+  },
+  {
+   "videoId": "h-zy1hBqT74",
+   "title": "Nicolai Josuttis — C++17 — the biggest traps",
+   "duration": "1:32:53"
+  },
+  {
+   "videoId": "PGOvl0dH8lM",
+   "title": "Михаил Матросов, Александр Воронков — Как апгрейдили компилятор и поддерживали кроссплатформенность",
+   "duration": "1:00:39"
+  },
+  {
+   "videoId": "2jJumNzcp6Y",
+   "title": "Timur Doumler — Initialisation in modern C++",
+   "duration": "1:00:16"
+  },
+  {
+   "videoId": "aqQT3J16OxI",
+   "title": "Javier García Sogo — ABI compatibility is not a MAJOR problem",
+   "duration": "58:30"
+  },
+  {
+   "videoId": "qE4AxHg_H_A",
+   "title": "Rainer Grimm — Concurrency and parallelism in C++17 and C++20/23",
+   "duration": "58:05"
+  },
+  {
+   "videoId": "4ewl9LJXaZQ",
+   "title": "Сергей Садовников — Метаклассы в C++17: фантастика? Реальность!",
+   "duration": "57:40"
+  },
+  {
+   "videoId": "vpPgC4cPja0",
+   "title": "Илья Богданов — Язык программирования Rust — обзор экосистемы",
+   "duration": "1:01:03"
+  },
+  {
+   "videoId": "LZflL44SVVY",
+   "title": "Антон Полухин — Незаменимый С++",
+   "duration": "53:03"
+  },
+  {
+   "videoId": "udTEfwCkmaw",
+   "title": "Андрей Давыдов — Метапрограммирование, щадящее компилятор",
+   "duration": "59:15"
+  },
+  {
+   "videoId": "vYzjV0xSqJE",
+   "title": "Андрей Давыдов — Концепты: упрощаем реализацию классов std utility",
+   "duration": "56:12"
+  },
+  {
+   "videoId": "HYENjkZvsrM",
+   "title": "Vittorio Romeo — Higher-order functions and function_ref",
+   "duration": "1:00:06"
+  },
+  {
+   "videoId": "5rRLHRRqg5A",
+   "title": "Viktor Kirilov — The hitchhiker's guide to faster builds",
+   "duration": "56:48"
+  },
+  {
+   "videoId": "dbFfpTp3EhA",
+   "title": "Juan Pedro Bolívar Puente — Postmodern immutable data structures",
+   "duration": "59:28"
+  },
+  {
+   "videoId": "7qCtCXxpgfw",
+   "title": "Сергей Федоров—Шаблоны C++ и базы данных",
+   "duration": "52:02"
+  },
+  {
+   "videoId": "DIH-9ae_3DE",
+   "title": "Руслан Арутюнян — Modern C++ allocators",
+   "duration": "57:04"
+  },
+  {
+   "videoId": "seDJT66BJJo",
+   "title": "Павел Новиков — Асинхронная разработка на C++",
+   "duration": "52:42"
+  },
+  {
+   "videoId": "k26IOUaz2es",
+   "title": "Кирилл Тихонов — Оптимизации времени компиляции. Даем больше информации компилятору",
+   "duration": "53:26"
+  },
+  {
+   "videoId": "pCUfOExRM4I",
+   "title": "Алексей Миловидов—Не слишком глупые указатели в ClickHouse",
+   "duration": "51:29"
+  },
+  {
+   "videoId": "UQyA8P1mHoc",
+   "title": "Алексей Малов — Рецепты использования умных указателей",
+   "duration": "57:04"
+  },
+  {
+   "videoId": "q39PHTJDaLE",
+   "title": "Александр Гранин — Монадические парсеры",
+   "duration": "51:19"
+  },
+  {
+   "videoId": "04HcVuqlZ5E",
+   "title": "Ivan Čukić—Move only C++ design",
+   "duration": "56:07"
+  }
+ ]
+}

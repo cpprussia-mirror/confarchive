@@ -1,0 +1,266 @@
+{
+ "-3TOGyTsI8s": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Андрей Карпов | Цена ошибки"
+ },
+ "-eKQQhiWbs4": {
+  "desc": "",
+  "title": "Борис Сазонов, RAII потоки и CancellationToken в C++"
+ },
+ "0ERu5kxxZQw": {
+  "desc": "",
+  "title": "Александр Тарасенко, Использование python для автоматизации отладки С/C++ кода в Windows"
+ },
+ "0GONPPWMODU": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Антон Полухин | Библиотека Boost с нуля на примере Boost.DLL"
+ },
+ "0kDgcvyAIsU": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Виктор Ястребов, Повышение качества разработки c использованием юнит-тестов"
+ },
+ "14PK7ji2LkA": {
+  "desc": "Доклад Дмитрия Нестерука на конференци C++ Russia, 2015\nЕсть много причин заниматься конверсией управляемых языков в нативные: это прежде всего производительность, но также защита от реверс-инжиниринга, поддержка аппаратных технологий или каких-то специфичных платформ. В этом докладе мы посмотрим на пример построения конвертера из C# в C++ и те нюансы, которые встречаются при решении этой задачи",
+  "title": "Дмитрий Нестерук. Конверсия управляемых языков в С++"
+ },
+ "1dd-BZ4lKxM": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Александр Боргардт, Модели акторов в С++ миф или реальность"
+ },
+ "2_izKJADpig": {
+  "desc": "",
+  "title": "Антон Семенченко, Сравнительный анализ инструментов Mock-ирования в C++ в примерах"
+ },
+ "4TbZquEXTkI": {
+  "desc": "",
+  "title": "Антон Полухин, Немного о Boost"
+ },
+ "6AoifPeOAXM": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Timur Doumler, Readable Modern C++"
+ },
+ "6kOG4fvVCwI": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Василий Сорокин, Простой REST сервер на Qt с рефлексией"
+ },
+ "75MMWFqIkRg": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Ivan Cukic, Going functional"
+ },
+ "9WvGvlTrCmE": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Илья Шишков, Фитнес для вашего кода: как держать его в форме"
+ },
+ "9fWDTbXnWaw": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Евгений Охотников, Для чего мы делали собственный акторный фреймворк?"
+ },
+ "ACW-7dktyDk": {
+  "desc": "",
+  "title": "Дмитрий Кашицын, Троллейбус из буханки: алиасинг и векторизация в LLVM"
+ },
+ "AiZlmEZcfns": {
+  "desc": "",
+  "title": "Антон Наумович, Система автоматической крэш-аналитики своими средствами"
+ },
+ "DyLwdl_6vmU": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . Core Guidelines: https://github.com/isocpp/CppCoreGuidelines",
+  "title": "C++ Russia 2017: Сергей Зубков, C++ Core Guidelines"
+ },
+ "EZ98Hx3qIXA": {
+  "desc": "",
+  "title": "Дмитрий Демчук. Кроссплатформенный краш-репорт"
+ },
+ "EqbfYRNwNqs": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Константин Облаков | Практика Lock-free. RealTime-сервер"
+ },
+ "FD30Qzd6ylk": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Дмитрий Вьюков, Fuzzing: The New Unit Testing"
+ },
+ "Fnp6CqYm5HY": {
+  "desc": "Zoltan Porkolab talk at C++ Russia, 2015\nTemplate metaprogramming is an emerging new direction in C++ programming for executing algorithms in compilation time. Despite all of its already proven benefits and numerous successful applications, it is yet to be accepted in industrial projects. One reason is the lack of professional software tools supporting the development of template metaprograms. A strong analogue exists between traditional runtime programs and compile-time metaprograms. This connection presents the possibility for creating development tools similar to those already used when writing runtime programs. This paper introduces Templight, a debugging framework that reveals the steps executed by the compiler during the compilation of C++ programs with templates. Templight’s features include following the instantiation chain, setting breakpoints, and inspecting metaprogram information. This framework aims to take a step forward to help template metaprogramming become more accepted in the software industry.",
+  "title": "Zoltan Porkolab. Debugging and Profiling C++ Template Metaprograms"
+ },
+ "IwaCOTRRr1E": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Ivan Čukić | Natural Task Scheduling Using Futures and Continuations"
+ },
+ "JdytlNnsGeA": {
+  "desc": "",
+  "title": "Яна Нестеренкова, Избегая синхронизации"
+ },
+ "LuaNbkRPGRo": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Михаил Матросов, Повседневный С++: алгоритмы и итераторы"
+ },
+ "N5YqwKczhVI": {
+  "desc": "",
+  "title": "Дмитрий Копляров , Потокобезопасные сигналы в C++"
+ },
+ "NVUZ-U2QAbc": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Евгений Зуев: С++ в России: Стандарт языка и его реализация"
+ },
+ "OYOR_Xvpufk": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Evgeniy Muralev, Mark Vince, Working with the compiler, not against it"
+ },
+ "OmJN9j8tRV0": {
+  "desc": "Доклад с конференции C++ Russia, 2015 \nhttp://meetingcpp.ru/?page_id=233\n\nВ докладе рассказывается об опыте применения «инверсия управления» (Inversion of Control) при разработке новой версии KES. Этот подход заключается в том, что более высокоуровневый код не зависит напрямую от конкретной реализации нижележащего слоя. Вместо этого он зависит от абстрактного протокола (интерфейса), конкретный же компонент подставляется конфигурационным кодом-клиентом. Эта практика позволяет понизить loose coupling программных модулей и применяется практически в любых крупных проектах.",
+  "title": "Виктор Петров, Сергей Анпилов Практика использования Dependency Injection"
+ },
+ "Q3xtKUp6cAo": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Антон Наумович, Гарантии качества для крупных С++ проектов"
+ },
+ "Re6DS5Ff0uE": {
+  "desc": "",
+  "title": "Kirk Shoop, Adding async algorithms to std"
+ },
+ "Rld9g5TfY6M": {
+  "desc": "",
+  "title": "Dori Exterman, Considerations for choosing the parallel computing strategy that fits your needs"
+ },
+ "SfE_fi1BbhI": {
+  "desc": "",
+  "title": "Алексей Кутумов, Вектор с нуля"
+ },
+ "SjtjLTioxaY": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Максим Хижинский | Конкурентные ассоциативные контейнеры"
+ },
+ "SoQAGI5Bjvs": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Евгений Крутько, C++17: параллельная версия стандартных алгоритмов"
+ },
+ "Ts-1mWBmTNE": {
+  "desc": "",
+  "title": "Гор Нишанов, C++ Coroutines – a negative overhead abstraction"
+ },
+ "Vzt6zddqxZo": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Алексей Кутумов, C++ без исключений, часть 3"
+ },
+ "WCJcY-YmlnM": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Роман Орлов,  Догнать и перегнать boost::lexical_cast"
+ },
+ "WHgXn_ufY90": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Юрий Ефимочев, clang-tidy: путешествие внутрь C++ Abstract Syntax Tree"
+ },
+ "Y76-u18NEKI": {
+  "desc": "",
+  "title": "Илья Шишков, Принципы создания тестируемого кода"
+ },
+ "Z0EStxQjh-o": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Максим Хижинский, Итераторы в lock-free структурах данных"
+ },
+ "_G2WeY186Ic": {
+  "desc": "",
+  "title": "Антон Нонко, Классические строки в C++"
+ },
+ "_cRgChvEYoE": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Денис Кормалев, История одного бага"
+ },
+ "a7r3A4pd5Ew": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Руслан Морозов,  Внедрение практик безопасного кодирования"
+ },
+ "apEQiZuPX8o": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Андрей Карпов, Евгений Рыжков, Как потратить 10 лет на разработку анализатора кода"
+ },
+ "bEaQD5dn8FE": {
+  "desc": "",
+  "title": "Никита Глушков, К вопросу о реализации кроссплатформенных фреймворков"
+ },
+ "bgl713hTPu8": {
+  "desc": "",
+  "title": "Руслан Муллахметов, Открытый и неинтрузивный менеджер зависимостей для С++"
+ },
+ "cwqLNkXGQKs": {
+  "desc": "",
+  "title": "Юрий Ефимочев, Компилируемые в реальном времени DSL для С++"
+ },
+ "dDm8odp8PnA": {
+  "desc": "",
+  "title": "Андрей Карпов, Приватные байки от разработчиков анализатора кода"
+ },
+ "dr9sxBNrEGc": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Sean Parent | Keynote talk at C++ Russia, 2015"
+ },
+ "fJ4WzUPCT7k": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Mikhail Matrosov | С++ without new and delete"
+ },
+ "gtSxEMTubbE": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . . Сфера профессиональных интересов – семантика языков программирования, проектирование и реализация компиляторов ЯП и других языко-ориентированных инструментов. Среди наиболее значимых достижений – участие в таких проектах, как создание компилятора полного стандарта языка С++ (компания Интерстрон, Москва, 2000), реализация компилятора языка Zonnon для .NET (ETH Zurich, 2005), реализация прототипа компилятора Swift для платформы Tizen (Samsung Research Institute, Москва, 2015).\n\nhttp://cppconf.ru \nhttps://vk.com/cpp_russia",
+  "title": "C++ Russia 2018:  Евгений Зуев,  Semantic API for C++ programms"
+ },
+ "iKrnGSkWPnw": {
+  "desc": "",
+  "title": "Александр Гранин, Функциональная 'Жизнь': параллельные клеточные автоматы и комонады в C++"
+ },
+ "ihpfu0TV3Q8": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Антон Бикинеев, Reflection in C++Next"
+ },
+ "k_QQLwx4DPk": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Guntram Berti | Generic programming"
+ },
+ "liFUYw9jA3s": {
+  "desc": "",
+  "title": "Павел Довгалюк, Обратная отладка"
+ },
+ "mnH_-qFU5E0": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Григорий Демченко, Универсальный адаптер"
+ },
+ "okGWhJT1KRI": {
+  "desc": "Rainer Grimm talk at C++ Russia, 2015\nMultithreading with modern C++ is hard. Undefined variables, Deadlocks, Livelocks, Race Conditions, Spurious Wakeups, the Double Checked Locking Pattern, etc. And at the base is the new Memory-Modell which make the life not easier. The story of things which can go wrong is very long. In this talk I give you a tour through the things which can go wrong and show how you can avoid them.",
+  "title": "Rainer Grimm. Multithreading done right"
+ },
+ "oz5BAFnqDP4": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Rainer Grimm, Programming at compile time"
+ },
+ "rJWSSWYL83U": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Антон Полухин, Как делать не надо: C++ велосипедостроение для профессионалов"
+ },
+ "tGnfh9_5BQs": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Денис Кормалёв | Метаобъектная система Qt"
+ },
+ "tipsMlJK6ek": {
+  "desc": "",
+  "title": "Дмитрий Нестерук, Паттерны проектирования в XXI веке"
+ },
+ "vf9wE9fIb0A": {
+  "desc": "",
+  "title": "Joel Falcou, Boost.SIMD"
+ },
+ "w1IdsYIAyhY": {
+  "desc": "",
+  "title": "Михаил Матросов, Повседневный С++: boost и STL"
+ },
+ "x6DN6DrgSDc": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —\n. . .",
+  "title": "C++ Russia 2017: Сергей Шамбир, Адаптация Promise/A+ для взаимодействия между C++ и Javascript"
+ },
+ "xeplm2p34RQ": {
+  "desc": "",
+  "title": "Александр Фокин, Рефлексия в C++"
+ },
+ "zacEt5ZCVgI": {
+  "desc": "Подробнее о конференции C++ Russia: https://jrg.su/9Sszhd\n— —",
+  "title": "Григорий Демченко | Distributed Portals Using Coroutines"
+ }
+}

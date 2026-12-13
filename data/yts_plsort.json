@@ -1,0 +1,156 @@
+{
+ "query": "https://www.youtube.com/@CppRussiaConf/playlists?view=1&sort=dd&hl=ru",
+ "count": 30,
+ "items": [
+  {
+   "id": "PLZN9ZGiWZoZrS2dsQ9R7qbxu8hYn3oq4J",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Константин Владимиров на C++ Russia"
+  },
+  {
+   "id": "PLZN9ZGiWZoZo0nf4YiABN7Fw30eTh0c19",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia: доклады Антона Полухина"
+  },
+  {
+   "id": "PLZN9ZGiWZoZo5mN-LsyGRfkTdHMEXDVEV",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2025"
+  },
+  {
+   "id": "PLZN9ZGiWZoZqiQVoAXfZy_Wr9MWiU1kKH",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Compiler Meetup №2"
+  },
+  {
+   "id": "PLZN9ZGiWZoZo1iUGxmDNckOc2NZuvzlPL",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2024: партнерские доклады"
+  },
+  {
+   "id": "PLZN9ZGiWZoZpYBO1noA13eKBTxEtq1rR0",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Compiller Meetup"
+  },
+  {
+   "id": "PLZN9ZGiWZoZqrKqBSlz-qGb4AxduDe34-",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2023"
+  },
+  {
+   "id": "PLZN9ZGiWZoZpdqvVdRYjp3YXX-Z-f0liP",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "LLVM Meetup при поддержке C++Russia"
+  },
+  {
+   "id": "PLZN9ZGiWZoZqQo9JKIEAPnS6yo6nf5mTf",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Избранное с C++ Russia"
+  },
+  {
+   "id": "PLZN9ZGiWZoZo4MvdepGdU-6HmGVCf46Eh",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2022: Community Day & активности из главной студии"
+  },
+  {
+   "id": "PLZN9ZGiWZoZqGpW06BGvOgson-ojSm1lT",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2022: партнерские доклады"
+  },
+  {
+   "id": "PLZN9ZGiWZoZoNBjREyWqo3Etfc4JGnkMe",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2022"
+  },
+  {
+   "id": "PLZN9ZGiWZoZq6RXvLRlA8kQpU45RxSVtX",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2021: Community Day & активности из главной студии"
+  },
+  {
+   "id": "PLZN9ZGiWZoZqIsJqUgmMznD68NSsyaAhy",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2021"
+  },
+  {
+   "id": "PLZN9ZGiWZoZqhyBjgdXq4P7LlNaAz1V4o",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "айтяпница"
+  },
+  {
+   "id": "PLZN9ZGiWZoZoqHq5MVAFH1e5QfKs9vQ8T",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Siberia 2021"
+  },
+  {
+   "id": "PLZN9ZGiWZoZqni8MZeRQPvzL44lVhaEpO",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2020 Piter: партнерские доклады"
+  },
+  {
+   "id": "PLZN9ZGiWZoZpzXS_y_1tZJW0OaL-HrU1F",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2020 Piter"
+  },
+  {
+   "id": "PLZN9ZGiWZoZruMY-MlkAd-nHzdP9TfLRC",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2020 Moscow: открытый плейлист"
+  },
+  {
+   "id": "PLZN9ZGiWZoZoQk09P4BXy8r42I-hlCyBP",
+   "type": "LOCKUP_CONTENT_TYPE_PODCAST",
+   "title": "Pure Virtual Cast"
+  },
+  {
+   "id": "PLZN9ZGiWZoZpMJgDtlfMN6CUmL4ysT4G1",
+   "type": "LOCKUP_CONTENT_TYPE_COURSE",
+   "title": "C++ Siberia 2020"
+  },
+  {
+   "id": "PLZN9ZGiWZoZp8_XKK1WMcAt2Dr9-QkfU6",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2019 Piter: открытый плейлист"
+  },
+  {
+   "id": "PLZN9ZGiWZoZo3hYXXOn6NZAi3YzUETzy2",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2019: лучшее"
+  },
+  {
+   "id": "PLZN9ZGiWZoZof_AvWub4hAk6Yg4U5rTpT",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Siberia 2019"
+  },
+  {
+   "id": "PLZN9ZGiWZoZoFa2q0NqD6metQxavT2JYP",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2018"
+  },
+  {
+   "id": "PLZN9ZGiWZoZpCwI_MQQ0TfRUAH0YIR9Bo",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ встречи"
+  },
+  {
+   "id": "PLZN9ZGiWZoZoH3Q-3LXVQicQVyXissTcy",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "Interviews"
+  },
+  {
+   "id": "PLZN9ZGiWZoZoOoswTzuz8nqDwuxXwuThV",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Siberia 2017"
+  },
+  {
+   "id": "PLZN9ZGiWZoZojYik8EdApUgPwa0YM3Yuz",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2017"
+  },
+  {
+   "id": "PLZN9ZGiWZoZp2olvWw-OysBHqIv2ufL3d",
+   "type": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+   "title": "C++ Russia 2016"
+  }
+ ]
+}

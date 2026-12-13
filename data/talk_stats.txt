@@ -1,0 +1,30 @@
+2019.json: talks=29 rec=0 norec=28 unknown=1 desc=28 pdf=16 err=0
+   types={'': 1, 'Доклад': 28}
+   unknown sample: ['Доклады']
+2019_Piter.json: talks=31 rec=0 norec=30 unknown=1 desc=30 pdf=25 err=0
+   types={'': 1, 'Доклад': 30}
+   unknown sample: ['Доклады']
+2020_Moscow.json: talks=37 rec=36 norec=0 unknown=1 desc=36 pdf=19 err=0
+   types={'': 1, 'Доклад': 33, 'Интервью': 2, 'Круглый стол': 1}
+   unknown sample: ['Доклады']
+2020_Piter.json: talks=29 rec=28 norec=0 unknown=1 desc=28 pdf=18 err=0
+   types={'': 1, 'Доклад': 19, 'Интервью': 4, 'Воркшоп': 2, 'Собеседование': 1, 'Обсуждение': 2}
+   unknown sample: ['Доклады']
+2021.json: talks=51 rec=45 norec=5 unknown=1 desc=50 pdf=25 err=0
+   types={'': 1, 'Доклад': 41, 'Обсуждение': 7, 'Собеседование': 2}
+   unknown sample: ['Доклады']
+2022.json: talks=54 rec=53 norec=1 unknown=0 desc=54 pdf=28 err=0
+   types={'Обсуждение': 10, 'Доклад': 35, 'Доклад от партнера': 2, 'Собеседование': 2, 'BOF-сессия от партнера': 1, 'Интервью': 4}
+   unknown sample: []
+2023.json: talks=64 rec=61 norec=3 unknown=0 desc=64 pdf=41 err=0
+   types={'Обсуждение': 8, 'Доклад': 52, 'Интервью': 1, 'Доклад от партнера': 1, 'BOF-сессия': 2}
+   unknown sample: []
+2024.json: talks=51 rec=49 norec=2 unknown=0 desc=51 pdf=37 err=0
+   types={'Обсуждение': 4, 'Доклад': 41, 'Мастер-класс': 1, 'Интервью': 2, 'Игра': 1, 'Доклад от партнера': 1, 'Игра от партнера': 1}
+   unknown sample: []
+2025.json: talks=47 rec=44 norec=3 unknown=0 desc=47 pdf=35 err=0
+   types={'Обсуждение': 6, 'Доклад': 40, 'Игра от партнера': 1}
+   unknown sample: []
+2026.json: talks=50 rec=44 norec=6 unknown=0 desc=50 pdf=24 err=0
+   types={'Обсуждение': 6, 'Доклад': 38, 'Keynote': 1, 'Воркшоп': 4, 'Мастер-класс': 1}
+   unknown sample: []

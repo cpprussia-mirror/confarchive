@@ -1,0 +1,11 @@
+### 814
+#видеозаписи #плюсочетверг Открываем полный плейлист C++ Russia 2025😉 YouTube | 📺 VK Видео
+LINKS: ['https://t.me/cpprussia_channel', 'https://t.me/cpprussia_channel', '?q=%23%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8', '?q=%23%D0%BF%D0%BB%D1%8E%D1%81%D0%BE%D1%87%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D0%B3', 'https://www.youtube.com/playlist?list=PLZN9ZGiWZoZo5mN-LsyGRfkTdHMEXDVEV', 'https://vkvideo.ru/playlist/-77278886_34', 'https://t.me/cpprussia_channel/814', 'https://t.me/cpprussia_channel/814']
+
+### 684
+#видеозаписи В ближайший #плюсочетверг уже будем смотреть не записи старых докладов, а прямой эфир с новыми. Поэтому сегодня — внеочередной плюсодень: открываем полный плейлист записей предыдущей конференции!YouTube | VK Видео
+LINKS: ['https://t.me/cpprussia_channel', 'https://t.me/cpprussia_channel', 'https://t.me/cpprussia_channel/684', '?q=%23%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8', '?q=%23%D0%BF%D0%BB%D1%8E%D1%81%D0%BE%D1%87%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D0%B3', 'https://www.youtube.com/playlist?list=PLZN9ZGiWZoZrKa4De7I9BrBbrfIG0grp2', 'https://vkvideo.ru/playlist/-77278886_32', 'https://t.me/cpprussia_channel/684']
+
+### 614
+#видеозаписи Привет!Мы выложили в открытый доступ записи докладов Compiler Meetup №2, где спикеры рассказали о библиотеках рефлексии и математических методах, лежащих в основе компиляторов. Смотрите видео на удобной платформе — YouTube | VK Видео
+LINKS: ['https://t.me/cpprussia_channel', 'https://t.me/cpprussia_channel', 'https://t.me/cpprussia_channel/614', '?q=%23%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8', 'https://youtube.com/playlist?list=PLZN9ZGiWZoZqiQVoAXfZy_Wr9MWiU1kKH&amp;feature=shared', 'https://vk.com/video/playlist/-77278886_33', 'https://t.me/cpprussia_channel/614']

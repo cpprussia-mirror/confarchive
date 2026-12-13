@@ -1,0 +1,37 @@
+{
+ "playlistId": "PLZN9ZGiWZoZo4MvdepGdU-6HmGVCf46Eh",
+ "title": "C++ Russia 2022: Community Day & активности из главной студии",
+ "count": 6,
+ "items": [
+  {
+   "videoId": "hu7netBtS2U",
+   "title": "Сергей Талантов — Безопасный дизайн на С++",
+   "duration": "58:56"
+  },
+  {
+   "videoId": "SZx930kAKCg",
+   "title": "Кристина Михайленко, Михаил Лукин — Доклад про декомпилятор GPGPU",
+   "duration": "47:00"
+  },
+  {
+   "videoId": "zNbmFRaetTA",
+   "title": "Arno Schödl — A Practical Approach to Error Handling",
+   "duration": "55:32"
+  },
+  {
+   "videoId": "dIY8wxysIuI",
+   "title": "Роман Проскуряков — Голый Rust",
+   "duration": "58:58"
+  },
+  {
+   "videoId": "7l-vGhbllf0",
+   "title": "Сергей Козлов — Украшаем молоток: как автоматизировать разбор проблем в дебаггере",
+   "duration": "59:48"
+  },
+  {
+   "videoId": "3o0pCww4fQw",
+   "title": "Sandor Dargo — Why Сlean Сode is not the Norm?",
+   "duration": "1:01:33"
+  }
+ ]
+}

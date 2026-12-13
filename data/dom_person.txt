@@ -1,0 +1,144 @@
+<div> .PersonContent-module-scss-module__X5rcfa__personContent PersonContent-module-scss-module__ :: Антон ПолухинТехплатформа Екома и Райдтеха ЯндексаПредставитель России в ISO на международ
+  <div> .PersonContent-module-scss-module__X5rcfa__personContent__container :: Антон ПолухинТехплатформа Екома и Райдтеха ЯндексаПредставитель России в ISO на международ
+    <div> .PersonContent-module-scss-module__X5rcfa__personContent__info :: Антон ПолухинТехплатформа Екома и Райдтеха ЯндексаПредставитель России в ISO на международ
+      <div> .PersonContent-module-scss-module__X5rcfa__personContent__leftColumn :: 
+        <div> .PersonContent-module-scss-module__X5rcfa__personContent__avatarWrapper :: 
+          <div> .PersonContent-module-scss-module__X5rcfa__personContent__avatar Avatar-module-scss-module_ :: 
+            <img> .Avatar-module-scss-module__JAPvcW__avatar__image :: 
+      <div> .PersonContent-module-scss-module__X5rcfa__personContent__rightColumn :: Антон ПолухинТехплатформа Екома и Райдтеха ЯндексаПредставитель России в ISO на международ
+        <h1> .PersonContent-module-scss-module__X5rcfa__personContent__heading Heading-module-scss-modul :: Антон Полухин
+        <p> .PersonContent-module-scss-module__X5rcfa__personContent__company PersonCompany-module-scss :: Техплатформа Екома и Райдтеха Яндекса
+        <div> .PersonContent-module-scss-module__X5rcfa__personContent__text :: Представитель России в ISO на международных заседаниях рабочей группы по стандартизации C+
+          <p> . :: Представитель России в ISO на международных заседаниях рабочей группы по стандартизации C+
+          <p> . :: Aвтор Boost-библиотек TypeIndex, DLL, Stacktrace и активный мейнтейнер Any, Conversion, Le
+            <code> . :: TypeIndex
+            <code> . :: DLL
+            <code> . :: Stacktrace
+            <code> . :: Any
+            <code> . :: Conversion
+            <code> . :: LexicalCast
+            <code> . :: Variant
+          <p> . :: Автор книг «Boost C++ Application Development Cookbook» и «Boost C++ Application Developme
+    <div> . :: Выступления в сезоне 2025СпикерСмотреть записьЧему C++ может научиться?Антон ПолухинТехпла
+      <div> .PersonActivities-module-scss-module__jg8l6a__personActivities__current :: Выступления в сезоне 2025СпикерСмотреть записьЧему C++ может научиться?Антон ПолухинТехпла
+        <h2> .PersonActivitiesCurrent-module-scss-module__BSg-qa__personActivitiesCurrent__hiddenHeading :: Выступления в сезоне 2025
+        <ul> .PersonActivitiesCurrent-module-scss-module__BSg-qa__personActivitiesCurrent__list :: СпикерСмотреть записьЧему C++ может научиться?Антон ПолухинТехплатформа Екома и Райдтеха Я
+          <li> .PersonActivitiesCurrent-module-scss-module__BSg-qa__personActivitiesCurrent__item :: СпикерСмотреть записьЧему C++ может научиться?Антон ПолухинТехплатформа Екома и Райдтеха Я
+            <h3> .PersonActivitiesCurrent-module-scss-module__BSg-qa__personActivitiesCurrent__subheading He :: Спикер
+            <ul> .PersonActivitiesList-module-scss-module__0KCA0q__personActivitiesList :: Смотреть записьЧему C++ может научиться?Антон ПолухинТехплатформа Екома и Райдтеха Яндекса
+              <li> . :: Смотреть записьЧему C++ может научиться?Антон ПолухинТехплатформа Екома и Райдтеха Яндекса
+                <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьЧему C++ может научиться?Антон ПолухинТехплатформа Екома и Райдтеха Яндекса
+              <li> . :: Смотреть запись[Не]очевидные оптимизации и паттерны из userverАнтон ПолухинТехплатформа Ек
+                <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть запись[Не]очевидные оптимизации и паттерны из userverАнтон ПолухинТехплатформа Ек
+      <div> . :: Другие выступленияВсе202420232022202120202019Смотреть записьИнтервью с Антоном ПолухинымАн
+        <div> .PersonActivitiesOther-module-scss-module__94Q4jW__personActivitiesOther__header :: Другие выступленияВсе202420232022202120202019
+          <h2> .PersonActivitiesOther-module-scss-module__94Q4jW__personActivitiesOther__heading Heading-m :: Другие выступления
+          <ol> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter :: Все202420232022202120202019
+            <li> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__item :: Все
+              <button> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__button :: Все
+            <li> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__item :: 2024
+              <button> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__button :: 2024
+            <li> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__item :: 2023
+              <button> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__button :: 2023
+            <li> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__item :: 2022
+              <button> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__button :: 2022
+            <li> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__item :: 2021
+              <button> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__button :: 2021
+            <li> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__item :: 2020
+              <button> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__button :: 2020
+            <li> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__item :: 2019
+              <button> .PersonActivitiesFilter-module-scss-module__bkiTQa__personActivitiesFilter__button :: 2019
+        <ul> .PersonActivitiesList-module-scss-module__0KCA0q__personActivitiesList :: Смотреть записьИнтервью с Антоном ПолухинымАнтон ПолухинЯндекс GoПавел НовиковСмотреть зап
+          <li> . :: Смотреть записьИнтервью с Антоном ПолухинымАнтон ПолухинЯндекс GoПавел Новиков
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьИнтервью с Антоном ПолухинымАнтон ПолухинЯндекс GoПавел Новиков
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Смотреть запись
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Интервью с Антоном ПолухинымАнтон ПолухинЯндекс GoПавел Новиков
+                <div> . :: Интервью с Антоном Полухиным
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс GoПавел Новиков
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: 
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: 
+          <li> . :: Смотреть записьГрязные C++ трюки из userver и BoostАнтон ПолухинЯндекс GoАльфаСложность -П
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьГрязные C++ трюки из userver и BoostАнтон ПолухинЯндекс GoАльфаСложность -П
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Смотреть запись
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Грязные C++ трюки из userver и BoostАнтон ПолухинЯндекс Go
+                <div> . :: Грязные C++ трюки из userver и Boost
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс Go
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: АльфаСложность -Практичный C++
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: АльфаСложность -
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__topics TalkTopicsList-module- :: Практичный C++
+          <li> . :: Смотреть записьC++ трюки из userverАнтон ПолухинЯндекс GoЗал 1Сложность -Практичный C++
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьC++ трюки из userverАнтон ПолухинЯндекс GoЗал 1Сложность -Практичный C++
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Смотреть запись
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: C++ трюки из userverАнтон ПолухинЯндекс Go
+                <div> . :: C++ трюки из userver
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс Go
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Зал 1Сложность -Практичный C++
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: Зал 1Сложность -
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__topics TalkTopicsList-module- :: Практичный C++
+          <li> . :: Смотреть записьМонолит vs Микросервисы, и Как эффективно работать с последними в C++Антон 
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьМонолит vs Микросервисы, и Как эффективно работать с последними в C++Антон 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Смотреть запись
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Монолит vs Микросервисы, и Как эффективно работать с последними в C++Антон ПолухинЯндекс G
+                <div> . :: Монолит vs Микросервисы, и Как эффективно работать с последними в C++
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс Go
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Сложность -Практичный C++
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: Сложность -
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__topics TalkTopicsList-module- :: Практичный C++
+          <li> . :: Смотреть записьИнтервью с Антоном ПолухинымАнтон ПолухинЯндекс GoПавел ФилоновНезависимый 
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьИнтервью с Антоном ПолухинымАнтон ПолухинЯндекс GoПавел ФилоновНезависимый 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Смотреть запись
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Интервью с Антоном ПолухинымАнтон ПолухинЯндекс GoПавел ФилоновНезависимый консультант
+                <div> . :: Интервью с Антоном Полухиным
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс GoПавел ФилоновНезависимый консультант
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: 
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: 
+          <li> . :: Смотреть записьАнатомия асинхронных движковАнтон ПолухинЯндекс GoСложность -
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьАнатомия асинхронных движковАнтон ПолухинЯндекс GoСложность -
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Смотреть запись
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Анатомия асинхронных движковАнтон ПолухинЯндекс Go
+                <div> . :: Анатомия асинхронных движков
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс Go
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Сложность -
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: Сложность -
+          <li> . :: Смотреть записьНастоящее и будущее copy elisionРоман РусяевSamsungАнтон ПолухинЯндекс.Такс
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Смотреть записьНастоящее и будущее copy elisionРоман РусяевSamsungАнтон ПолухинЯндекс.Такс
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Смотреть запись
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Смотреть запись
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Настоящее и будущее copy elisionРоман РусяевSamsungАнтон ПолухинЯндекс.Такси
+                <div> . :: Настоящее и будущее copy elision
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Роман РусяевSamsungАнтон ПолухинЯндекс.Такси
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Сложность -
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: Сложность -
+          <li> . :: Не записывалосьC++ трюки из ТаксиАнтон ПолухинЯндекс.ТаксиСложность -
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Не записывалосьC++ трюки из ТаксиАнтон ПолухинЯндекс.ТаксиСложность -
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Не записывалось
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Не записывалось
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: C++ трюки из ТаксиАнтон ПолухинЯндекс.Такси
+                <div> . :: C++ трюки из Такси
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс.Такси
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Сложность -
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: Сложность -
+          <li> . :: Не записывалосьНезаменимый С++Антон ПолухинЯндекс.ТаксиСложность -
+            <article> .TalkCard-module-scss-module__sDcySW__talkCard TalkCardContent-module-scss-module__G0GiKW__ :: Не записывалосьНезаменимый С++Антон ПолухинЯндекс.ТаксиСложность -
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__header :: Не записывалось
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__details :: Не записывалось
+                <button> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__favoritesButton FavoritesButt :: 
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__main :: Незаменимый С++Антон ПолухинЯндекс.Такси
+                <div> . :: Незаменимый С++
+                <ul> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__persons TalkCardPersons-modul :: Антон ПолухинЯндекс.Такси
+              <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__footer :: Сложность -
+                <div> .TalkCardContent-module-scss-module__G0GiKW__talkCardContent__info TalkInfo-module-scss-mod :: Сложность -

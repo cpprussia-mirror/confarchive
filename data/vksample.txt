@@ -1,0 +1,28 @@
+LLVM MemProf и методы профилирования памяти | https://vkvideo.ru/video-77278886_456239962 | post=738
+Чему C++ может научиться? | https://vkvideo.ru/video-77278886_456239974 | post=733
+Entity Component System вместо классического ООП в C++ | https://vkvideo.ru/video-77278886_456239969 | post=750
+Parallel Range Algorithms | https://vkvideo.ru/video-77278886_456239967 | post=767
+Нетривиальные SIMD-алгоритмы (в картинках) | https://vkvideo.ru/video-77278886_456239963 | post=638
+[Не]очевидные оптимизации и паттерны из userver | https://vkvideo.ru/video-77278886_456239981 | post=635
+Замеряем производительность для высоконагруженных проектов с | https://vkvideo.ru/video-77278886_456239989 | post=760
+Как компиляторы на основе LLVM моделируют неопределенное пов | https://vkvideo.ru/video-77278886_456239985 | post=762
+Системы сборки для C++ проектов | https://vkvideo.ru/video-77278886_456239982 | post=727
+Алгоритм массово-параллельной работы с сокетами для C++ | https://vkvideo.ru/video-77278886_456239978 | post=729
+Уроки кодогенерации JSON Schema | https://vkvideo.ru/video-77278886_456239983 | post=768
+Оптимизации Unreal Engine под Oculus Quest | https://vkvideo.ru/video-77278886_456239987 | post=770
+Video Games Profiling and Beyond | https://vkvideo.ru/video-77278886_456239990 | post=759
+В Asio за корутинами | https://vkvideo.ru/video-77278886_456239979 | post=736
+Вам точно нужно многопоточное программирование? | https://vkvideo.ru/video-77278886_456239986 | post=735
+Code reordering для compute-bound задач на примере CUDA: огр | https://vkvideo.ru/video-77278886_456239977 | post=754
+Range views: детали реализации, неочевидное поведение и влия | https://vkvideo.ru/video-77278886_456239988 | post=740
+Лицензии ПО: теория, которая спасает от финансовых катастроф | https://vkvideo.ru/video-77278886_456239984 | post=786
+Еще один "LRU" кэш | https://vkvideo.ru/video-77278886_456240043 | post=515
+Ржавеющие плюсы: как внедрять современные проверки С++ в про | https://vkvideo.ru/video-77278886_456240003 | post=739
+Как заставить шаблоны компилироваться быстро и выглядеть опр | https://vkvideo.ru/video-77278886_456239997 | post=731
+Branch prediction, или Откуда процессор берет производительн | https://vkvideo.ru/video-77278886_456239994 | post=734
+Роль C++ в архитектуре современных платформ машинного обучен | https://vkvideo.ru/video-77278886_456239993 | post=757
+2026 Верификация конкурентных структур данных на C++ | https://vkvideo.ru/video-77278886_456240020
+2026 Производительность языка Rust | https://vkvideo.ru/video-77278886_456240019
+2026 Почти прикладная рефлексия: формализуем паттерны программиро | https://vkvideo.ru/video-77278886_456240022
+2026 Векторизация в C++: от ассемблерных вставок к переносимой пр | https://vkvideo.ru/video-77278886_456240030
+2026 Стратегии слияния (compaction strategies) в LSM-деревьях | https://vkvideo.ru/video-77278886_456240057

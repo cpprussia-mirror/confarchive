@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="C++ Russia 2015–2026 — архив конференции: доклады, описания, презентации и видеозаписи.">
+<title>C++ Russia — архив конференций 2015–2026</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.2.1/ol.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232f5bff'/><text x='50' y='68' font-size='46' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'>C++</text></svg>">
+</head>
+<body>
+<a class="skip" href="#app" data-i18n="skip">К содержанию</a>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="#/ru" id="brand">
+      <span class="brand__mark">C++</span>
+      <span class="brand__text">
+        <strong>C++ Russia</strong>
+        <small data-i18n="brandSub">архив 2015–2026</small>
+      </span>
+    </a>
+
+    <nav class="yearnav" id="yearNav" aria-label="Годы"></nav>
+
+    <div class="tools">
+      <a class="iconbtn" id="mapBtn" href="#/ru/map" aria-label="Карта" title="Карта">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg>
+      </a>
+      <button class="iconbtn" id="searchBtn" type="button" aria-label="Поиск" title="Поиск">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="pill" id="langBtn" type="button" aria-label="Switch language">EN</button>
+      <button class="iconbtn" id="themeBtn" type="button" aria-label="Тема" title="Тема">
+        <svg class="ico-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></g></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="searchbar" id="searchbar" hidden>
+    <div class="searchbar__inner">
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Поиск по докладам и спикерам…">
+      <button class="iconbtn" id="searchClose" type="button" aria-label="Закрыть поиск">✕</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <p data-i18n="footerAbout">Неофициальное зеркало архива конференции C++ Russia. Собрано из публичных источников: cppconf.ru, YouTube-канала @CppRussiaConf и VK.</p>
+    <p class="footer__links">
+      <a href="https://cppconf.ru/archive/" target="_blank" rel="noopener">cppconf.ru/archive</a>
+      <a href="https://www.youtube.com/@CppRussiaConf" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://vk.ru/cpp_russia" target="_blank" rel="noopener">VK</a>
+      <span id="buildInfo"></span>
+    </p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript><div class="noscript">Для работы зеркала нужен JavaScript.</div></noscript>
+
+<script src="data.js"></script>
+<script src="venues.js"></script>
+<script src="photos.js"></script>
+<script src="people.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/ol@10.2.1/dist/ol.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

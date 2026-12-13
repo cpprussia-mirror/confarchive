@@ -1,0 +1,77 @@
+{
+ "playlistId": "PLZN9ZGiWZoZq3nObp2P8BJvsCc639tYSd",
+ "title": "C++ Russia 2015",
+ "count": 14,
+ "items": [
+  {
+   "videoId": "dr9sxBNrEGc",
+   "title": "Sean Parent | Keynote talk at C++ Russia, 2015",
+   "duration": "2:03:56"
+  },
+  {
+   "videoId": "-3TOGyTsI8s",
+   "title": "Андрей Карпов | Цена ошибки",
+   "duration": "1:02:58"
+  },
+  {
+   "videoId": "tGnfh9_5BQs",
+   "title": "Денис Кормалёв | Метаобъектная система Qt",
+   "duration": "34:54"
+  },
+  {
+   "videoId": "IwaCOTRRr1E",
+   "title": "Ivan Čukić | Natural Task Scheduling Using Futures and Continuations",
+   "duration": "52:41"
+  },
+  {
+   "videoId": "0GONPPWMODU",
+   "title": "Антон Полухин | Библиотека Boost с нуля на примере Boost.DLL",
+   "duration": "25:53"
+  },
+  {
+   "videoId": "k_QQLwx4DPk",
+   "title": "Guntram Berti | Generic programming",
+   "duration": "58:56"
+  },
+  {
+   "videoId": "zacEt5ZCVgI",
+   "title": "Григорий Демченко | Distributed Portals Using Coroutines",
+   "duration": "49:25"
+  },
+  {
+   "videoId": "fJ4WzUPCT7k",
+   "title": "Mikhail Matrosov | С++ without new and delete",
+   "duration": "53:07"
+  },
+  {
+   "videoId": "EqbfYRNwNqs",
+   "title": "Константин Облаков | Практика Lock-free. RealTime-сервер",
+   "duration": "1:05:45"
+  },
+  {
+   "videoId": "OmJN9j8tRV0",
+   "title": "Виктор Петров, Сергей Анпилов Практика использования Dependency Injection",
+   "duration": "58:44"
+  },
+  {
+   "videoId": "14PK7ji2LkA",
+   "title": "Дмитрий Нестерук. Конверсия управляемых языков в С++",
+   "duration": "57:28"
+  },
+  {
+   "videoId": "Fnp6CqYm5HY",
+   "title": "Zoltan Porkolab. Debugging and Profiling C++ Template Metaprograms",
+   "duration": "56:01"
+  },
+  {
+   "videoId": "okGWhJT1KRI",
+   "title": "Rainer Grimm. Multithreading done right",
+   "duration": "54:06"
+  },
+  {
+   "videoId": "SjtjLTioxaY",
+   "title": "Максим Хижинский | Конкурентные ассоциативные контейнеры",
+   "duration": "2:08:50"
+  }
+ ]
+}

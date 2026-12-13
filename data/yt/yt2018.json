@@ -1,0 +1,177 @@
+{
+ "playlistId": "PLZN9ZGiWZoZoFa2q0NqD6metQxavT2JYP",
+ "title": "C++ Russia 2018",
+ "count": 34,
+ "items": [
+  {
+   "videoId": "aI64OFHJDc4",
+   "title": "C++ Russia 2018: Jon Kalb,  C++ Today: The Beast is Back",
+   "duration": "1:38:35"
+  },
+  {
+   "videoId": "OI0YFgEscGQ",
+   "title": "C++ Russia 2018: Arno Schödl,  From Iterators To Ranges",
+   "duration": "55:45"
+  },
+  {
+   "videoId": "tO_drboJfxs",
+   "title": "C++ Russia 2018: Jonathan Boccara,  105 STL Algorithms in Less Than an Hour",
+   "duration": "56:48"
+  },
+  {
+   "videoId": "dY9CFugqXmo",
+   "title": "C++ Russia 2018:  Viktor Kirilov,  Interactive C++ Compilation (REPL): The Lean Way",
+   "duration": "35:54"
+  },
+  {
+   "videoId": "RKjvIZQO71c",
+   "title": "C++ Russia 2018:  Victor Ciura,  Enough string_view to hang ourselves",
+   "duration": "46:47"
+  },
+  {
+   "videoId": "CGwk3i1bGQI",
+   "title": "C++ Russia 2018:  Andrei Alexandrescu, Expect the expected",
+   "duration": "1:20:24"
+  },
+  {
+   "videoId": "-s0zYXGCfJk",
+   "title": "C++ Russia 2018:  Borislav Stanimirov,  DynaMix: A New Take on Polymorphism",
+   "duration": "54:33"
+  },
+  {
+   "videoId": "5dL-fqrg1ZE",
+   "title": "C++ Russia 2018:  Mikhail Matrosov,  Versatile C++ applied",
+   "duration": "1:07:49"
+  },
+  {
+   "videoId": "VHZPcz8HwZs",
+   "title": "C++ Russia 2018: Александр Гранин,  Функциональный подход к Software Transactional Memory",
+   "duration": "59:09"
+  },
+  {
+   "videoId": "-D6tMUBFIC4",
+   "title": "C++ Russia 2018: Vadim Vinnik, Collection Processing. Single essence, multiple manifestations",
+   "duration": "51:58"
+  },
+  {
+   "videoId": "aN2MBmR6B3g",
+   "title": "C++ Russia 2018:  Дмитрий Банщиков,  Разделяемые библиотеки без внешних зависимостей",
+   "duration": "36:48"
+  },
+  {
+   "videoId": "mhiAXYprh34",
+   "title": "C++ Russia 2018:  Илья Шишков,  Как научить языку C++: опыт создания курсов на Coursera",
+   "duration": "55:59"
+  },
+  {
+   "videoId": "JygTADfFQ2U",
+   "title": "C++ Russia 2018: Иван Пономарёв, Crash репорты Android NDK",
+   "duration": "54:34"
+  },
+  {
+   "videoId": "i87W3KyZgPw",
+   "title": "C++ Russia 2018:  Фёдор Короткий, Память – идеальная абстракция",
+   "duration": "50:14"
+  },
+  {
+   "videoId": "dFquxC6qTSA",
+   "title": "C++ Russia 2018:: Алексей Салмин , Memory Management Tips & Tricks",
+   "duration": "1:05:35"
+  },
+  {
+   "videoId": "ULkwKsag0Yk",
+   "title": "C++ Russia 2018:  Herb Sutter, New in C++20: The spaceship operator",
+   "duration": "37:40"
+  },
+  {
+   "videoId": "e51Fr42EV9c",
+   "title": "C++ Russia 2018:  Анастасия Казакова,  Отладка кода на C++, без запуска и компиляции",
+   "duration": "56:07"
+  },
+  {
+   "videoId": "04eXK4dMB1I",
+   "title": "C++ Russia 2018:  Евгений Лукьянец,  Сборка в Docker с использованием Conan",
+   "duration": "54:02"
+  },
+  {
+   "videoId": "kUbWYdlS9v0",
+   "title": "C++ Russia 2018:  Денис Панин,  Практическое метапрограммирование: пишем гетерогенную хэш-таблицу",
+   "duration": "38:15"
+  },
+  {
+   "videoId": "uOtYE3RLm2A",
+   "title": "C++ Russia 2018: Дмитрий Соколов,  Кодогенерация как рефлексия для бедных",
+   "duration": "46:26"
+  },
+  {
+   "videoId": "YyUEVTXhYt4",
+   "title": "C++ Russia 2018: Давид Вандевур, Рефлексивное метапрограммирование в C++",
+   "duration": "1:52:15"
+  },
+  {
+   "videoId": "VPOdXExEOXA",
+   "title": "C++ Russia 2018:  Dietmar Kühl, Concept Based Testing",
+   "duration": "50:16"
+  },
+  {
+   "videoId": "1Icr9ht_hhk",
+   "title": "C++ Russia 2018:  Simon Brand,  Modern C++ Parallelism from CPU to GPU",
+   "duration": "53:08"
+  },
+  {
+   "videoId": "QU63wpGBvjE",
+   "title": "C++ Russia 2018:  Андрей Карпов, Эффективный C++ (Маерс тут ни при чём :)",
+   "duration": "1:00:13"
+  },
+  {
+   "videoId": "g7dno0SupKY",
+   "title": "C++ Russia 2018:  Иван Пузыревский, Асинхронность в программировании",
+   "duration": "56:00"
+  },
+  {
+   "videoId": "hGaZ0gr1bh8",
+   "title": "C++ Russia 2018:  Павел Булатов,  Переход на WebAssembly: стоит ли игра свеч?",
+   "duration": "1:00:14"
+  },
+  {
+   "videoId": "nnGSa883Mhw",
+   "title": "C++ Russia 2018:  Дмитрий Кожевников,  Подводные камни CMake и где они обитают",
+   "duration": "50:47"
+  },
+  {
+   "videoId": "AkzFp6PW5iA",
+   "title": "C++ Russia 2018:  Сергей Шамбир,  Когда хорош процедурный C++",
+   "duration": "51:00"
+  },
+  {
+   "videoId": "gtSxEMTubbE",
+   "title": "C++ Russia 2018:  Евгений Зуев,  Semantic API for C++ programms",
+   "duration": "58:36"
+  },
+  {
+   "videoId": "dZyH01tyIsA",
+   "title": "C++ Russia 2018:  Ivan Čukić, 2020: A void_t odyssey",
+   "duration": "38:55"
+  },
+  {
+   "videoId": "eW9HMpzCFdE",
+   "title": "C++ Russia 2018:  Евгений Охотников,  Акторы на C++: стоило ли оно того?",
+   "duration": "45:28"
+  },
+  {
+   "videoId": "oHA1W2OJgXA",
+   "title": "C++ Russia 2018:  Rainer Grimm,  Best Practices for Concurrency in Modern C++",
+   "duration": "53:31"
+  },
+  {
+   "videoId": "BOHewKTd1DE",
+   "title": "C++ Russia 2018:  Алексей Малов,  Опыт применения современного C++ в разработке desktop-приложений",
+   "duration": "1:01:10"
+  },
+  {
+   "videoId": "ORygHFn2uJk",
+   "title": "C++ Russia 2018:  Сергей Васильев,  Статический анализ: ищем ошибки... и уязвимости?",
+   "duration": "33:41"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "playlistId": "PLZN9ZGiWZoZq6RXvLRlA8kQpU45RxSVtX",
+ "title": "C++ Russia 2021: Community Day & активности из главной студии",
+ "count": 15,
+ "items": [
+  {
+   "videoId": "2jy1oMg7hRE",
+   "title": "Андрей Давыдов — Фоновыe задачи: Управления ресурсами и отмена",
+   "duration": "1:00:36"
+  },
+  {
+   "videoId": "HH_kDjN-7yI",
+   "title": "Greg Law, Mark Williamson — Getting the most out of GDB",
+   "duration": "1:03:33"
+  },
+  {
+   "videoId": "p2VJMoQRhIU",
+   "title": "Елена Степанова — (ab)using enum",
+   "duration": "13:34"
+  },
+  {
+   "videoId": "XSUy0wsWsGM",
+   "title": "Павел Филонов, Александр Гранин — Техническое интервью, архитектурная секция",
+   "duration": "59:52"
+  },
+  {
+   "videoId": "TUnonqlbZII",
+   "title": "Александр Воронков — Почему vcpkg не Conan",
+   "duration": "57:20"
+  },
+  {
+   "videoId": "u4_JAn83FJQ",
+   "title": "Павел Новиков — Веселье с type erasure",
+   "duration": "57:33"
+  },
+  {
+   "videoId": "wiDth6k3vp0",
+   "title": "Phil Nash — Zen and the art of code lifecycle maintenance",
+   "duration": "58:37"
+  },
+  {
+   "videoId": "t7WFXqqKVaM",
+   "title": "Владимир Вишневский, Игнат Ворошилов, Кирилл Тихонов — Разговор о С++ в Embedded",
+   "duration": "55:23"
+  },
+  {
+   "videoId": "elmfioe8rSI",
+   "title": "Александр Воронков — CMake 2.x давно пора закапывать",
+   "duration": "20:10"
+  },
+  {
+   "videoId": "l4CAVQBgeYM",
+   "title": "Константин Осипов, Алексей Миловидов, Андрей Аксенов, Павел Филонов — Разговор о С++ в базах данных",
+   "duration": "55:00"
+  },
+  {
+   "videoId": "WaRwYC7i3Vc",
+   "title": "Михаил Матросов, Олег Фатхиев, Артём Верхоглядов, Павел Филонов — Разговор о С++ в HFT",
+   "duration": "53:30"
+  },
+  {
+   "videoId": "oXEByiQVLKc",
+   "title": "Кирилл Шабордин, Владимир Атаманов, Андрей Аксенов и Александр Пирогов — Разговор о С++ в GameDev",
+   "duration": "54:56"
+  },
+  {
+   "videoId": "QmtZ1hBcfiI",
+   "title": "Алексей Веселовский, Евгений Зуев, Павел Косов — Разговор в студии о С++ в компиляторах",
+   "duration": "58:16"
+  },
+  {
+   "videoId": "oSy8AZo9grU",
+   "title": "Сергей Талантов — Ошибки С++, приводящие к уязвимостям, и их митигация на KasperskyOS",
+   "duration": "58:19"
+  },
+  {
+   "videoId": "8AKx6PZydCI",
+   "title": "Егор Суворов, Илья Шишков — Техническое интервью, алгоритмическая секция",
+   "duration": "50:09"
+  }
+ ]
+}

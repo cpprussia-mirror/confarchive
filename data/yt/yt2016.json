@@ -1,0 +1,132 @@
+{
+ "playlistId": "PLZN9ZGiWZoZp2olvWw-OysBHqIv2ufL3d",
+ "title": "C++ Russia 2016",
+ "count": 25,
+ "items": [
+  {
+   "videoId": "4TbZquEXTkI",
+   "title": "Антон Полухин, Немного о Boost",
+   "duration": "55:34"
+  },
+  {
+   "videoId": "vf9wE9fIb0A",
+   "title": "Joel Falcou, Boost.SIMD",
+   "duration": "51:21"
+  },
+  {
+   "videoId": "EZ98Hx3qIXA",
+   "title": "Дмитрий Демчук. Кроссплатформенный краш-репорт",
+   "duration": "50:01"
+  },
+  {
+   "videoId": "AiZlmEZcfns",
+   "title": "Антон Наумович, Система автоматической крэш-аналитики своими средствами",
+   "duration": "44:55"
+  },
+  {
+   "videoId": "ACW-7dktyDk",
+   "title": "Дмитрий Кашицын, Троллейбус из буханки: алиасинг и векторизация в LLVM",
+   "duration": "55:16"
+  },
+  {
+   "videoId": "bEaQD5dn8FE",
+   "title": "Никита Глушков, К вопросу о реализации кроссплатформенных фреймворков",
+   "duration": "1:19:55"
+  },
+  {
+   "videoId": "_G2WeY186Ic",
+   "title": "Антон Нонко, Классические строки в C++",
+   "duration": "14:12"
+  },
+  {
+   "videoId": "w1IdsYIAyhY",
+   "title": "Михаил Матросов, Повседневный С++: boost и STL",
+   "duration": "1:05:23"
+  },
+  {
+   "videoId": "0ERu5kxxZQw",
+   "title": "Александр Тарасенко, Использование python для автоматизации отладки С/C++ кода в Windows",
+   "duration": "1:08:51"
+  },
+  {
+   "videoId": "Rld9g5TfY6M",
+   "title": "Dori Exterman, Considerations for choosing the parallel computing strategy that fits your needs",
+   "duration": "1:03:00"
+  },
+  {
+   "videoId": "liFUYw9jA3s",
+   "title": "Павел Довгалюк, Обратная отладка",
+   "duration": "38:33"
+  },
+  {
+   "videoId": "-eKQQhiWbs4",
+   "title": "Борис Сазонов, RAII потоки и CancellationToken в C++",
+   "duration": "1:00:34"
+  },
+  {
+   "videoId": "iKrnGSkWPnw",
+   "title": "Александр Гранин, Функциональная 'Жизнь': параллельные клеточные автоматы и комонады в C++",
+   "duration": "57:24"
+  },
+  {
+   "videoId": "tipsMlJK6ek",
+   "title": "Дмитрий Нестерук, Паттерны проектирования в XXI веке",
+   "duration": "58:52"
+  },
+  {
+   "videoId": "SfE_fi1BbhI",
+   "title": "Алексей Кутумов, Вектор с нуля",
+   "duration": "59:02"
+  },
+  {
+   "videoId": "Re6DS5Ff0uE",
+   "title": "Kirk Shoop, Adding async algorithms to std",
+   "duration": "1:41:29"
+  },
+  {
+   "videoId": "bgl713hTPu8",
+   "title": "Руслан Муллахметов, Открытый и неинтрузивный менеджер зависимостей для С++",
+   "duration": "28:34"
+  },
+  {
+   "videoId": "N5YqwKczhVI",
+   "title": "Дмитрий Копляров , Потокобезопасные сигналы в C++",
+   "duration": "47:13"
+  },
+  {
+   "videoId": "2_izKJADpig",
+   "title": "Антон Семенченко, Сравнительный анализ инструментов Mock-ирования в C++ в примерах",
+   "duration": "1:00:40"
+  },
+  {
+   "videoId": "JdytlNnsGeA",
+   "title": "Яна Нестеренкова, Избегая синхронизации",
+   "duration": "1:01:28"
+  },
+  {
+   "videoId": "Y76-u18NEKI",
+   "title": "Илья Шишков, Принципы создания тестируемого кода",
+   "duration": "58:48"
+  },
+  {
+   "videoId": "dDm8odp8PnA",
+   "title": "Андрей Карпов, Приватные байки от разработчиков анализатора кода",
+   "duration": "1:00:40"
+  },
+  {
+   "videoId": "cwqLNkXGQKs",
+   "title": "Юрий Ефимочев, Компилируемые в реальном времени DSL для С++",
+   "duration": "52:55"
+  },
+  {
+   "videoId": "xeplm2p34RQ",
+   "title": "Александр Фокин, Рефлексия в C++",
+   "duration": "53:19"
+  },
+  {
+   "videoId": "Ts-1mWBmTNE",
+   "title": "Гор Нишанов, C++ Coroutines – a negative overhead abstraction",
+   "duration": "2:00:58"
+  }
+ ]
+}
