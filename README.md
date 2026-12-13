@@ -1,3 +1,5 @@
+[![Build and deploy](https://github.com/cpprussia-mirror/confarchive/actions/workflows/pages.yml/badge.svg)](https://github.com/cpprussia-mirror/confarchive/actions/workflows/pages.yml)
+
 # C++ Russia — архив конференции (зеркало)
 
 Статическое зеркало архива C++ Russia 2015–2026: все сезоны, доклады, описания,
@@ -68,3 +70,4 @@ Workflow `.github/workflows/pages.yml` на каждый пуш в `main`:
 
 Сайт не копирует PDF, видео и фотографии: ссылки и изображения ведут на
 первоисточники. Карта — OpenLayers + тайлы Esri (нужен интернет).
+
