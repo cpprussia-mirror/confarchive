@@ -4,25 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>C++ Russia: судьба конференции и живость сообщества</title>
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('cpprussia.theme'); } catch (e) {}
+  var system = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', saved || system);
+})();
+</script>
 <style>
   :root {
     --bg: #050b0e;
-    --panel: #0d1612;
-    --panel2: #111c16;
-    --line: #1e2c23;
-    --text: #e9f1ea;
-    --muted: #9bb0a2;
+    --panel: #121815;
+    --panel2: #1a211c;
+    --line: #253028;
+    --text: #f1f7ef;
+    --muted: #9fb1a1;
     --accent: #85d553;
-    --accent2: #4fbf7a;
+    --accent2: #3fae4a;
     --amber: #f0b429;
     --blue: #6cb8ff;
+    --accent-contrast: #07130a;
+    --map-land: #101c15;
+    --map-border: #3d5c46;
+    --map-grid: #16221a;
+    --map-note: #5c6f61;
+    --map-dot: #2a3a2f;
+    --map-dot-stroke: #3a4d3f;
+    --map-dot-active-stroke: #dff5cf;
+    --glow: rgba(133, 213, 83, .10);
     --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  html[data-theme="light"] {
+    --bg: #f4f8f1;
+    --panel: #ffffff;
+    --panel2: #edf4e8;
+    --line: #dce7d6;
+    --text: #0c1710;
+    --muted: #57685b;
+    --accent: #1f7a33;
+    --accent2: #0f5f1e;
+    --amber: #a15c00;
+    --blue: #1f6fd0;
+    --accent-contrast: #ffffff;
+    --map-land: #eaf3e4;
+    --map-border: #9fba97;
+    --map-grid: #e0ecd9;
+    --map-note: #7c8f80;
+    --map-dot: #b9cbb8;
+    --map-dot-stroke: #8fa88f;
+    --map-dot-active-stroke: #ffffff;
+    --glow: rgba(31, 122, 51, .10);
   }
   * { box-sizing: border-box; }
   html, body { height: 100%; }
   body {
     margin: 0;
-    background: radial-gradient(circle at 80% 10%, #14251a 0%, var(--bg) 55%);
+    background-color: var(--bg);
+    background-image: radial-gradient(circle at 80% 10%, color-mix(in srgb, var(--accent) 8%, var(--bg)) 0%, var(--bg) 55%);
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     overflow: hidden;
@@ -57,24 +96,24 @@
   }
   .hero::before {
     content: ""; position: absolute; inset: 0; z-index: -2;
-    background: radial-gradient(circle at 20% 30%, #1c3322 0%, transparent 55%);
+    background: radial-gradient(circle at 20% 30%, color-mix(in srgb, var(--accent) 9%, transparent) 0%, transparent 55%);
   }
   .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .stat {
-    border: 1px solid var(--line); background: rgba(13,22,18,.82);
+    border: 1px solid var(--line); background: var(--panel);
     border-radius: 14px; padding: 12px 16px; min-width: 130px;
   }
   .stat b { display: block; font-size: 26px; color: var(--accent); line-height: 1.1; }
   .stat span { font-size: 12px; color: var(--muted); }
 
   .hero-sub { margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap; }
-  .pill { border: 1px solid var(--line); padding: 7px 12px; border-radius: 999px; font-size: 12.5px; color: var(--muted); background: rgba(13,22,18,.7); }
+  .pill { border: 1px solid var(--line); padding: 7px 12px; border-radius: 999px; font-size: 12.5px; color: var(--muted); background: var(--panel); }
   .pill b { color: var(--text); }
 
   .cols { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; margin-top: 10px; }
   .cols.two { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .card {
-    border: 1px solid var(--line); background: rgba(13,22,18,.85);
+    border: 1px solid var(--line); background: var(--panel);
     border-radius: 16px; padding: 16px 18px;
   }
   .card p { color: var(--muted); font-size: 14px; line-height: 1.45; }
@@ -117,7 +156,7 @@
   th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding: 8px 10px; border-bottom: 1px solid var(--line); }
   td { padding: 9px 10px; border-bottom: 1px solid var(--line); font-size: 13.5px; vertical-align: top; }
   td b { color: var(--text); }
-  tr:hover td { background: rgba(133,213,83,.04); }
+  tr:hover td { background: color-mix(in srgb, var(--accent) 6%, transparent); }
   .tag { display: inline-block; font-size: 10.5px; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); margin-right: 4px; white-space: nowrap; }
   .tag.g { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
   .tag.a { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 40%, transparent); }
@@ -130,10 +169,24 @@
   .map-layout { display: grid; grid-template-columns: minmax(0,1fr) 330px; gap: 14px; margin-top: 4px; }
   .mapbox { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 8px; position: relative; }
   #geoMap { width: 100%; height: auto; aspect-ratio: 900 / 500; display: block; }
-  .country { fill: #101c15; stroke: #3d5c46; stroke-width: 0.9; vector-effect: non-scaling-stroke; }
+  .country { fill: var(--map-land); stroke: var(--map-border); stroke-width: 0.9; vector-effect: non-scaling-stroke; }
+  .gridline { stroke: var(--map-grid); stroke-width: 1; }
+  .mapnote { fill: var(--map-note); font-size: 11px; }
+  html[data-theme="light"] .hero-photo { opacity: .10; filter: saturate(.6) contrast(1.02) brightness(1.05); }
+  a { color: var(--accent); }
+  .theme-btn {
+    position: fixed; top: 18px; right: 22px; z-index: 30;
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid var(--line); background: var(--panel); color: var(--text);
+    display: grid; place-items: center; cursor: pointer; padding: 0;
+  }
+  .theme-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .ico-moon { display: none; }
+  html[data-theme="dark"] .ico-sun { display: none; }
+  html[data-theme="dark"] .ico-moon { display: block; }
   .city { cursor: default; }
-  .city-dot { fill: #2a3a2f; stroke: #3a4d3f; stroke-width: 1; transition: fill .25s, stroke .25s; }
-  .city.on .city-dot { fill: var(--accent); stroke: #dff5cf; stroke-width: 2; }
+  .city-dot { fill: var(--map-dot); stroke: var(--map-dot-stroke); stroke-width: 1; transition: fill .25s, stroke .25s; }
+  .city.on .city-dot { fill: var(--accent); stroke: var(--map-dot-active-stroke); stroke-width: 2; }
   .city-ring { fill: none; stroke: var(--accent); stroke-width: 1.5; opacity: 0; }
   .city.on .city-ring { animation: pulse 1.7s ease-out infinite; }
   @keyframes pulse { 0% { opacity: .7; r: 7; } 100% { opacity: 0; r: 24; } }
@@ -142,9 +195,10 @@
   .geo-controls { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
   .geo-controls input[type=range] { flex: 1; accent-color: var(--accent); }
   .geo-controls button {
-    background: var(--accent); color: #06130a; border: 0; border-radius: 10px;
+    background: var(--accent); color: var(--accent-contrast); border: 0; border-radius: 10px;
     padding: 8px 14px; font-weight: 700; cursor: pointer; font-size: 13px;
   }
+  .geo-controls button:disabled { opacity: .35; cursor: default; }
   .geo-year { font-family: var(--mono); font-size: 26px; color: var(--accent); min-width: 64px; text-align: center; }
   .geolist { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 14px; overflow-y: auto; max-height: 560px; }
   .geolist h3 { margin: 0 0 10px; }
@@ -175,12 +229,12 @@
   }
   .controls button {
     width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line);
-    background: rgba(13,22,18,.9); color: var(--text); font-size: 18px; cursor: pointer;
+    background: var(--panel); color: var(--text); font-size: 18px; cursor: pointer;
   }
   .controls button:hover { border-color: var(--accent); color: var(--accent); }
   .counter { font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 0 6px; }
   .dots { position: fixed; left: 50%; transform: translateX(-50%); bottom: 20px; display: flex; gap: 6px; z-index: 10; }
-  .dots i { width: 7px; height: 7px; border-radius: 50%; background: #2a3a2f; cursor: pointer; transition: all .2s; }
+  .dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); cursor: pointer; transition: all .2s; }
   .dots i.active { background: var(--accent); width: 20px; border-radius: 4px; }
   .progress { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--accent); z-index: 11; transition: width .2s; }
 
@@ -356,8 +410,9 @@
       <div>
         <div class="mapbox"><svg id="geoMap" viewBox="0 0 900 500" preserveAspectRatio="xMidYMid meet"></svg></div>
         <div class="geo-controls">
-          <button id="geoPlay">▶ Играть</button>
-          <input type="range" id="geoYear" min="2013" max="2026" step="1" value="2013">
+          <button id="geoPrev" type="button">← Год назад</button>
+          <button id="geoNext" type="button">Следующий год →</button>
+          <input type="range" id="geoYear" min="2013" max="2026" step="1" value="2013" aria-label="Год">
           <div class="geo-year" id="geoYearLabel">2013</div>
         </div>
       </div>
@@ -446,6 +501,10 @@
 
 </div>
 
+<button id="themeBtn" class="theme-btn" type="button" aria-label="Светлая или тёмная тема" title="Светлая или тёмная тема">
+  <svg class="ico-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></g></svg>
+  <svg class="ico-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+</button>
 <div class="dots" id="dots"></div>
 <div class="controls">
   <button id="prev" aria-label="Назад">‹</button>
@@ -623,7 +682,7 @@
     Array.from(dots.children).forEach((d, n) => d.classList.toggle('active', n === current));
     counter.textContent = (current + 1) + ' / ' + slides.length;
     progress.style.width = ((current + 1) / slides.length * 100) + '%';
-    if (current === 6) renderGeo(Number(geoYear.value));
+    if (current === 6) setYear(Number(geoYear.value));
   }
   document.getElementById('prev').addEventListener('click', () => show(current - 1));
   document.getElementById('next').addEventListener('click', () => show(current + 1));
@@ -633,6 +692,9 @@
     if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(current - 1); }
     if (e.key === 'Home') show(0);
     if (e.key === 'End') show(slides.length - 1);
+    if (e.key === 't' || e.key === 'T' || e.key === 'ё' || e.key === 'Ё') {
+      applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    }
   });
 
   /* ---------------- Gantt ---------------- */
@@ -730,9 +792,9 @@
   const geoYearLabel = document.getElementById('geoYearLabel');
   const geolist = document.getElementById('geolist');
   const geolistTitle = document.getElementById('geolistTitle');
-  const geoPlay = document.getElementById('geoPlay');
+  const geoPrev = document.getElementById('geoPrev');
+  const geoNext = document.getElementById('geoNext');
   const NS = 'http://www.w3.org/2000/svg';
-  let playTimer = null;
 
   function el(tag, attrs) {
     const n = document.createElementNS(NS, tag);
@@ -746,12 +808,12 @@
   });
   // grid
   for (let x = 0; x <= 900; x += 90) {
-    svg.appendChild(el('line', { x1: x, y1: 0, x2: x, y2: 500, stroke: '#16221a', 'stroke-width': 1 }));
+    svg.appendChild(el('line', { class: 'gridline', x1: x, y1: 0, x2: x, y2: 500 }));
   }
   for (let y = 0; y <= 500; y += 70) {
-    svg.appendChild(el('line', { x1: 0, y1: y, x2: 900, y2: y, stroke: '#16221a', 'stroke-width': 1 }));
+    svg.appendChild(el('line', { class: 'gridline', x1: 0, y1: y, x2: 900, y2: y }));
   }
-  const note = el('text', { x: 14, y: 492, fill: '#5c6f61', 'font-size': 11 });
+  const note = el('text', { class: 'mapnote', x: 14, y: 492 });
   note.textContent = 'Natural Earth · проекция Меркатора';
   svg.appendChild(note);
 
@@ -788,27 +850,36 @@
     if (!events.length) geolist.innerHTML = '<p class="muted small">Нет событий в выбранном году.</p>';
   }
 
-  geoYear.addEventListener('input', () => { stopPlay(); renderGeo(Number(geoYear.value)); });
-  geoPlay.addEventListener('click', () => {
-    if (playTimer) { stopPlay(); return; }
-    if (Number(geoYear.value) >= 2026) geoYear.value = 2013;
-    geoPlay.textContent = '❚❚ Пауза';
-    playTimer = setInterval(() => {
-      const y = Number(geoYear.value);
-      if (y >= 2026) { stopPlay(); return; }
-      geoYear.value = y + 1;
-      renderGeo(y + 1);
-    }, 1100);
-  });
-  function stopPlay() {
-    if (playTimer) { clearInterval(playTimer); playTimer = null; }
-    geoPlay.textContent = '▶ Играть';
+  function updateGeoButtons() {
+    const y = Number(geoYear.value);
+    geoPrev.disabled = y <= 2013;
+    geoNext.disabled = y >= 2026;
   }
-  renderGeo(2013);
+  function setYear(y) {
+    y = Math.max(2013, Math.min(2026, y));
+    geoYear.value = y;
+    renderGeo(y);
+    updateGeoButtons();
+  }
+  geoYear.addEventListener('input', () => setYear(Number(geoYear.value)));
+  geoPrev.addEventListener('click', () => setYear(Number(geoYear.value) - 1));
+  geoNext.addEventListener('click', () => setYear(Number(geoYear.value) + 1));
+  setYear(2013);
+
+  var themeBtn = document.getElementById('themeBtn');
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    try { localStorage.setItem('cpprussia.theme', theme); } catch (e) {}
+  }
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+  var tm = /(?:[?&]|#.*[?&])theme=(light|dark)/.exec(location.search + location.hash);
+  if (tm) applyTheme(tm[1]);
 
   var hashSlide = /s=(\d+)/.exec(location.hash);
   var ym = /[?&]y=(\d+)/.exec(location.hash) || /[?&]y=(\d+)/.exec(location.search);
-  if (ym) { geoYear.value = ym[1]; renderGeo(Number(ym[1])); }
+  if (ym) setYear(Number(ym[1]));
   show(hashSlide ? Number(hashSlide[1]) - 1 : 0);
 })();
 </script>
