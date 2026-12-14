@@ -125,11 +125,12 @@
   }
 
   /* Gantt */
-  .gantt { display: grid; grid-template-columns: 210px repeat(14, minmax(0,1fr)); gap: 4px; margin-top: 8px; }
+  .gantt { display: grid; grid-template-columns: 230px repeat(14, minmax(0,1fr)); gap: 4px; margin-top: 8px; }
   .gantt .gh { font-size: 11px; color: var(--muted); text-align: center; padding: 2px 0; font-family: var(--mono); }
-  .gantt .rowlabel { font-size: 12px; padding: 6px 0; line-height: 1.25; }
-  .gantt .rowlabel b { display: block; font-size: 12.5px; }
-  .gantt .rowlabel span { color: var(--muted); font-size: 10.5px; }
+  .gantt .rowlabel { font-size: 12px; padding: 5px 0; line-height: 1.25; }
+  .gantt .rowlabel b { display: flex; align-items: center; gap: 7px; font-size: 13px; line-height: 1.2; }
+  .gantt .rowlabel b .em-badge { width: 20px; height: 20px; flex: none; }
+  .gantt .rowlabel span { display: block; color: var(--muted); font-size: 11px; padding-left: 27px; }
   .gcell { height: 38px; border-radius: 7px; background: var(--panel); border: 1px solid var(--line); position: relative; }
   .gcell.on { background: color-mix(in srgb, var(--accent) 24%, transparent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
   .gcell.on.meetup { border-style: dashed; background: color-mix(in srgb, var(--accent2) 16%, transparent); }
@@ -300,8 +301,9 @@
     th { font-size: 15px; padding: 12px 14px; }
     td { font-size: 18px; padding: 12px 14px; }
     .gantt .gh { font-size: 14px; }
-    .gantt .rowlabel b { font-size: 15px; }
-    .gantt .rowlabel span { font-size: 12.5px; }
+    .gantt .rowlabel b { font-size: 16px; gap: 9px; }
+    .gantt .rowlabel b .em-badge { width: 24px; height: 24px; }
+    .gantt .rowlabel span { font-size: 13px; padding-left: 33px; }
     .gantt .gcell { height: 50px; }
     .gantt .gcell.on .glabel { font-size: 12px; }
     .chart { height: 330px; }
