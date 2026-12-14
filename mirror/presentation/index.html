@@ -98,6 +98,7 @@
   .gcell.jugru { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--amber) 55%, transparent); background: color-mix(in srgb, var(--amber) 14%, var(--panel)); }
   .gcell.on .glabel { position: absolute; inset: 0; display: grid; place-items: center; font-size: 10px; color: var(--text); font-family: var(--mono); }
   .gcell.on.hybrid { background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 26%, transparent) 50%, color-mix(in srgb, var(--blue) 22%, transparent) 50%); }
+  .gcell.on.cancel { background: color-mix(in srgb, var(--amber) 16%, transparent); border-color: color-mix(in srgb, var(--amber) 45%, transparent); }
   .legend { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; font-size: 12px; color: var(--muted); }
   .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
 
@@ -144,12 +145,12 @@
     padding: 8px 14px; font-weight: 700; cursor: pointer; font-size: 13px;
   }
   .geo-year { font-family: var(--mono); font-size: 26px; color: var(--accent); min-width: 64px; text-align: center; }
-  .geolist { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 14px; overflow-y: auto; max-height: 470px; }
+  .geolist { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 14px; overflow-y: auto; max-height: 560px; }
   .geolist h3 { margin: 0 0 10px; }
-  .geoevent { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .geoevent { border-bottom: 1px solid var(--line); padding: 6px 0; }
   .geoevent:last-child { border-bottom: 0; }
-  .geoevent b { display: block; font-size: 13px; line-height: 1.3; }
-  .geoevent span { font-size: 12px; color: var(--muted); }
+  .geoevent b { display: block; font-size: 12.5px; line-height: 1.3; }
+  .geoevent span { font-size: 11.5px; color: var(--muted); }
   .geoevent .tag { margin-top: 4px; }
 
   .subs { margin-top: 8px; }
@@ -205,7 +206,7 @@
     <div class="hero-photo" style="background-image:url('https://cdn4.telesco.pe/file/LV8g2VnF1XdVEvQb920GJn_gYNUIkCOT6yBisO9LlHDDiDXmNASJHBXwtt8KgaVIc4GowXRUULpgXjBXHmeyg5RrFzt8Ah7qwU6kjI0JmJKyhWxu5JCamRMUkOijhNo0SNI1pzTyhZt1tXz0kuSK5a3iaTtpmUpDZoA2De48aR6Eik1SKYpc4aRHz6Dq_WE67MJo1PrYl1UmLW5NBawcXmDOgUouj4SHJ2Wk8FMMegZ55gHHt7O62oukTTlC9PdNxv5Pc43ePJTlyHIM63ne9hSyRIYjUHK_f-w3Rx7-nUwgjaSGNXLiGIrJLeDx4t0E_TGcl97PlzpDZCSNEP5-sg.jpg')"></div>
     <div class="kicker">Исследование · 2013–2026</div>
     <h1>C++&nbsp;Russia: судьба конференции<br>и живость сообщества</h1>
-    <p class="lead">14 сезонов, 537 докладов и 396 спикеров — и локальные сообщества от Москвы и Новосибирска до Еревана и Белграда. Есть ли сегодня запрос на общую C++-конференцию?</p>
+    <p class="lead">14 сезонов, 537 докладов и 396 спикеров — и локальные сообщества от Москвы и Минска до Новосибирска, Еревана и Белграда. Есть ли сегодня запрос на общую C++-конференцию?</p>
     <div class="stats">
       <div class="stat"><b>14</b><span>сезонов C++ Russia</span></div>
       <div class="stat"><b>537</b><span>докладов и записей</span></div>
@@ -230,7 +231,7 @@
       <div class="card">
         <div class="num">01 · 2013–2014</div>
         <h3>Спрос появился снизу</h3>
-        <p>Первый митап C++ User Group в Санкт-Петербурге (декабрь 2013) — <b>20 человек</b>. Через два месяца в Москве — уже <b>80</b>. Дальше — Нижний Новгород, Казань, Иннополис, Екатеринбург, Новосибирск.</p>
+        <p>Первый митап C++ User Group в Санкт-Петербурге (декабрь 2013) — <b>20 человек</b>. Через два месяца в Москве — уже <b>80</b>. Дальше — Нижний Новгород, Казань, Иннополис, Екатеринбург, Новосибирск; в Минске с 2015 года — своя конференция CoreHard.</p>
       </div>
       <div class="card">
         <div class="num">02 · 2015–2018</div>
@@ -259,7 +260,7 @@
       <span><i style="background:var(--amber)"></i>период JUG Ru Group (2019–2026)</span>
       <span><i style="background:var(--panel);opacity:.6"></i>оценка по неполным данным</span>
     </div>
-    <div class="footnote">C++ Russia — 14 сезонов (2015–2026). HydraConf — 2019–2022. sysConf — 2025. C++ Zero Cost Conf — 2023–2025, Back to Back — 2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.</div>
+    <div class="footnote">C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Zero Cost Conf — 2023–2025, Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.</div>
   </section>
 
   <!-- 4 -->
@@ -294,13 +295,14 @@
         <tr><td><b>sysConf</b><br><span class="tag">JUG Ru Group</span></td><td>2025</td><td>Москва</td><td>22</td><td>—</td></tr>
         <tr><td><b>C++ Zero Cost Conf</b><br><span class="tag b">Яндекс</span></td><td>2023, 2024, 2025</td><td>Москва · Белград · онлайн</td><td>13 (2025)</td><td>бесплатно</td></tr>
         <tr><td><b>Back to Back</b><br><span class="tag b">Яндекс</span></td><td>2026</td><td>Москва · Белград · Ереван</td><td>3 трека</td><td>бесплатно, гибрид</td></tr>
+        <tr><td><b>CoreHard</b><br><span class="tag">Минск</span></td><td>2015–2019</td><td>Минск</td><td>4 → 48 за сезон · всего 177</td><td>~400 (2019)</td></tr>
         <tr><td><b>C++ Siberia</b><br><span class="tag">локальная</span></td><td>2015–2021</td><td>Новосибирск</td><td>8–13 за сезон</td><td>—</td></tr>
         <tr><td><b>C++ Armenia</b><br><span class="tag">локальная</span></td><td>2015–2024</td><td>Ереван</td><td>митапы; 10-й — 25.10.2024</td><td>—</td></tr>
         <tr><td><b>C++ Serbia</b><br><span class="tag">локальная</span></td><td>2024–2026</td><td>Белград</td><td>митапы и воркшопы</td><td>—</td></tr>
-        <tr><td><b>Yadro Events</b><br><span class="tag">YADRO</span></td><td>2026</td><td>Москва · СПб · онлайн</td><td>митапы (в т.ч. C++/Linux kernel)</td><td>—</td></tr>
+        <tr><td><b>YADRO C++ / System Level</b><br><span class="tag">YADRO</span></td><td>2023–2026</td><td>Москва · СПб · онлайн</td><td>8 митапов; 2 System Level (C++ + Linux kernel)</td><td>бесплатно</td></tr>
       </tbody>
     </table>
-    <div class="footnote">HydraConf: hydraconf.com/archive. sysConf: sysconf.pro (22 марта 2025, Москва). Zero Cost: 29.07.2023 Москва+Белград, 27.07.2024 Москва, 02.08.2025 Москва+онлайн. C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр». C++ Armenia — 10-й митап, AUA, Ереван.</div>
+    <div class="footnote">HydraConf: hydraconf.com/archive. sysConf: sysconf.pro (22 марта 2025, Москва). Zero Cost: 29.07.2023 Москва+Белград, 27.07.2024 Москва, 02.08.2025 Москва+онлайн. C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр». C++ Armenia — 10-й митап, AUA, Ереван. CoreHard: corehard.io, 177 докладов; 2019 Autumn — 400 участников (PVS-Studio). YADRO: meetups.yadro.com, серия 2023–2026, 8 встреч.</div>
   </section>
 
   <!-- 6 -->
@@ -311,19 +313,23 @@
       <div>
         <div class="card" style="margin-bottom:10px">
           <h3>C++ User Group · Москва и СПб</h3>
-          <p>Первый митап — 20 человек (СПб, 2013), второй — 80 (Москва, 2014). Сеть дошла до Н. Новгорода, Казани, Иннополиса, Екатеринбурга, Новосибирска. Сейчас — телеграм-канал <b>cppmoscow_channel</b> (354 подписчика) и чат <b>cppmoscow</b> (435 участников).</p>
+          <p>20 → 80 человек (2013–2014). Сеть: СПб, Москва, Н. Новгород, Казань, Иннополис, Екатеринбург, Новосибирск. Telegram: канал <b>354</b>, чат <b>435</b>.</p>
+        </div>
+        <div class="card" style="margin-bottom:10px">
+          <h3>CoreHard · Минск</h3>
+          <p>2015–2019: <b>177 докладов</b>, до 48 за сезон, <b>~400 участников</b> (2019). Spring 2020 отменена. Чат <b>386</b>, канал <b>65</b>.</p>
         </div>
         <div class="card" style="margin-bottom:10px">
           <h3>C++ Siberia · Новосибирск</h3>
-          <p>Конференция 2015–2021, 8–13 докладов за сезон. Чат — 108 участников. Локальная площадка, независимая от Москвы.</p>
+          <p>2015–2021, 8–13 докладов за сезон. Чат — 108 участников. Независимая от Москвы площадка.</p>
         </div>
         <div class="card" style="margin-bottom:10px">
           <h3>C++ Armenia · Ереван</h3>
-          <p>10-й митап — 25 октября 2024, American University of Armenia. Канал сообщества живёт вокруг AUA и локальных инженеров.</p>
+          <p>10-й митап — 25 октября 2024, American University of Armenia (AUA).</p>
         </div>
         <div class="card">
           <h3>C++ Serbia · Белград</h3>
-          <p>События 2026: C++ Serbia Assembly (25 марта) и Picnic (14 августа). Белградская половина программы Back to Back 2026 сформирована локальным сообществом.</p>
+          <p>События 2026: C++ Serbia Assembly (25 марта) и Picnic (14 августа). Локальная половина Back to Back 2026.</p>
         </div>
       </div>
       <div>
@@ -333,8 +339,8 @@
           <p class="small muted" style="margin-top:10px">Данные t.me на декабрь 2026. «Yandex for Developers» — общий канал Яндекса, не только C++.</p>
         </div>
         <div class="card" style="margin-top:10px">
-          <h3>Ещё один слой: YADRO</h3>
-          <p>Yadro Events проводит митапы по C++, Linux kernel, QA, FPGA, Go и RISC-V — в Москве, Санкт-Петербурге и онлайн. 10 сентября 2026 — совместная встреча <b>YADRO × C++ Russia</b>.</p>
+          <h3>YADRO C++ / System Level</h3>
+          <p>С 2023 года — серия больших митапов: <b>8 встреч</b> в Москве, Санкт-Петербурге и онлайн. Два System Level (2025) — параллельные треки C++ и Linux kernel. 10.09.2026 — <b>YADRO × C++ Russia</b>. Канал «Истовый инженер» — 12,7 тыс. подписчиков.</p>
         </div>
       </div>
     </div>
@@ -370,7 +376,7 @@
     <div class="cols two" style="margin-top:14px">
       <div class="card">
         <h3>Как считали</h3>
-        <p>1 млн IT-специалистов в России (2024). Доля C++ — диапазон <b>8–12%</b> (TIOBE: 10,29% в 2024; опросы дают близкие значения). Плюс русскоязычные инженеры в Армении, Сербии и других странах релокации — оценка <b>+20–40 тыс.</b></p>
+        <p>1 млн IT-специалистов в России (2024). Доля C++ — диапазон <b>8–12%</b> (TIOBE: 10,29% в 2024; опросы дают близкие значения). Плюс Беларусь (Минск, CoreHard) и русскоязычные инженеры в Армении, Сербии и других странах релокации — оценка <b>+20–40 тыс.</b></p>
       </div>
       <div class="card">
         <h3>Что это значит</h3>
@@ -386,14 +392,16 @@
     <h2>Кто и когда владел конференцией</h2>
     <ul class="clean" style="font-size:16px;max-width:1000px">
       <li><b>2013–2014.</b> C++ User Group: Сергей Платонов. Первый митап в СПб — 20 человек, в Москве — 80.</li>
-      <li><b>2015.</b> C++ Russia в Москве. 14 докладов. Конференция вырастает из митап-сети.</li>
+      <li><b>2015.</b> C++ Russia в Москве (14 докладов) и C++ CoreHard в Минске (4 доклада). Две независимые конференции.</li>
       <li><b>2019.</b> Организацию берёт <span class="hl">JUG Ru Group</span>. C++ Russia 2019 Москва — 600+ участников; появляется отдельный сезон в Санкт-Петербурге.</li>
       <li><b>2020–2021.</b> Пандемия: оба сезона 2020 и 2021 — полностью онлайн (36 и 28 докладов в 2020, 50 — в 2021).</li>
       <li><b>2022–2026.</b> Гибрид: онлайн-дни + офлайн в СПб (2022) и Москве (2023–2026).</li>
+      <li><b>2019–2020.</b> CoreHard в Минске — до 48 докладов и ~400 участников за сезон; Spring 2020 отменена из-за пандемии.</li>
       <li><b>2022.</b> HydraConf проводит последний сезон (44 доклада); C++ Siberia не проводилась после 2021.</li>
-      <li><b>2023.</b> Яндекс запускает <b>C++ Zero Cost Conf</b> в Москве и Белграде.</li>
+      <li><b>2023.</b> Яндекс запускает <b>C++ Zero Cost Conf</b> в Москве и Белграде; YADRO — серию <b>C++ Meetup</b> (21 ноября, Москва).</li>
+      <li><b>2025.</b> YADRO проводит <b>System Level Meetup</b> с параллельными треками C++ и Linux kernel (25 мая СПб, 22 ноября Москва).</li>
       <li><b>2025.</b> JUG Ru Group запускает <b>sysConf</b> (22 доклада, Москва).</li>
-      <li><b>2026.</b> C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в <b>Back to Back</b> (Москва, Белград, Ереван).</li>
+      <li><b>2026.</b> C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в <b>Back to Back</b> (Москва, Белград, Ереван); YADRO и C++ Russia проводят совместную встречу (10 сентября), YADRO C++ Meetup — 3 декабря.</li>
     </ul>
     <div class="footnote">JUG Ru Group: «C++ Russia: прошлое, настоящее и будущее» (Habr, 17.12.2019). C++ Russia 2019 Москва — 600+ (pcnews). Hydra 2022 — последний сезон (hydraconf.com).</div>
   </section>
@@ -403,9 +411,9 @@
     <div class="kicker">Вывод</div>
     <div class="bigquote">Сообщество живо.<br>Вопрос — <span class="hl">кто соберёт его в одну точку</span>.</div>
     <div class="cols three" style="margin-top:22px">
-      <div class="card"><h3>База есть</h3><p>Москва, Санкт-Петербург, Новосибирск, Екатеринбург, Казань/Иннополис, Ереван, Белград. Митапы, чаты, локальные конференции — всё это сохранилось.</p></div>
+      <div class="card"><h3>База есть</h3><p>Москва, Санкт-Петербург, Минск, Новосибирск, Екатеринбург, Казань/Иннополис, Ереван, Белград. Митапы, чаты, локальные конференции (CoreHard, C++ Siberia) — всё это сохранилось.</p></div>
       <div class="card"><h3>Общая площадка — под вопросом</h3><p>C++ Russia закрыта после 2026 года. «Большая» C++-конференция выпала из календаря именно тогда, когда локальная сеть жива.</p></div>
-      <div class="card"><h3>Запрос считывается</h3><p>Back to Back (Москва–Белград–Ереван, бесплатно) и региональные митапы собирают ту же аудиторию. Нужна нейтральная площадка, где встречаются все города.</p></div>
+      <div class="card"><h3>Запрос считывается</h3><p>Back to Back (Москва–Белград–Ереван, бесплатно), YADRO C++/System Level и региональные митапы собирают ту же аудиторию. Нужна нейтральная площадка, где встречаются все города.</p></div>
     </div>
     <p class="lead" style="margin-top:18px">Следующий шаг: проверить спрос на 2027 год — опрос в каналах, 2–3 пилотных митапа, партнёрство с C++ Armenia, C++ Serbia и C++ User Group.</p>
     <div class="footnote">Оценка: 100–160 тыс. русскоязычных C++-разработчиков; активное ядро — 30–35 тыс.; офлайн-ядро — 0,5–1 тыс. на конференцию.</div>
@@ -423,6 +431,8 @@
       <p><b>sysConf 2025.</b> 22 марта, Москва — <a href="https://sysconf.pro/">sysconf.pro</a></p>
       <p><b>C++ Zero Cost Conf.</b> 2023: Москва и Белград (Yandex for Developers); 2025: 2 августа, Москва и онлайн — <a href="https://habr.com/ru/companies/yandex/articles/929520/">Habr/Яндекс</a></p>
       <p><b>Back to Back 2026.</b> 1 августа, Москва, Белград, Ереван — <a href="https://habr.com/ru/companies/yandex/news/1053936/">Habr/Яндекс</a></p>
+      <p><b>CoreHard (Минск).</b> Архив конференций и докладов — <a href="https://corehard.io/conferences">corehard.io/conferences</a>; Telegram — <a href="https://t.me/corehard_by">@corehard_by</a>; 400 участников (2019) — <a href="https://habr.com/ru/companies/pvs-studio/articles/481792/">PVS-Studio</a></p>
+      <p><b>YADRO C++ / System Level.</b> События — <a href="https://meetups.yadro.com/">meetups.yadro.com</a>; YADRO × C++ Russia — <a href="https://habr.com/ru/companies/yadro/articles/1090332/">Habr</a>; канал — <a href="https://t.me/ultimate_engineer">@ultimate_engineer</a></p>
       <p><b>C++ Siberia.</b> 14–16 февраля 2019, «Новосибирск Экспоцентр» — <a href="https://www.novosibexpo.ru/news/13.html?y=2019">novosibexpo.ru</a>; 2020 — <a href="https://isocpp.org/blog/2020/04/trip-report-cpp-siberia-2020">isocpp.org</a></p>
       <p><b>C++ Armenia.</b> 10-й митап, 25.10.2024, AUA — <a href="https://www.linkedin.com/posts/ashvardanian_were-back-with-the-10th-anniversary-edition-activity-7251973384740245510-QrWR">LinkedIn</a></p>
       <p><b>C++ Serbia.</b> События и сообщество — <a href="https://cppserbia.org/en">cppserbia.org</a></p>
@@ -467,10 +477,12 @@
 
   const GANTT = [
     { name: 'C++ User Group', city: 'СПб · Москва · регионы', from: 2013, to: 2026, kind: 'meetup' },
+    { name: 'CoreHard (Минск)', city: 'Минск · Беларусь', years: [2015, 2016, 2017, 2018, 2019, 2020], kind: 'conf', counts: { 2015: 4, 2016: 32, 2017: 39, 2018: 40, 2019: 48, 2020: 'отмена' } },
     { name: 'C++ Siberia', city: 'Новосибирск', years: [2015, 2016, 2017, 2019, 2020, 2021], kind: 'conf' },
     { name: 'C++ Russia', city: 'Москва · СПб · online', from: 2015, to: 2026, kind: 'conf', jugru: 2019, counts: { 2015: 14, 2016: 25, 2017: 26, 2018: 34, 2019: '28+30', 2020: '36+28', 2021: 50, 2022: 54, 2023: 64, 2024: 51, 2025: 47, 2026: 50 } },
     { name: 'HydraConf', city: 'СПб · online', years: [2019, 2020, 2021, 2022], kind: 'conf' },
-    { name: 'Zero Cost → Back to Back', city: 'Москва · Белград · Ереван', years: [2023, 2024, 2025, 2026], kind: 'conf' },
+    { name: 'Яндекс: Zero Cost → Back to Back', city: 'Москва · Белград · Ереван', years: [2023, 2024, 2025, 2026], kind: 'conf' },
+    { name: 'YADRO C++ / System Level', city: 'Москва · СПб · online', years: [2023, 2024, 2025, 2026], kind: 'conf' },
     { name: 'sysConf', city: 'Москва', years: [2025], kind: 'conf' },
     { name: 'C++ Armenia', city: 'Ереван', from: 2015, to: 2024, kind: 'meetup', est: true },
     { name: 'C++ Serbia', city: 'Белград', from: 2024, to: 2026, kind: 'meetup', est: true }
@@ -478,17 +490,20 @@
 
   const SUBS = [
     { name: 'Yandex for Developers', val: 28600, label: '28,6 тыс.' },
+    { name: 'YADRO «Истовый инженер»', val: 12700, label: '12,7 тыс.' },
     { name: 'C++ Russia', val: 1400, label: '1,4 тыс.' },
     { name: 'C++ Moscow (канал)', val: 354, label: '354' },
     { name: 'C++ Moscow (чат)', val: 435, label: '435' },
+    { name: 'CoreHard (чат)', val: 386, label: '386' },
     { name: 'Hydra (чат)', val: 309, label: '309' },
-    { name: 'C++ Siberia (чат)', val: 108, label: '108' }
+    { name: 'C++ Siberia (чат)', val: 108, label: '108' },
+    { name: 'CoreHard (канал)', val: 65, label: '65' }
   ];
 
   const FUNNEL = [
     { label: 'IT-специалисты в России', val: '1 млн', width: 100, note: '2024, Минцифры / «Ведомости»' },
     { label: 'Разработчики C++ в России (8–12%)', val: '80–120 тыс.', width: 62, note: 'оценка по доле C++' },
-    { label: 'Русскоязычные C++ за рубежом', val: '+20–40 тыс.', width: 48, note: 'Армения, Сербия, др.' },
+    { label: 'Русскоязычные C++ за рубежом', val: '+20–40 тыс.', width: 48, note: 'Беларусь, Армения, Сербия, др.' },
     { label: 'TAM: весь русскоязычный C++', val: '100–160 тыс.', width: 70, note: 'оценка' },
     { label: 'Активное ядро (каналы, митапы)', val: '30–35 тыс.', width: 22, note: 'Telegram + офлайн' },
     { label: 'Офлайн-ядро конференции', val: '0,5–1 тыс.', width: 6, note: 'C++ Russia 2019: 600+' }
@@ -505,7 +520,8 @@
     nsk: { name: 'Новосибирск', x: 815, y: 140, lx: 10, ly: 4 },
     sar: { name: 'Саратов', x: 372, y: 189, lx: 10, ly: 4 },
     evn: { name: 'Ереван', x: 354, y: 347, lx: 10, ly: 4 },
-    bgr: { name: 'Белград', x: 66, y: 283, lx: 10, ly: 4 }
+    bgr: { name: 'Белград', x: 66, y: 283, lx: 10, ly: 4 },
+    mins: { name: 'Минск', x: 151, y: 155, lx: 10, ly: 4 }
   };
 
   const GEO = {
@@ -513,32 +529,38 @@
     2014: [{ c: 'msk', t: 'C++ User Group Москва', d: '80 человек', k: 'meetup' }],
     2015: [
       { c: 'msk', t: 'C++ Russia 2015', d: '14 докладов', k: 'conf' },
-      { c: 'nsk', t: 'C++ Siberia 2015', d: '13 видео', k: 'conf' }
+      { c: 'nsk', t: 'C++ Siberia 2015', d: '13 видео', k: 'conf' },
+      { c: 'mins', t: 'C++ CoreHard 2015', d: '4 доклада', k: 'conf' }
     ],
     2016: [
       { c: 'spb', t: 'C++ Russia 2016', d: '25 докладов', k: 'conf' },
-      { c: 'nsk', t: 'C++ Siberia 2016', d: '11 видео', k: 'conf' }
+      { c: 'nsk', t: 'C++ Siberia 2016', d: '11 видео', k: 'conf' },
+      { c: 'mins', t: 'C++ CoreHard 2016', d: '32 доклада (Summer + Autumn)', k: 'conf' }
     ],
     2017: [
       { c: 'msk', t: 'C++ Russia 2017', d: '26 докладов', k: 'conf' },
-      { c: 'nsk', t: 'C++ Siberia 2017', d: '8 видео', k: 'conf' }
+      { c: 'nsk', t: 'C++ Siberia 2017', d: '8 видео', k: 'conf' },
+      { c: 'mins', t: 'C++ CoreHard 2017', d: '3 сезона · 39 докладов', k: 'conf' }
     ],
     2018: [
       { c: 'spb', t: 'C++ Russia 2018', d: '34 доклада', k: 'conf' },
-      { c: 'spb', t: 'C++ User Group', d: 'митапы', k: 'meetup' }
+      { c: 'spb', t: 'C++ User Group', d: 'митапы', k: 'meetup' },
+      { c: 'mins', t: 'C++ CoreHard 2018', d: '2 сезона · 40 докладов', k: 'conf' }
     ],
     2019: [
       { c: 'msk', t: 'C++ Russia 2019', d: '28 докладов · 600+ человек', k: 'conf' },
       { c: 'spb', t: 'C++ Russia 2019 Piter', d: '30 докладов', k: 'conf' },
       { c: 'spb', t: 'HydraConf 2019', d: '19 докладов', k: 'conf' },
       { c: 'nsk', t: 'C++ Siberia 2019', d: '14–16 февраля · 12 видео', k: 'conf' },
+      { c: 'mins', t: 'C++ CoreHard 2019', d: '2 сезона · 48 докладов · 400 участников', k: 'conf' },
       { c: 'online', t: 'JUG Ru Group берёт C++ Russia', d: 'организационный переход', k: 'note' }
     ],
     2020: [
       { c: 'online', t: 'C++ Russia 2020 Moscow', d: '29 июня–2 июля · 36 докладов', k: 'online' },
       { c: 'online', t: 'C++ Russia 2020 Piter', d: '11–14 ноября · 28 докладов', k: 'online' },
       { c: 'online', t: 'HydraConf 2020', d: '6–9 июля · 25 докладов · 400–500', k: 'online' },
-      { c: 'nsk', t: 'C++ Siberia 2020', d: '11 видео', k: 'conf' }
+      { c: 'nsk', t: 'C++ Siberia 2020', d: '11 видео', k: 'conf' },
+      { c: 'mins', t: 'C++ CoreHard Spring 2020', d: 'отменена', k: 'note' }
     ],
     2021: [
       { c: 'online', t: 'C++ Russia 2021', d: '15–18 ноября · 50 докладов', k: 'online' },
@@ -552,17 +574,22 @@
     2023: [
       { c: 'msk', t: 'C++ Russia 2023', d: '2 онлайн-дня + 2 офлайн · 64 доклада', k: 'conf' },
       { c: 'msk', t: 'C++ Zero Cost Conf 2023', d: '29 июля', k: 'conf' },
-      { c: 'bgr', t: 'C++ Zero Cost Conf 2023', d: '29 июля', k: 'conf' }
+      { c: 'bgr', t: 'C++ Zero Cost Conf 2023', d: '29 июля', k: 'conf' },
+      { c: 'msk', t: 'YADRO C++ Meetup', d: '21 ноября · ДК «Рассвет»', k: 'meetup' }
     ],
     2024: [
       { c: 'msk', t: 'C++ Russia 2024', d: '1 онлайн-день + 2 офлайн · 51 доклад', k: 'conf' },
       { c: 'msk', t: 'C++ Zero Cost Conf 2024', d: '27 июля', k: 'conf' },
-      { c: 'evn', t: 'C++ Armenia Meetup #10', d: '25 октября · AUA', k: 'meetup' }
+      { c: 'evn', t: 'C++ Armenia Meetup #10', d: '25 октября · AUA', k: 'meetup' },
+      { c: 'spb', t: 'YADRO C++ Meetup', d: '20 марта · онлайн', k: 'meetup' },
+      { c: 'msk', t: 'YADRO C++ Meetup', d: '14 ноября · онлайн', k: 'meetup' }
     ],
     2025: [
       { c: 'msk', t: 'C++ Russia 2025', d: '1 онлайн-день + 2 офлайн · 47 докладов', k: 'conf' },
       { c: 'msk', t: 'C++ Zero Cost Conf 2025', d: '2 августа · онлайн', k: 'conf' },
-      { c: 'msk', t: 'sysConf 2025', d: '22 марта · 22 доклада', k: 'conf' }
+      { c: 'msk', t: 'sysConf 2025', d: '22 марта · 22 доклада', k: 'conf' },
+      { c: 'spb', t: 'YADRO System Level Meetup', d: '25 мая · C++ + Linux kernel · 2 трека', k: 'meetup' },
+      { c: 'msk', t: 'YADRO System Level Meetup', d: '22 ноября · C++ + Linux kernel', k: 'meetup' }
     ],
     2026: [
       { c: 'msk', t: 'C++ Russia 2026', d: '1 онлайн-день + 2 офлайн · 50 докладов · финал', k: 'conf' },
@@ -570,7 +597,8 @@
       { c: 'bgr', t: 'Back to Back 2026', d: '1 августа', k: 'conf' },
       { c: 'evn', t: 'Back to Back 2026', d: '1 августа', k: 'conf' },
       { c: 'msk', t: 'YADRO × C++ Russia', d: '10 сентября', k: 'meetup' },
-      { c: 'bgr', t: 'C++ Serbia Assembly', d: '25 марта', k: 'meetup' }
+      { c: 'bgr', t: 'C++ Serbia Assembly', d: '25 марта', k: 'meetup' },
+      { c: 'spb', t: 'YADRO C++ Meetup', d: '3 декабря · онлайн', k: 'meetup' }
     ]
   };
 
@@ -632,6 +660,7 @@
           cell.classList.add('on');
           if (row.kind === 'meetup') cell.classList.add('meetup');
           if (row.est) cell.classList.add('est');
+          if (row.counts && row.counts[y] === 'отмена') cell.classList.add('cancel');
           if (row.jugru && y >= row.jugru) cell.classList.add('jugru');
           if (row.counts && row.counts[y] != null) {
             const l = document.createElement('span');

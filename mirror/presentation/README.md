@@ -10,8 +10,10 @@ HTML-презентация (11 слайдов) о сообществе русс
 Содержимое:
 
 - хронология C++ Russia, HydraConf, sysConf, C++ Zero Cost / Back to Back,
-  C++ Siberia, C++ Armenia, C++ Serbia и C++ User Group;
+  C++ Siberia, CoreHard (Минск), YADRO C++ / System Level, C++ Armenia,
+  C++ Serbia и C++ User Group;
 - отдельная отметка периода JUG Ru Group (2019–2026);
+- Яндекс и YADRO — отдельными строками на общем таймлайне;
 - анимированная карта активности по городам с 2013 по 2026 год;
 - оценка аудитории и вывод о запросе на объединяющую конференцию.
 
