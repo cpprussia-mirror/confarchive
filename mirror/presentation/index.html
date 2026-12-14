@@ -163,7 +163,7 @@
   .tag.b { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 40%, transparent); }
 
   ul.clean { margin: 0; padding: 0; list-style: none; }
-  ul.clean li { position: relative; padding-left: 18px; margin: 0 0 9px; font-size: 14px; line-height: 1.45; color: #cfdbd2; }
+  ul.clean li { position: relative; padding-left: 18px; margin: 0 0 9px; font-size: 14px; line-height: 1.45; color: var(--text); }
   ul.clean li::before { content: ""; position: absolute; left: 0; top: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 
   .map-layout { display: grid; grid-template-columns: minmax(0,1fr) 330px; gap: 14px; margin-top: 4px; }
@@ -241,6 +241,59 @@
   .src { columns: 2; column-gap: 28px; }
   .src p { font-size: 12.5px; line-height: 1.5; color: var(--muted); margin: 0 0 9px; break-inside: avoid; }
   .src b { color: var(--text); }
+
+  @media (min-width: 1600px) {
+    .slide { padding: 64px 100px 100px; }
+    .kicker { font-size: 16px; }
+    h1 { font-size: 84px; max-width: 1560px; }
+    h2 { font-size: 54px; }
+    h3 { font-size: 25px; }
+    .lead { font-size: 27px; max-width: 1500px; }
+    .footnote { font-size: 16px; }
+    .card { padding: 22px 26px; }
+    .card p { font-size: 19px; }
+    .card .num { font-size: 15px; }
+    ul.clean li { font-size: 23px; margin-bottom: 13px; }
+    .thesis { font-size: 38px; }
+    .bigquote { font-size: 52px; max-width: 1560px; }
+    .stat { padding: 18px 22px; min-width: 175px; }
+    .stat b { font-size: 38px; }
+    .stat span { font-size: 15px; }
+    .pill { font-size: 17px; padding: 10px 16px; }
+    .tag { font-size: 14px; padding: 3px 10px; }
+    th { font-size: 15px; padding: 12px 14px; }
+    td { font-size: 18px; padding: 12px 14px; }
+    .gantt .gh { font-size: 14px; }
+    .gantt .rowlabel b { font-size: 15px; }
+    .gantt .rowlabel span { font-size: 12.5px; }
+    .gantt .gcell { height: 50px; }
+    .gantt .gcell.on .glabel { font-size: 12px; }
+    .chart { height: 330px; }
+    .bar b { font-size: 14px; }
+    .barlabel { font-size: 12px; }
+    .chart-note { font-size: 15px; }
+    .subrow { grid-template-columns: 230px 1fr 90px; font-size: 16px; margin: 9px 0; }
+    .subval { font-size: 15px; }
+    .geoevent b { font-size: 15px; }
+    .geoevent span { font-size: 13.5px; }
+    .geo-year { font-size: 36px; }
+    .geo-controls button { font-size: 16px; padding: 11px 18px; }
+    .frow { grid-template-columns: 330px 1fr 160px; }
+    .fval { font-size: 24px; }
+    .fnote { font-size: 14px; }
+    .fbar { height: 44px; }
+    .src p { font-size: 16px; }
+    .theme-btn { width: 54px; height: 54px; top: 24px; right: 30px; }
+    .theme-btn svg { width: 26px; height: 26px; }
+    .controls button { width: 50px; height: 50px; font-size: 24px; }
+    .counter { font-size: 15px; }
+    .dots i { width: 9px; height: 9px; }
+    .dots i.active { width: 26px; }
+    .progress { height: 3px; }
+    .map-layout { grid-template-columns: minmax(0, 1150px) 430px; justify-content: space-between; }
+    .geolist { max-height: 640px; }
+    .mapbox { max-width: 1150px; }
+  }
 
   @media (max-width: 1000px) {
     .slide { padding: 30px 28px 70px; }
@@ -446,7 +499,7 @@
   <section class="slide">
     <div class="kicker">Институции</div>
     <h2>Кто и когда владел конференцией</h2>
-    <ul class="clean" style="font-size:16px;max-width:1000px">
+    <ul class="clean" style="max-width:1500px">
       <li><b>2013–2014.</b> C++ User Group: Сергей Платонов. Первый митап в СПб — 20 человек, в Москве — 80.</li>
       <li><b>2015.</b> C++ Russia в Москве (14 докладов) и C++ CoreHard в Минске (4 доклада). Две независимые конференции.</li>
       <li><b>2019.</b> Организацию берёт <span class="hl">JUG Ru Group</span>. C++ Russia 2019 Москва — 600+ участников; появляется отдельный сезон в Санкт-Петербурге.</li>
