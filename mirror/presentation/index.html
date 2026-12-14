@@ -261,6 +261,23 @@
   .src p { font-size: 12.5px; line-height: 1.5; color: var(--muted); margin: 0 0 9px; break-inside: avoid; }
   .src b { color: var(--text); }
 
+
+  .archive-box {
+    margin-top: 22px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 18px 26px;
+    border-radius: 18px;
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+    background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 13%, transparent), transparent 58%), var(--panel);
+  }
+  .archive-wm { width: 168px; height: 64px; flex: none; }
+  .archive-kicker { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 800; }
+  .archive-title { font-size: 28px; font-weight: 800; line-height: 1.15; margin: 4px 0 7px; }
+  .archive-text { font-size: 18px; line-height: 1.45; color: var(--muted); }
+  .archive-text a { color: var(--accent); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+
   @media (min-width: 1600px) {
     .slide { padding: 64px 100px 100px; }
     .kicker { font-size: 16px; }
@@ -325,6 +342,11 @@
     .subname .em-badge { width: 22px; height: 22px; }
     .fnote .em-badge { width: 22px; height: 22px; }
     .h2logo .em-badge { width: 48px; height: 48px; }
+    .archive-box { padding: 26px 32px; gap: 32px; margin-top: 28px; }
+    .archive-wm { width: 210px; height: 80px; }
+    .archive-kicker { font-size: 15px; }
+    .archive-title { font-size: 38px; }
+    .archive-text { font-size: 24px; }
   }
 
   @media (max-width: 1000px) {
@@ -583,7 +605,6 @@
     <div class="kicker">Источники</div>
     <h2>Данные и ссылки</h2>
     <div class="src">
-      <p><b>Зеркало архива.</b> Каталог докладов, спикеров, карта площадок и это исследование — <a href="https://cpprussia-mirror.github.io/confarchive/">cpprussia-mirror.github.io/confarchive/</a></p>
       <p><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg> <b>C++ Russia / JUG Ru Group.</b> «C++ Russia: прошлое, настоящее и будущее», Habr, 17.12.2019 — <a href="https://habr.com/ru/companies/jugru/articles/480584/">habr.com/ru/companies/jugru/articles/480584</a></p>
       <p><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg> <b>C++ Russia 2019: 600+ участников.</b> Отчёт с конференции — <a href="https://pcnews.ru/blogs/c_russia_2019_nebolsoj_otcet_s_mesta_sobytij_i_anons_sleduusej_konferencii_v_sankt_peterburge-894850.html">pcnews.ru</a></p>
       <p><b>Архив C++ Russia 2015–2026.</b> cppconf.ru/archive; данные зеркала: data.js, people.js, venues.js, photos.js.</p>
@@ -599,6 +620,14 @@
       <p><svg class="em em-badge"><use href="#em-yadro-badge"></use></svg> <b>YADRO Events.</b> Митапы, в т.ч. YADRO × C++ Russia 10.09.2026 — <a href="https://meetups.yadro.com/cpp-msk-0926/">meetups.yadro.com</a></p>
       <p><b>Telegram-каналы.</b> cpprussia_channel, cppmoscow_channel, cppmoscow, CppSiberia, Yandex4Developers — публичные счётчики t.me.</p>
       <p><b>Рынок.</b> 1 млн IT-специалистов в России (2024) — «Ведомости»/Минцифры; TIOBE Index, январь 2024.</p>
+    </div>
+    <div class="archive-box">
+      <svg class="archive-wm" viewBox="0 0 362 138" aria-hidden="true"><use href="#wm-cpprussia"></use></svg>
+      <div>
+        <div class="archive-kicker">Сохраняем наследие</div>
+        <div class="archive-title">Зеркало архива C++ Russia</div>
+        <div class="archive-text">14 сезонов, 537 докладов, 396 спикеров, расписание, карта площадок и это исследование — на одном сайте:<br><a href="https://cpprussia-mirror.github.io/confarchive/">https://cpprussia-mirror.github.io/confarchive/</a></div>
+      </div>
     </div>
     <div class="footnote">Данные актуальны на 14.12.2026. Оценки помечены в тексте; числа докладов C++ Russia, HydraConf, sysConf и Zero Cost 2025 — подсчитаны по архивам.</div>
   </section>
