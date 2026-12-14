@@ -26,6 +26,25 @@ data/                   исходные JSON/HTML, из которых соби
 _work/                  общие HTTP-хелперы для скраперов
 ```
 
+## PowerPoint
+
+- `pptx/CppRussia_community_2026_light.pptx` — светлая версия;
+- `pptx/CppRussia_community_2026_dark.pptx` — тёмная версия в палитре HTML.
+
+25 слайдов: 10 основных, хаб по годам, 14 годовых слайдов и 4 финальных.
+Внутри 42 перехода между слайдами и 14 URL-ссылок; текст, таблица и диаграмма —
+нативные, логотипы и фон карты — векторные EMF. Растровых изображений нет.
+
+Пересборка:
+
+```
+python site_build/build_native_pptx.py
+python site_build/build_native_pptx_dark.py
+```
+
+Для пересборки нужны LibreOffice (конвертация SVG → EMF) и каталоги
+`pptx_render/vector` и `pptx_render/geo.json`.
+
 ## Локальный запуск
 
 Открыть `mirror/index.html` можно напрямую, но встроенный YouTube-плеер на

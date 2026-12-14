@@ -11,7 +11,8 @@ def read(f):
 
 
 def inner(svg):
-    i = svg.find(">") + 1
+    i = svg.find("<svg")
+    i = svg.find(">", i) + 1
     j = svg.rfind("</svg>")
     return svg[i:j]
 
