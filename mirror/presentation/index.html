@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ Russia: судьба конференции и живость сообщества</title>
+<style>
+  :root {
+    --bg: #050b0e;
+    --panel: #0d1612;
+    --panel2: #111c16;
+    --line: #1e2c23;
+    --text: #e9f1ea;
+    --muted: #9bb0a2;
+    --accent: #85d553;
+    --accent2: #4fbf7a;
+    --amber: #f0b429;
+    --blue: #6cb8ff;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at 80% 10%, #14251a 0%, var(--bg) 55%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    overflow: hidden;
+  }
+  .deck { position: relative; width: 100vw; height: 100vh; }
+  .slide {
+    position: absolute; inset: 0;
+    padding: 46px 64px 70px;
+    display: none; flex-direction: column;
+    opacity: 0; transition: opacity .25s ease;
+    overflow-y: auto;
+  }
+  .slide.active { display: flex; opacity: 1; }
+  .kicker { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  h1 { font-size: clamp(32px, 4.4vw, 58px); line-height: 1.08; margin: 14px 0 16px; max-width: 1050px; }
+  h2 { font-size: clamp(24px, 2.7vw, 38px); line-height: 1.15; margin: 8px 0 18px; }
+  h3 { margin: 0 0 8px; font-size: 17px; }
+  p { margin: 0 0 10px; }
+  .lead { font-size: clamp(15px, 1.5vw, 20px); color: var(--muted); line-height: 1.5; max-width: 980px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 12.5px; }
+  .footnote { color: var(--muted); font-size: 12px; margin-top: auto; padding-top: 10px; }
+  .hl { color: var(--accent); }
+  .amber { color: var(--amber); }
+  .blue { color: var(--blue); }
+
+  .hero { justify-content: center; }
+  .hero-photo {
+    position: absolute; inset: 0; z-index: -1; opacity: .16;
+    background-size: cover; background-position: center;
+    filter: saturate(.8) contrast(1.05);
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -2;
+    background: radial-gradient(circle at 20% 30%, #1c3322 0%, transparent 55%);
+  }
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .stat {
+    border: 1px solid var(--line); background: rgba(13,22,18,.82);
+    border-radius: 14px; padding: 12px 16px; min-width: 130px;
+  }
+  .stat b { display: block; font-size: 26px; color: var(--accent); line-height: 1.1; }
+  .stat span { font-size: 12px; color: var(--muted); }
+
+  .hero-sub { margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .pill { border: 1px solid var(--line); padding: 7px 12px; border-radius: 999px; font-size: 12.5px; color: var(--muted); background: rgba(13,22,18,.7); }
+  .pill b { color: var(--text); }
+
+  .cols { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; margin-top: 10px; }
+  .cols.two { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .card {
+    border: 1px solid var(--line); background: rgba(13,22,18,.85);
+    border-radius: 16px; padding: 16px 18px;
+  }
+  .card p { color: var(--muted); font-size: 14px; line-height: 1.45; }
+  .card .num { font-family: var(--mono); font-size: 12px; color: var(--accent); }
+
+  .thesis {
+    font-size: clamp(20px, 2.3vw, 32px); line-height: 1.3; font-weight: 700;
+    border-left: 4px solid var(--accent); padding: 4px 0 4px 18px; margin: 6px 0 18px;
+  }
+
+  /* Gantt */
+  .gantt { display: grid; grid-template-columns: 210px repeat(14, minmax(0,1fr)); gap: 4px; margin-top: 8px; }
+  .gantt .gh { font-size: 11px; color: var(--muted); text-align: center; padding: 2px 0; font-family: var(--mono); }
+  .gantt .rowlabel { font-size: 12px; padding: 6px 0; line-height: 1.25; }
+  .gantt .rowlabel b { display: block; font-size: 12.5px; }
+  .gantt .rowlabel span { color: var(--muted); font-size: 10.5px; }
+  .gcell { height: 38px; border-radius: 7px; background: var(--panel); border: 1px solid var(--line); position: relative; }
+  .gcell.on { background: color-mix(in srgb, var(--accent) 24%, transparent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+  .gcell.on.meetup { border-style: dashed; background: color-mix(in srgb, var(--accent2) 16%, transparent); }
+  .gcell.on.est { opacity: .6; }
+  .gcell.jugru { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--amber) 55%, transparent); background: color-mix(in srgb, var(--amber) 14%, var(--panel)); }
+  .gcell.on .glabel { position: absolute; inset: 0; display: grid; place-items: center; font-size: 10px; color: var(--text); font-family: var(--mono); }
+  .gcell.on.hybrid { background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 26%, transparent) 50%, color-mix(in srgb, var(--blue) 22%, transparent) 50%); }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; font-size: 12px; color: var(--muted); }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+
+  /* bars */
+  .chart { display: flex; align-items: flex-end; gap: 7px; height: 270px; padding: 10px 4px 0; border-bottom: 1px solid var(--line); margin-top: 6px; }
+  .barwrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; }
+  .bar { border-radius: 6px 6px 0 0; background: color-mix(in srgb, var(--accent) 70%, transparent); position: relative; min-height: 3px; transition: height .5s ease; }
+  .bar.online { background: color-mix(in srgb, var(--blue) 62%, transparent); }
+  .bar.hybrid { background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--blue) 70%, transparent)); }
+  .bar b { position: absolute; top: -19px; left: 0; right: 0; text-align: center; font-size: 11px; font-family: var(--mono); color: var(--text); }
+  .barlabel { text-align: center; font-size: 10px; color: var(--muted); margin-top: 6px; font-family: var(--mono); }
+  .barlabel.hot { color: var(--amber); }
+  .chart-note { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; font-size: 12px; color: var(--muted); }
+
+  table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+  th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  td { padding: 9px 10px; border-bottom: 1px solid var(--line); font-size: 13.5px; vertical-align: top; }
+  td b { color: var(--text); }
+  tr:hover td { background: rgba(133,213,83,.04); }
+  .tag { display: inline-block; font-size: 10.5px; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); margin-right: 4px; white-space: nowrap; }
+  .tag.g { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+  .tag.a { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 40%, transparent); }
+  .tag.b { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 40%, transparent); }
+
+  ul.clean { margin: 0; padding: 0; list-style: none; }
+  ul.clean li { position: relative; padding-left: 18px; margin: 0 0 9px; font-size: 14px; line-height: 1.45; color: #cfdbd2; }
+  ul.clean li::before { content: ""; position: absolute; left: 0; top: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+
+  .map-layout { display: grid; grid-template-columns: minmax(0,1fr) 330px; gap: 14px; margin-top: 4px; }
+  .mapbox { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 8px; position: relative; min-height: 430px; }
+  #geoMap { width: 100%; height: 414px; display: block; }
+  .city { cursor: default; }
+  .city-dot { fill: #2a3a2f; stroke: #3a4d3f; stroke-width: 1; transition: fill .25s, stroke .25s; }
+  .city.on .city-dot { fill: var(--accent); stroke: #dff5cf; stroke-width: 2; }
+  .city-ring { fill: none; stroke: var(--accent); stroke-width: 1.5; opacity: 0; }
+  .city.on .city-ring { animation: pulse 1.7s ease-out infinite; }
+  @keyframes pulse { 0% { opacity: .7; r: 7; } 100% { opacity: 0; r: 24; } }
+  .city-label { fill: var(--muted); font-size: 12px; }
+  .city.on .city-label { fill: var(--text); font-weight: 700; }
+  .geo-controls { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+  .geo-controls input[type=range] { flex: 1; accent-color: var(--accent); }
+  .geo-controls button {
+    background: var(--accent); color: #06130a; border: 0; border-radius: 10px;
+    padding: 8px 14px; font-weight: 700; cursor: pointer; font-size: 13px;
+  }
+  .geo-year { font-family: var(--mono); font-size: 26px; color: var(--accent); min-width: 64px; text-align: center; }
+  .geolist { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 14px; overflow-y: auto; max-height: 470px; }
+  .geolist h3 { margin: 0 0 10px; }
+  .geoevent { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .geoevent:last-child { border-bottom: 0; }
+  .geoevent b { display: block; font-size: 13px; line-height: 1.3; }
+  .geoevent span { font-size: 12px; color: var(--muted); }
+  .geoevent .tag { margin-top: 4px; }
+
+  .subs { margin-top: 8px; }
+  .subrow { display: grid; grid-template-columns: 180px 1fr 70px; gap: 8px; align-items: center; margin: 7px 0; font-size: 12.5px; }
+  .subbar { height: 16px; border-radius: 5px; background: var(--panel2); overflow: hidden; }
+  .subbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent2), var(--accent)); border-radius: 5px; }
+  .subval { font-family: var(--mono); text-align: right; color: var(--muted); }
+
+  .funnel { margin-top: 10px; }
+  .frow { display: grid; grid-template-columns: 250px 1fr 130px; gap: 10px; align-items: center; margin: 10px 0; }
+  .fbar { height: 34px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 26%, transparent); position: relative; overflow: hidden; }
+  .fbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent2), var(--accent)); }
+  .fval { text-align: right; font-family: var(--mono); font-size: 17px; color: var(--accent); }
+  .fnote { font-size: 12px; color: var(--muted); }
+
+  .bigquote { font-size: clamp(22px, 2.6vw, 36px); line-height: 1.25; font-weight: 800; max-width: 1050px; }
+  .bigquote .hl { color: var(--accent); }
+
+  .controls {
+    position: fixed; right: 22px; bottom: 16px; display: flex; gap: 8px; align-items: center; z-index: 10;
+  }
+  .controls button {
+    width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line);
+    background: rgba(13,22,18,.9); color: var(--text); font-size: 18px; cursor: pointer;
+  }
+  .controls button:hover { border-color: var(--accent); color: var(--accent); }
+  .counter { font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 0 6px; }
+  .dots { position: fixed; left: 50%; transform: translateX(-50%); bottom: 20px; display: flex; gap: 6px; z-index: 10; }
+  .dots i { width: 7px; height: 7px; border-radius: 50%; background: #2a3a2f; cursor: pointer; transition: all .2s; }
+  .dots i.active { background: var(--accent); width: 20px; border-radius: 4px; }
+  .progress { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--accent); z-index: 11; transition: width .2s; }
+
+  .src { columns: 2; column-gap: 28px; }
+  .src p { font-size: 12.5px; line-height: 1.5; color: var(--muted); margin: 0 0 9px; break-inside: avoid; }
+  .src b { color: var(--text); }
+
+  @media (max-width: 1000px) {
+    .slide { padding: 30px 28px 70px; }
+    .cols { grid-template-columns: 1fr; }
+    .map-layout { grid-template-columns: 1fr; }
+    .geolist { max-height: 260px; }
+    .gantt { grid-template-columns: 150px repeat(14, minmax(0,1fr)); }
+    .frow { grid-template-columns: 1fr; }
+    .subrow { grid-template-columns: 130px 1fr 60px; }
+  }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <!-- 1 -->
+  <section class="slide active hero">
+    <div class="hero-photo" style="background-image:url('https://cdn4.telesco.pe/file/LV8g2VnF1XdVEvQb920GJn_gYNUIkCOT6yBisO9LlHDDiDXmNASJHBXwtt8KgaVIc4GowXRUULpgXjBXHmeyg5RrFzt8Ah7qwU6kjI0JmJKyhWxu5JCamRMUkOijhNo0SNI1pzTyhZt1tXz0kuSK5a3iaTtpmUpDZoA2De48aR6Eik1SKYpc4aRHz6Dq_WE67MJo1PrYl1UmLW5NBawcXmDOgUouj4SHJ2Wk8FMMegZ55gHHt7O62oukTTlC9PdNxv5Pc43ePJTlyHIM63ne9hSyRIYjUHK_f-w3Rx7-nUwgjaSGNXLiGIrJLeDx4t0E_TGcl97PlzpDZCSNEP5-sg.jpg')"></div>
+    <div class="kicker">Исследование · 2013–2026</div>
+    <h1>C++&nbsp;Russia: судьба конференции<br>и живость сообщества</h1>
+    <p class="lead">14 сезонов, 537 докладов и 396 спикеров — и локальные сообщества от Москвы и Новосибирска до Еревана и Белграда. Есть ли сегодня запрос на общую C++-конференцию?</p>
+    <div class="stats">
+      <div class="stat"><b>14</b><span>сезонов C++ Russia</span></div>
+      <div class="stat"><b>537</b><span>докладов и записей</span></div>
+      <div class="stat"><b>396</b><span>спикеров в каталоге</span></div>
+      <div class="stat"><b>9</b><span>площадок в карте</span></div>
+      <div class="stat"><b>6</b><span>лет гибрида (2021–2026)</span></div>
+    </div>
+    <div class="hero-sub">
+      <span class="pill"><b>JUG Ru Group</b> с 2019</span>
+      <span class="pill"><b>600+</b> участников C++ Russia 2019 Москва</span>
+      <span class="pill"><b>2026</b> — последний сезон</span>
+      <span class="pill"><b>Back to Back 2026</b> — Москва · Белград · Ереван</span>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <div class="kicker">Тезис</div>
+    <h2>Локальные сообщества — фундамент, общая конференция — крыша</h2>
+    <div class="thesis">Если в городах есть живые C++-сообщества, им нужна общая площадка, где они встречаются и обмениваются опытом.</div>
+    <div class="cols">
+      <div class="card">
+        <div class="num">01 · 2013–2014</div>
+        <h3>Спрос появился снизу</h3>
+        <p>Первый митап C++ User Group в Санкт-Петербурге (декабрь 2013) — <b>20 человек</b>. Через два месяца в Москве — уже <b>80</b>. Дальше — Нижний Новгород, Казань, Иннополис, Екатеринбург, Новосибирск.</p>
+      </div>
+      <div class="card">
+        <div class="num">02 · 2015–2018</div>
+        <h3>Появилась конференция</h3>
+        <p>C++ Russia: Москва и Санкт-Петербург. <b>14 докладов в 2015</b> → <b>34 в 2018</b>. Конференция выросла из сети митапов, а не наоборот.</p>
+      </div>
+      <div class="card">
+        <div class="num">03 · 2019–2026</div>
+        <h3>Институция и её финал</h3>
+        <p>В 2019 организацию берёт <b>JUG Ru Group</b>. 2019 Москва — 600+ участников. 2020–2021 — онлайн, 2022–2026 — гибрид. <b>2026 — последний сезон</b>, конференция закрыта.</p>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:16px">Вопрос: сохранилась ли локальная база после пандемии, релокаций и закрытия C++ Russia? Ответ ниже — по датам, докладам, каналам и городам.</p>
+    <div class="footnote">Источники: Habr / JUG Ru Group, «C++ Russia: прошлое, настоящее и будущее» (2019); cppconf.ru; подсчёты по каталогу зеркала.</div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide">
+    <div class="kicker">Хронология</div>
+    <h2>Конференции и митапы, 2013–2026</h2>
+    <div class="gantt" id="gantt"></div>
+    <div class="legend">
+      <span><i style="background:var(--accent)"></i>конференция</span>
+      <span><i style="background:color-mix(in srgb,var(--accent2) 50%,transparent);border:1px dashed var(--accent2)"></i>митапы</span>
+      <span><i style="background:var(--blue)"></i>онлайн/гибрид</span>
+      <span><i style="background:var(--amber)"></i>период JUG Ru Group (2019–2026)</span>
+      <span><i style="background:var(--panel);opacity:.6"></i>оценка по неполным данным</span>
+    </div>
+    <div class="footnote">C++ Russia — 14 сезонов (2015–2026). HydraConf — 2019–2022. sysConf — 2025. C++ Zero Cost Conf — 2023–2025, Back to Back — 2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.</div>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <div class="kicker">C++ Russia в цифрах</div>
+    <h2>Число докладов по сезонам</h2>
+    <div class="chart" id="cppChart"></div>
+    <div class="chart-note">
+      <span><i class="tag g">офлайн</i></span>
+      <span><i class="tag b">онлайн</i></span>
+      <span><i class="tag a">гибрид</i></span>
+      <span>2019 — 600+ участников в Москве; 2019 Piter — отдельный сезон.</span>
+    </div>
+    <div class="stats" style="margin-top:16px">
+      <div class="stat"><b>537</b><span>докладов/видео</span></div>
+      <div class="stat"><b>472</b><span>в каталоге</span></div>
+      <div class="stat"><b>396</b><span>спикеров</span></div>
+      <div class="stat"><b>270</b><span>PDF-презентаций</span></div>
+      <div class="stat"><b>9</b><span>площадок</span></div>
+    </div>
+    <div class="footnote">Подсчёт по данным зеркала: mirror/data.js, mirror/people.js. Пик — 2023 год (64 доклада), финальный сезон 2026 — 50.</div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <div class="kicker">Соседние конференции</div>
+    <h2>Та же метрика: даты, города, доклады</h2>
+    <table>
+      <thead><tr><th>Конференция</th><th>Годы</th><th>Города</th><th>Доклады</th><th>Участники</th></tr></thead>
+      <tbody>
+        <tr><td><b>HydraConf</b><br><span class="tag">JUG Ru Group</span></td><td>2019–2022</td><td>СПб · онлайн</td><td>19 → 25 → 26 → 44</td><td>400–500 (2020, оценка)</td></tr>
+        <tr><td><b>sysConf</b><br><span class="tag">JUG Ru Group</span></td><td>2025</td><td>Москва</td><td>22</td><td>—</td></tr>
+        <tr><td><b>C++ Zero Cost Conf</b><br><span class="tag b">Яндекс</span></td><td>2023, 2024, 2025</td><td>Москва · Белград · онлайн</td><td>13 (2025)</td><td>бесплатно</td></tr>
+        <tr><td><b>Back to Back</b><br><span class="tag b">Яндекс</span></td><td>2026</td><td>Москва · Белград · Ереван</td><td>3 трека</td><td>бесплатно, гибрид</td></tr>
+        <tr><td><b>C++ Siberia</b><br><span class="tag">локальная</span></td><td>2015–2021</td><td>Новосибирск</td><td>8–13 за сезон</td><td>—</td></tr>
+        <tr><td><b>C++ Armenia</b><br><span class="tag">локальная</span></td><td>2015–2024</td><td>Ереван</td><td>митапы; 10-й — 25.10.2024</td><td>—</td></tr>
+        <tr><td><b>C++ Serbia</b><br><span class="tag">локальная</span></td><td>2024–2026</td><td>Белград</td><td>митапы и воркшопы</td><td>—</td></tr>
+        <tr><td><b>Yadro Events</b><br><span class="tag">YADRO</span></td><td>2026</td><td>Москва · СПб · онлайн</td><td>митапы (в т.ч. C++/Linux kernel)</td><td>—</td></tr>
+      </tbody>
+    </table>
+    <div class="footnote">HydraConf: hydraconf.com/archive. sysConf: sysconf.pro (22 марта 2025, Москва). Zero Cost: 29.07.2023 Москва+Белград, 27.07.2024 Москва, 02.08.2025 Москва+онлайн. C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр». C++ Armenia — 10-й митап, AUA, Ереван.</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <div class="kicker">Люди и каналы</div>
+    <h2>Локальные сообщества не исчезли</h2>
+    <div class="cols two">
+      <div>
+        <div class="card" style="margin-bottom:10px">
+          <h3>C++ User Group · Москва и СПб</h3>
+          <p>Первый митап — 20 человек (СПб, 2013), второй — 80 (Москва, 2014). Сеть дошла до Н. Новгорода, Казани, Иннополиса, Екатеринбурга, Новосибирска. Сейчас — телеграм-канал <b>cppmoscow_channel</b> (354 подписчика) и чат <b>cppmoscow</b> (435 участников).</p>
+        </div>
+        <div class="card" style="margin-bottom:10px">
+          <h3>C++ Siberia · Новосибирск</h3>
+          <p>Конференция 2015–2021, 8–13 докладов за сезон. Чат — 108 участников. Локальная площадка, независимая от Москвы.</p>
+        </div>
+        <div class="card" style="margin-bottom:10px">
+          <h3>C++ Armenia · Ереван</h3>
+          <p>10-й митап — 25 октября 2024, American University of Armenia. Канал сообщества живёт вокруг AUA и локальных инженеров.</p>
+        </div>
+        <div class="card">
+          <h3>C++ Serbia · Белград</h3>
+          <p>События 2026: C++ Serbia Assembly (25 марта) и Picnic (14 августа). Белградская половина программы Back to Back 2026 сформирована локальным сообществом.</p>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <h3>Telegram: подписчики и участники</h3>
+          <div class="subs" id="subs"></div>
+          <p class="small muted" style="margin-top:10px">Данные t.me на декабрь 2026. «Yandex for Developers» — общий канал Яндекса, не только C++.</p>
+        </div>
+        <div class="card" style="margin-top:10px">
+          <h3>Ещё один слой: YADRO</h3>
+          <p>Yadro Events проводит митапы по C++, Linux kernel, QA, FPGA, Go и RISC-V — в Москве, Санкт-Петербурге и онлайн. 10 сентября 2026 — совместная встреча <b>YADRO × C++ Russia</b>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footnote">Числа подписчиков — публичные счётчики Telegram (t.me) на 14.12.2026. Первые митапы — из рассказа Сергея Платонова (Habr, 2019).</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <div class="kicker">География</div>
+    <h2>Где сообщество живо: год за годом</h2>
+    <div class="map-layout">
+      <div>
+        <div class="mapbox"><svg id="geoMap" viewBox="0 0 900 420" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="geo-controls">
+          <button id="geoPlay">▶ Играть</button>
+          <input type="range" id="geoYear" min="2013" max="2026" step="1" value="2013">
+          <div class="geo-year" id="geoYearLabel">2013</div>
+        </div>
+      </div>
+      <div class="geolist">
+        <h3 id="geolistTitle">2013</h3>
+        <div id="geolist"></div>
+      </div>
+    </div>
+    <div class="footnote">Схематическая проекция (не карта): города по координатам, радиус — активность в выбранном году. Онлайн-события помечены отдельно.</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <div class="kicker">Оценка аудитории</div>
+    <h2>Сколько людей в русскоязычном C++</h2>
+    <div class="funnel" id="funnel"></div>
+    <div class="cols two" style="margin-top:14px">
+      <div class="card">
+        <h3>Как считали</h3>
+        <p>1 млн IT-специалистов в России (2024). Доля C++ — диапазон <b>8–12%</b> (TIOBE: 10,29% в 2024; опросы дают близкие значения). Плюс русскоязычные инженеры в Армении, Сербии и других странах релокации — оценка <b>+20–40 тыс.</b></p>
+      </div>
+      <div class="card">
+        <h3>Что это значит</h3>
+        <p>TAM — <b>100–160 тыс.</b> разработчиков. Активное ядро (Telegram, митапы, конференции) — <b>30–35 тыс.</b> Офлайн-ядро одной конференции — <b>0,5–1 тыс.</b> человек. Этого достаточно для ежегодной конференции и региональной сети.</p>
+      </div>
+    </div>
+    <div class="footnote">Оценка, не перепись. Источники: Минцифры/«Ведомости» — 1 млн IT-специалистов (2024); TIOBE January 2024; публичные счётчики Telegram; 600+ участников C++ Russia 2019 и 400–500 Hydra 2020.</div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <div class="kicker">Институции</div>
+    <h2>Кто и когда владел конференцией</h2>
+    <ul class="clean" style="font-size:16px;max-width:1000px">
+      <li><b>2013–2014.</b> C++ User Group: Сергей Платонов. Первый митап в СПб — 20 человек, в Москве — 80.</li>
+      <li><b>2015.</b> C++ Russia в Москве. 14 докладов. Конференция вырастает из митап-сети.</li>
+      <li><b>2019.</b> Организацию берёт <span class="hl">JUG Ru Group</span>. C++ Russia 2019 Москва — 600+ участников; появляется отдельный сезон в Санкт-Петербурге.</li>
+      <li><b>2020–2021.</b> Пандемия: оба сезона 2020 и 2021 — полностью онлайн (36 и 28 докладов в 2020, 50 — в 2021).</li>
+      <li><b>2022–2026.</b> Гибрид: онлайн-дни + офлайн в СПб (2022) и Москве (2023–2026).</li>
+      <li><b>2022.</b> HydraConf проводит последний сезон (44 доклада); C++ Siberia не проводилась после 2021.</li>
+      <li><b>2023.</b> Яндекс запускает <b>C++ Zero Cost Conf</b> в Москве и Белграде.</li>
+      <li><b>2025.</b> JUG Ru Group запускает <b>sysConf</b> (22 доклада, Москва).</li>
+      <li><b>2026.</b> C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в <b>Back to Back</b> (Москва, Белград, Ереван).</li>
+    </ul>
+    <div class="footnote">JUG Ru Group: «C++ Russia: прошлое, настоящее и будущее» (Habr, 17.12.2019). C++ Russia 2019 Москва — 600+ (pcnews). Hydra 2022 — последний сезон (hydraconf.com).</div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <div class="kicker">Вывод</div>
+    <div class="bigquote">Сообщество живо.<br>Вопрос — <span class="hl">кто соберёт его в одну точку</span>.</div>
+    <div class="cols three" style="margin-top:22px">
+      <div class="card"><h3>База есть</h3><p>Москва, Санкт-Петербург, Новосибирск, Екатеринбург, Казань/Иннополис, Ереван, Белград. Митапы, чаты, локальные конференции — всё это сохранилось.</p></div>
+      <div class="card"><h3>Общая площадка — под вопросом</h3><p>C++ Russia закрыта после 2026 года. «Большая» C++-конференция выпала из календаря именно тогда, когда локальная сеть жива.</p></div>
+      <div class="card"><h3>Запрос считывается</h3><p>Back to Back (Москва–Белград–Ереван, бесплатно) и региональные митапы собирают ту же аудиторию. Нужна нейтральная площадка, где встречаются все города.</p></div>
+    </div>
+    <p class="lead" style="margin-top:18px">Следующий шаг: проверить спрос на 2027 год — опрос в каналах, 2–3 пилотных митапа, партнёрство с C++ Armenia, C++ Serbia и C++ User Group.</p>
+    <div class="footnote">Оценка: 100–160 тыс. русскоязычных C++-разработчиков; активное ядро — 30–35 тыс.; офлайн-ядро — 0,5–1 тыс. на конференцию.</div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <div class="kicker">Источники</div>
+    <h2>Данные и ссылки</h2>
+    <div class="src">
+      <p><b>C++ Russia / JUG Ru Group.</b> «C++ Russia: прошлое, настоящее и будущее», Habr, 17.12.2019 — <a href="https://habr.com/ru/companies/jugru/articles/480584/">habr.com/ru/companies/jugru/articles/480584</a></p>
+      <p><b>C++ Russia 2019: 600+ участников.</b> Отчёт с конференции — <a href="https://pcnews.ru/blogs/c_russia_2019_nebolsoj_otcet_s_mesta_sobytij_i_anons_sleduusej_konferencii_v_sankt_peterburge-894850.html">pcnews.ru</a></p>
+      <p><b>Архив C++ Russia 2015–2026.</b> cppconf.ru/archive; данные зеркала: data.js, people.js, venues.js, photos.js.</p>
+      <p><b>HydraConf.</b> Архив 2019–2022 — <a href="https://hydraconf.com/archive/">hydraconf.com/archive</a></p>
+      <p><b>sysConf 2025.</b> 22 марта, Москва — <a href="https://sysconf.pro/">sysconf.pro</a></p>
+      <p><b>C++ Zero Cost Conf.</b> 2023: Москва и Белград (Yandex for Developers); 2025: 2 августа, Москва и онлайн — <a href="https://habr.com/ru/companies/yandex/articles/929520/">Habr/Яндекс</a></p>
+      <p><b>Back to Back 2026.</b> 1 августа, Москва, Белград, Ереван — <a href="https://habr.com/ru/companies/yandex/news/1053936/">Habr/Яндекс</a></p>
+      <p><b>C++ Siberia.</b> 14–16 февраля 2019, «Новосибирск Экспоцентр» — <a href="https://www.novosibexpo.ru/news/13.html?y=2019">novosibexpo.ru</a>; 2020 — <a href="https://isocpp.org/blog/2020/04/trip-report-cpp-siberia-2020">isocpp.org</a></p>
+      <p><b>C++ Armenia.</b> 10-й митап, 25.10.2024, AUA — <a href="https://www.linkedin.com/posts/ashvardanian_were-back-with-the-10th-anniversary-edition-activity-7251973384740245510-QrWR">LinkedIn</a></p>
+      <p><b>C++ Serbia.</b> События и сообщество — <a href="https://cppserbia.org/en">cppserbia.org</a></p>
+      <p><b>YADRO Events.</b> Митапы, в т.ч. YADRO × C++ Russia 10.09.2026 — <a href="https://meetups.yadro.com/cpp-msk-0926/">meetups.yadro.com</a></p>
+      <p><b>Telegram-каналы.</b> cpprussia_channel, cppmoscow_channel, cppmoscow, CppSiberia, Yandex4Developers — публичные счётчики t.me.</p>
+      <p><b>Рынок.</b> 1 млн IT-специалистов в России (2024) — «Ведомости»/Минцифры; TIOBE Index, январь 2024.</p>
+    </div>
+    <div class="footnote">Данные актуальны на 14.12.2026. Оценки помечены в тексте; числа докладов C++ Russia, HydraConf, sysConf и Zero Cost 2025 — подсчитаны по архивам.</div>
+  </section>
+
+</div>
+
+<div class="dots" id="dots"></div>
+<div class="controls">
+  <button id="prev" aria-label="Назад">‹</button>
+  <span class="counter" id="counter">1 / 11</span>
+  <button id="next" aria-label="Вперёд">›</button>
+</div>
+<div class="progress" id="progress"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------------- data ---------------- */
+  const CPP = [
+    { y: '2015', date: '27–28 фев', city: 'Москва', talks: 14, fmt: 'offline' },
+    { y: '2016', date: '26–27 фев', city: 'Санкт-Петербург', talks: 25, fmt: 'offline' },
+    { y: '2017', date: '23–25 фев', city: 'Москва', talks: 26, fmt: 'offline' },
+    { y: '2018', date: '19–21 апр', city: 'Санкт-Петербург', talks: 34, fmt: 'offline' },
+    { y: '2019', date: '19–20 апр', city: 'Москва', talks: 28, fmt: 'offline', note: '600+' },
+    { y: '2019P', label: '2019 P', date: '31 окт–1 ноя', city: 'Санкт-Петербург', talks: 30, fmt: 'offline' },
+    { y: '2020M', label: '2020 M', date: '29 июн–2 июл', city: 'online', talks: 36, fmt: 'online' },
+    { y: '2020P', label: '2020 P', date: '11–14 ноя', city: 'online', talks: 28, fmt: 'online' },
+    { y: '2021', date: '15–18 ноя', city: 'online', talks: 50, fmt: 'online' },
+    { y: '2022', date: '6–8 июн + 26 июн', city: 'online + СПб', talks: 54, fmt: 'hybrid' },
+    { y: '2023', date: '11–12 мая + 23–24 мая', city: 'online + Москва', talks: 64, fmt: 'hybrid' },
+    { y: '2024', date: '24 мая + 2–3 июн', city: 'online + Москва', talks: 51, fmt: 'hybrid' },
+    { y: '2025', date: '13 мар + 20–21 мар', city: 'online + Москва', talks: 47, fmt: 'hybrid' },
+    { y: '2026', date: '7 мая + 16–17 мая', city: 'online + Москва', talks: 50, fmt: 'hybrid', note: 'финал' }
+  ];
+
+  const GANTT = [
+    { name: 'C++ User Group', city: 'СПб · Москва · регионы', from: 2013, to: 2026, kind: 'meetup' },
+    { name: 'C++ Siberia', city: 'Новосибирск', years: [2015, 2016, 2017, 2019, 2020, 2021], kind: 'conf' },
+    { name: 'C++ Russia', city: 'Москва · СПб · online', from: 2015, to: 2026, kind: 'conf', jugru: 2019, counts: { 2015: 14, 2016: 25, 2017: 26, 2018: 34, 2019: '28+30', 2020: '36+28', 2021: 50, 2022: 54, 2023: 64, 2024: 51, 2025: 47, 2026: 50 } },
+    { name: 'HydraConf', city: 'СПб · online', years: [2019, 2020, 2021, 2022], kind: 'conf' },
+    { name: 'Zero Cost → Back to Back', city: 'Москва · Белград · Ереван', years: [2023, 2024, 2025, 2026], kind: 'conf' },
+    { name: 'sysConf', city: 'Москва', years: [2025], kind: 'conf' },
+    { name: 'C++ Armenia', city: 'Ереван', from: 2015, to: 2024, kind: 'meetup', est: true },
+    { name: 'C++ Serbia', city: 'Белград', from: 2024, to: 2026, kind: 'meetup', est: true }
+  ];
+
+  const SUBS = [
+    { name: 'Yandex for Developers', val: 28600, label: '28,6 тыс.' },
+    { name: 'C++ Russia', val: 1400, label: '1,4 тыс.' },
+    { name: 'C++ Moscow (канал)', val: 354, label: '354' },
+    { name: 'C++ Moscow (чат)', val: 435, label: '435' },
+    { name: 'Hydra (чат)', val: 309, label: '309' },
+    { name: 'C++ Siberia (чат)', val: 108, label: '108' }
+  ];
+
+  const FUNNEL = [
+    { label: 'IT-специалисты в России', val: '1 млн', width: 100, note: '2024, Минцифры / «Ведомости»' },
+    { label: 'Разработчики C++ в России (8–12%)', val: '80–120 тыс.', width: 62, note: 'оценка по доле C++' },
+    { label: 'Русскоязычные C++ за рубежом', val: '+20–40 тыс.', width: 48, note: 'Армения, Сербия, др.' },
+    { label: 'TAM: весь русскоязычный C++', val: '100–160 тыс.', width: 70, note: 'оценка' },
+    { label: 'Активное ядро (каналы, митапы)', val: '30–35 тыс.', width: 22, note: 'Telegram + офлайн' },
+    { label: 'Офлайн-ядро конференции', val: '0,5–1 тыс.', width: 6, note: 'C++ Russia 2019: 600+' }
+  ];
+
+  /* geography */
+  const CITIES = {
+    spb: { name: 'Санкт-Петербург', x: 184, y: 71, lx: 10, ly: 4 },
+    msk: { name: 'Москва', x: 270, y: 130, lx: 10, ly: 4 },
+    nnov: { name: 'Нижний Новгород', x: 348, y: 122, lx: 0, ly: -13, anchor: 'middle' },
+    kzn: { name: 'Казань', x: 409, y: 129, lx: 10, ly: -10 },
+    inn: { name: 'Иннополис', x: 404, y: 140, lx: 10, ly: 18 },
+    ekb: { name: 'Екатеринбург', x: 547, y: 115, lx: 10, ly: 4 },
+    nsk: { name: 'Новосибирск', x: 815, y: 140, lx: 10, ly: 4 },
+    sar: { name: 'Саратов', x: 372, y: 189, lx: 10, ly: 4 },
+    evn: { name: 'Ереван', x: 354, y: 347, lx: 10, ly: 4 },
+    bgr: { name: 'Белград', x: 66, y: 283, lx: 10, ly: 4 }
+  };
+
+  const GEO = {
+    2013: [{ c: 'spb', t: 'C++ User Group #1', d: '20 человек', k: 'meetup' }],
+    2014: [{ c: 'msk', t: 'C++ User Group Москва', d: '80 человек', k: 'meetup' }],
+    2015: [
+      { c: 'msk', t: 'C++ Russia 2015', d: '14 докладов', k: 'conf' },
+      { c: 'nsk', t: 'C++ Siberia 2015', d: '13 видео', k: 'conf' }
+    ],
+    2016: [
+      { c: 'spb', t: 'C++ Russia 2016', d: '25 докладов', k: 'conf' },
+      { c: 'nsk', t: 'C++ Siberia 2016', d: '11 видео', k: 'conf' }
+    ],
+    2017: [
+      { c: 'msk', t: 'C++ Russia 2017', d: '26 докладов', k: 'conf' },
+      { c: 'nsk', t: 'C++ Siberia 2017', d: '8 видео', k: 'conf' }
+    ],
+    2018: [
+      { c: 'spb', t: 'C++ Russia 2018', d: '34 доклада', k: 'conf' },
+      { c: 'spb', t: 'C++ User Group', d: 'митапы', k: 'meetup' }
+    ],
+    2019: [
+      { c: 'msk', t: 'C++ Russia 2019', d: '28 докладов · 600+ человек', k: 'conf' },
+      { c: 'spb', t: 'C++ Russia 2019 Piter', d: '30 докладов', k: 'conf' },
+      { c: 'spb', t: 'HydraConf 2019', d: '19 докладов', k: 'conf' },
+      { c: 'nsk', t: 'C++ Siberia 2019', d: '14–16 февраля · 12 видео', k: 'conf' },
+      { c: 'online', t: 'JUG Ru Group берёт C++ Russia', d: 'организационный переход', k: 'note' }
+    ],
+    2020: [
+      { c: 'online', t: 'C++ Russia 2020 Moscow', d: '29 июня–2 июля · 36 докладов', k: 'online' },
+      { c: 'online', t: 'C++ Russia 2020 Piter', d: '11–14 ноября · 28 докладов', k: 'online' },
+      { c: 'online', t: 'HydraConf 2020', d: '6–9 июля · 25 докладов · 400–500', k: 'online' },
+      { c: 'nsk', t: 'C++ Siberia 2020', d: '11 видео', k: 'conf' }
+    ],
+    2021: [
+      { c: 'online', t: 'C++ Russia 2021', d: '15–18 ноября · 50 докладов', k: 'online' },
+      { c: 'online', t: 'HydraConf 2021', d: '15–18 июня · 26 докладов', k: 'online' },
+      { c: 'nsk', t: 'C++ Siberia 2021', d: '12 видео', k: 'conf' }
+    ],
+    2022: [
+      { c: 'spb', t: 'C++ Russia 2022', d: '3 онлайн-дня + 26 июня · 54 доклада', k: 'conf' },
+      { c: 'spb', t: 'HydraConf 2022', d: 'онлайн + 26 июня · 44 доклада', k: 'conf' }
+    ],
+    2023: [
+      { c: 'msk', t: 'C++ Russia 2023', d: '2 онлайн-дня + 2 офлайн · 64 доклада', k: 'conf' },
+      { c: 'msk', t: 'C++ Zero Cost Conf 2023', d: '29 июля', k: 'conf' },
+      { c: 'bgr', t: 'C++ Zero Cost Conf 2023', d: '29 июля', k: 'conf' }
+    ],
+    2024: [
+      { c: 'msk', t: 'C++ Russia 2024', d: '1 онлайн-день + 2 офлайн · 51 доклад', k: 'conf' },
+      { c: 'msk', t: 'C++ Zero Cost Conf 2024', d: '27 июля', k: 'conf' },
+      { c: 'evn', t: 'C++ Armenia Meetup #10', d: '25 октября · AUA', k: 'meetup' }
+    ],
+    2025: [
+      { c: 'msk', t: 'C++ Russia 2025', d: '1 онлайн-день + 2 офлайн · 47 докладов', k: 'conf' },
+      { c: 'msk', t: 'C++ Zero Cost Conf 2025', d: '2 августа · онлайн', k: 'conf' },
+      { c: 'msk', t: 'sysConf 2025', d: '22 марта · 22 доклада', k: 'conf' }
+    ],
+    2026: [
+      { c: 'msk', t: 'C++ Russia 2026', d: '1 онлайн-день + 2 офлайн · 50 докладов · финал', k: 'conf' },
+      { c: 'msk', t: 'Back to Back 2026', d: '1 августа', k: 'conf' },
+      { c: 'bgr', t: 'Back to Back 2026', d: '1 августа', k: 'conf' },
+      { c: 'evn', t: 'Back to Back 2026', d: '1 августа', k: 'conf' },
+      { c: 'msk', t: 'YADRO × C++ Russia', d: '10 сентября', k: 'meetup' },
+      { c: 'bgr', t: 'C++ Serbia Assembly', d: '25 марта', k: 'meetup' }
+    ]
+  };
+
+  /* ---------------- slides ---------------- */
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const dots = document.getElementById('dots');
+  const counter = document.getElementById('counter');
+  const progress = document.getElementById('progress');
+  let current = 0;
+
+  slides.forEach((_, i) => {
+    const d = document.createElement('i');
+    d.addEventListener('click', () => show(i));
+    dots.appendChild(d);
+  });
+
+  function show(i) {
+    current = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, n) => s.classList.toggle('active', n === current));
+    Array.from(dots.children).forEach((d, n) => d.classList.toggle('active', n === current));
+    counter.textContent = (current + 1) + ' / ' + slides.length;
+    progress.style.width = ((current + 1) / slides.length * 100) + '%';
+    if (current === 6) renderGeo(Number(geoYear.value));
+  }
+  document.getElementById('prev').addEventListener('click', () => show(current - 1));
+  document.getElementById('next').addEventListener('click', () => show(current + 1));
+  document.addEventListener('keydown', (e) => {
+    if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(current + 1); }
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(current - 1); }
+    if (e.key === 'Home') show(0);
+    if (e.key === 'End') show(slides.length - 1);
+  });
+
+  /* ---------------- Gantt ---------------- */
+  (function gantt() {
+    const el = document.getElementById('gantt');
+    const years = Array.from({ length: 14 }, (_, i) => 2013 + i);
+    const head = document.createElement('div');
+    head.className = 'gh';
+    head.textContent = '';
+    el.appendChild(head);
+    years.forEach((y) => {
+      const c = document.createElement('div');
+      c.className = 'gh';
+      c.textContent = y;
+      el.appendChild(c);
+    });
+    GANTT.forEach((row) => {
+      const label = document.createElement('div');
+      label.className = 'rowlabel';
+      label.innerHTML = '<b>' + row.name + '</b><span>' + row.city + '</span>';
+      el.appendChild(label);
+      years.forEach((y) => {
+        const cell = document.createElement('div');
+        cell.className = 'gcell';
+        const active = row.from != null ? (y >= row.from && y <= row.to) : (row.years || []).includes(y);
+        if (active) {
+          cell.classList.add('on');
+          if (row.kind === 'meetup') cell.classList.add('meetup');
+          if (row.est) cell.classList.add('est');
+          if (row.jugru && y >= row.jugru) cell.classList.add('jugru');
+          if (row.counts && row.counts[y] != null) {
+            const l = document.createElement('span');
+            l.className = 'glabel';
+            l.textContent = row.counts[y];
+            cell.appendChild(l);
+          }
+          cell.title = row.name + ' · ' + y;
+        }
+        el.appendChild(cell);
+      });
+    });
+  })();
+
+  /* ---------------- C++ Russia chart ---------------- */
+  (function chart() {
+    const el = document.getElementById('cppChart');
+    const max = 64;
+    CPP.forEach((e) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'barwrap';
+      const bar = document.createElement('div');
+      bar.className = 'bar' + (e.fmt === 'online' ? ' online' : (e.fmt === 'hybrid' ? ' hybrid' : ''));
+      bar.style.height = Math.max(3, (e.talks / max * 100)) + '%';
+      const b = document.createElement('b');
+      b.textContent = e.talks;
+      bar.appendChild(b);
+      wrap.appendChild(bar);
+      const lab = document.createElement('div');
+      lab.className = 'barlabel' + (e.note === 'финал' ? ' hot' : '');
+      lab.textContent = e.label || e.y;
+      wrap.appendChild(lab);
+      el.appendChild(wrap);
+    });
+  })();
+
+  /* ---------------- Telegram bars ---------------- */
+  (function subs() {
+    const el = document.getElementById('subs');
+    const max = Math.max.apply(null, SUBS.map((s) => s.val));
+    SUBS.forEach((s) => {
+      const row = document.createElement('div');
+      row.className = 'subrow';
+      row.innerHTML = '<span>' + s.name + '</span><div class="subbar"><i style="width:' + Math.max(2, s.val / max * 100) + '%"></i></div><span class="subval">' + s.label + '</span>';
+      el.appendChild(row);
+    });
+  })();
+
+  /* ---------------- Funnel ---------------- */
+  (function funnel() {
+    const el = document.getElementById('funnel');
+    FUNNEL.forEach((f) => {
+      const row = document.createElement('div');
+      row.className = 'frow';
+      row.innerHTML = '<div><div style="font-size:14px">' + f.label + '</div><div class="fnote">' + f.note + '</div></div>' +
+        '<div class="fbar"><i style="width:' + f.width + '%"></i></div>' +
+        '<div class="fval">' + f.val + '</div>';
+      el.appendChild(row);
+    });
+  })();
+
+  /* ---------------- Geography ---------------- */
+  const svg = document.getElementById('geoMap');
+  const geoYear = document.getElementById('geoYear');
+  const geoYearLabel = document.getElementById('geoYearLabel');
+  const geolist = document.getElementById('geolist');
+  const geolistTitle = document.getElementById('geolistTitle');
+  const geoPlay = document.getElementById('geoPlay');
+  const NS = 'http://www.w3.org/2000/svg';
+  let playTimer = null;
+
+  function el(tag, attrs) {
+    const n = document.createElementNS(NS, tag);
+    Object.keys(attrs || {}).forEach((k) => n.setAttribute(k, attrs[k]));
+    return n;
+  }
+
+  // grid
+  for (let x = 0; x <= 900; x += 90) {
+    svg.appendChild(el('line', { x1: x, y1: 0, x2: x, y2: 420, stroke: '#16221a', 'stroke-width': 1 }));
+  }
+  for (let y = 0; y <= 420; y += 70) {
+    svg.appendChild(el('line', { x1: 0, y1: y, x2: 900, y2: y, stroke: '#16221a', 'stroke-width': 1 }));
+  }
+  const note = el('text', { x: 14, y: 408, fill: '#5c6f61', 'font-size': 11 });
+  note.textContent = 'Схематическая проекция · не карта';
+  svg.appendChild(note);
+
+  const cityNodes = {};
+  Object.entries(CITIES).forEach(([id, c]) => {
+    const g = el('g', { class: 'city', transform: 'translate(' + c.x + ',' + c.y + ')' });
+    g.appendChild(el('circle', { class: 'city-ring', r: 7 }));
+    g.appendChild(el('circle', { class: 'city-dot', r: 6 }));
+    const t = el('text', { class: 'city-label', x: c.lx != null ? c.lx : 10, y: c.ly != null ? c.ly : 4 });
+    if (c.anchor) t.setAttribute('text-anchor', c.anchor);
+    t.textContent = c.name;
+    g.appendChild(t);
+    svg.appendChild(g);
+    cityNodes[id] = g;
+  });
+
+  function renderGeo(year) {
+    const events = GEO[year] || [];
+    Object.keys(cityNodes).forEach((id) => cityNodes[id].classList.remove('on'));
+    const active = new Set(events.map((e) => e.c).filter((c) => c !== 'online'));
+    active.forEach((id) => cityNodes[id] && cityNodes[id].classList.add('on'));
+    geoYearLabel.textContent = year;
+    geolistTitle.textContent = year;
+    geolist.innerHTML = '';
+    events.forEach((e) => {
+      const d = document.createElement('div');
+      d.className = 'geoevent';
+      const place = e.c === 'online' ? 'online' : (CITIES[e.c] ? CITIES[e.c].name : e.c);
+      d.innerHTML = '<b>' + e.t + '</b><span>' + place + ' · ' + e.d + '</span>' +
+        '<span class="tag ' + (e.k === 'online' ? 'b' : (e.k === 'meetup' ? 'g' : (e.k === 'note' ? 'a' : ''))) + '">' +
+        (e.k === 'online' ? 'онлайн' : (e.k === 'meetup' ? 'митап' : (e.k === 'note' ? 'институция' : 'конференция'))) + '</span>';
+      geolist.appendChild(d);
+    });
+    if (!events.length) geolist.innerHTML = '<p class="muted small">Нет событий в выбранном году.</p>';
+  }
+
+  geoYear.addEventListener('input', () => { stopPlay(); renderGeo(Number(geoYear.value)); });
+  geoPlay.addEventListener('click', () => {
+    if (playTimer) { stopPlay(); return; }
+    if (Number(geoYear.value) >= 2026) geoYear.value = 2013;
+    geoPlay.textContent = '❚❚ Пауза';
+    playTimer = setInterval(() => {
+      const y = Number(geoYear.value);
+      if (y >= 2026) { stopPlay(); return; }
+      geoYear.value = y + 1;
+      renderGeo(y + 1);
+    }, 1100);
+  });
+  function stopPlay() {
+    if (playTimer) { clearInterval(playTimer); playTimer = null; }
+    geoPlay.textContent = '▶ Играть';
+  }
+  renderGeo(2013);
+
+  var hashSlide = /s=(\d+)/.exec(location.hash);
+  var ym = /[?&]y=(\d+)/.exec(location.hash) || /[?&]y=(\d+)/.exec(location.search);
+  if (ym) { geoYear.value = ym[1]; renderGeo(Number(ym[1])); }
+  show(hashSlide ? Number(hashSlide[1]) - 1 : 0);
+})();
+</script>
+</body>
+</html>

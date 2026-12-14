@@ -7,10 +7,13 @@
 
 **Сайт:** https://cpprussia-mirror.github.io/confarchive/
 
+**Презентация «Судьба конференции и живость сообщества»:** https://cpprussia-mirror.github.io/confarchive/presentation/
+
 ## Что внутри
 
 ```
 mirror/                 готовый статический сайт (его и отдаёт GitHub Pages)
+└── presentation/       HTML-презентация о сообществе (отдельная страница)
 ├── index.html          оболочка SPA
 ├── data.js             доклады, описания, темы, материалы
 ├── people.js           профили спикеров
