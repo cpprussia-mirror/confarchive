@@ -128,8 +128,9 @@
   ul.clean li::before { content: ""; position: absolute; left: 0; top: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 
   .map-layout { display: grid; grid-template-columns: minmax(0,1fr) 330px; gap: 14px; margin-top: 4px; }
-  .mapbox { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 8px; position: relative; min-height: 430px; }
-  #geoMap { width: 100%; height: 414px; display: block; }
+  .mapbox { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 8px; position: relative; }
+  #geoMap { width: 100%; height: auto; aspect-ratio: 900 / 500; display: block; }
+  .country { fill: #101c15; stroke: #3d5c46; stroke-width: 0.9; vector-effect: non-scaling-stroke; }
   .city { cursor: default; }
   .city-dot { fill: #2a3a2f; stroke: #3a4d3f; stroke-width: 1; transition: fill .25s, stroke .25s; }
   .city.on .city-dot { fill: var(--accent); stroke: #dff5cf; stroke-width: 2; }
@@ -353,7 +354,7 @@
     <h2>Где сообщество живо: год за годом</h2>
     <div class="map-layout">
       <div>
-        <div class="mapbox"><svg id="geoMap" viewBox="0 0 900 420" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="mapbox"><svg id="geoMap" viewBox="0 0 900 500" preserveAspectRatio="xMidYMid meet"></svg></div>
         <div class="geo-controls">
           <button id="geoPlay">▶ Играть</button>
           <input type="range" id="geoYear" min="2013" max="2026" step="1" value="2013">
@@ -365,7 +366,7 @@
         <div id="geolist"></div>
       </div>
     </div>
-    <div class="footnote">Схематическая проекция (не карта): города по координатам, радиус — активность в выбранном году. Онлайн-события помечены отдельно.</div>
+    <div class="footnote">Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно.</div>
   </section>
 
   <!-- 8 -->
@@ -453,6 +454,7 @@
 </div>
 <div class="progress" id="progress"></div>
 
+<script src="countries.js"></script>
 <script>
 (function () {
   "use strict";
@@ -511,17 +513,17 @@
 
   /* geography */
   const CITIES = {
-    spb: { name: 'Санкт-Петербург', x: 184, y: 71, lx: 10, ly: 4 },
-    msk: { name: 'Москва', x: 270, y: 130, lx: 10, ly: 4 },
-    nnov: { name: 'Нижний Новгород', x: 348, y: 122, lx: 0, ly: -13, anchor: 'middle' },
-    kzn: { name: 'Казань', x: 409, y: 129, lx: 10, ly: -10 },
-    inn: { name: 'Иннополис', x: 404, y: 140, lx: 10, ly: 18 },
-    ekb: { name: 'Екатеринбург', x: 547, y: 115, lx: 10, ly: 4 },
-    nsk: { name: 'Новосибирск', x: 815, y: 140, lx: 10, ly: 4 },
-    sar: { name: 'Саратов', x: 372, y: 189, lx: 10, ly: 4 },
-    evn: { name: 'Ереван', x: 354, y: 347, lx: 10, ly: 4 },
-    bgr: { name: 'Белград', x: 66, y: 283, lx: 10, ly: 4 },
-    mins: { name: 'Минск', x: 151, y: 155, lx: 10, ly: 4 }
+    spb: { name: 'Санкт-Петербург', x: 259.8, y: 144.8, lx: 10, ly: 4 },
+    msk: { name: 'Москва', x: 322.4, y: 212.4, lx: 10, ly: 4 },
+    nnov: { name: 'Нижний Новгород', x: 377.1, y: 203.5, lx: 0, ly: -13, anchor: 'middle' },
+    kzn: { name: 'Казань', x: 420.8, y: 211.8, lx: 10, ly: -10 },
+    inn: { name: 'Иннополис', x: 417.8, y: 211.8, lx: 10, ly: 18 },
+    ekb: { name: 'Екатеринбург', x: 519.4, y: 195.5, lx: 10, ly: 4 },
+    nsk: { name: 'Новосибирск', x: 710.8, y: 223.2, lx: 10, ly: 4 },
+    sar: { name: 'Саратов', x: 394.5, y: 273.5, lx: 10, ly: 4 },
+    evn: { name: 'Ереван', x: 381.5, y: 413.9, lx: 10, ly: 4 },
+    bgr: { name: 'Белград', x: 175.3, y: 359.9, lx: 10, ly: 4 },
+    mins: { name: 'Минск', x: 236.2, y: 239.9, lx: 10, ly: 4 }
   };
 
   const GEO = {
@@ -738,15 +740,19 @@
     return n;
   }
 
+  // countries
+  (window.COUNTRIES || []).forEach(function (c) {
+    svg.appendChild(el('path', { class: 'country', d: c.d, 'fill-rule': 'evenodd' }));
+  });
   // grid
   for (let x = 0; x <= 900; x += 90) {
-    svg.appendChild(el('line', { x1: x, y1: 0, x2: x, y2: 420, stroke: '#16221a', 'stroke-width': 1 }));
+    svg.appendChild(el('line', { x1: x, y1: 0, x2: x, y2: 500, stroke: '#16221a', 'stroke-width': 1 }));
   }
-  for (let y = 0; y <= 420; y += 70) {
+  for (let y = 0; y <= 500; y += 70) {
     svg.appendChild(el('line', { x1: 0, y1: y, x2: 900, y2: y, stroke: '#16221a', 'stroke-width': 1 }));
   }
-  const note = el('text', { x: 14, y: 408, fill: '#5c6f61', 'font-size': 11 });
-  note.textContent = 'Схематическая проекция · не карта';
+  const note = el('text', { x: 14, y: 492, fill: '#5c6f61', 'font-size': 11 });
+  note.textContent = 'Natural Earth · проекция Меркатора';
   svg.appendChild(note);
 
   const cityNodes = {};
@@ -808,3 +814,4 @@
 </script>
 </body>
 </html>
+
