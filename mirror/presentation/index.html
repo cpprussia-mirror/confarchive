@@ -172,6 +172,9 @@
   .country { fill: var(--map-land); stroke: var(--map-border); stroke-width: 0.9; vector-effect: non-scaling-stroke; }
   .em { display: inline-block; vertical-align: -0.12em; height: 1.1em; width: auto; flex: none; }
   .em-wm { height: 26px; }
+  .em-wm-zc { width: calc(26px * 300 / 48); }
+  .em-wm-b2b { width: calc(26px * 240 / 48); }
+  .em-wm-ch { width: calc(26px * 409 / 123); }
   .em-badge { width: 26px; height: 26px; }
   .card-logo { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
   .card-logo .em-badge { width: 30px; height: 30px; }
@@ -310,6 +313,9 @@
     .geolist { max-height: 640px; }
     .mapbox { max-width: 1150px; }
     .em-wm { height: 34px; }
+    .em-wm-zc { width: calc(34px * 300 / 48); }
+    .em-wm-b2b { width: calc(34px * 240 / 48); }
+    .em-wm-ch { width: calc(34px * 409 / 123); }
     .em-badge { width: 32px; height: 32px; }
     .card-logo .em-badge { width: 36px; height: 36px; }
     .table-logo .em-badge { width: 28px; height: 28px; }
@@ -445,9 +451,9 @@
       <tbody>
         <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-hydra-badge"></use></svg></span><b>HydraConf</b><br><span class="tag">JUG Ru Group</span></td><td>2019–2022</td><td>СПб · онлайн</td><td>19 → 25 → 26 → 44</td><td>400–500 (2020, оценка)</td></tr>
         <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-sysconf-badge"></use></svg></span><b>sysConf</b><br><span class="tag">JUG Ru Group</span></td><td>2025</td><td>Москва</td><td>22</td><td>—</td></tr>
-        <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-zerocost-badge"></use></svg></span><b>C++ Zero Cost Conf</b><br><span class="tag b">Яндекс</span></td><td>2023, 2024, 2025</td><td>Москва · Белград · онлайн</td><td>13 (2025)</td><td>бесплатно</td></tr>
-        <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-b2b-badge"></use></svg></span><b>Back to Back</b><br><span class="tag b">Яндекс</span></td><td>2026</td><td>Москва · Белград · Ереван</td><td>3 трека</td><td>бесплатно, гибрид</td></tr>
-        <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-corehard-badge"></use></svg></span><b>CoreHard</b><br><span class="tag">Минск</span></td><td>2015–2019</td><td>Минск</td><td>4 → 48 за сезон · 177 в архиве (163 проведено)</td><td>~400 (2019)</td></tr>
+        <tr><td><svg class="em em-wm em-wm-zc" viewBox="0 0 300 48"><use href="#wm-zerocost"></use></svg><br><span class="tag b">Яндекс</span></td><td>2023, 2024, 2025</td><td>Москва · Белград · онлайн</td><td>13 (2025)</td><td>бесплатно</td></tr>
+        <tr><td><svg class="em em-wm em-wm-b2b" viewBox="0 0 240 48"><use href="#wm-b2b"></use></svg><br><span class="tag b">Яндекс</span></td><td>2026</td><td>Москва · Белград · Ереван</td><td>3 трека</td><td>бесплатно, гибрид</td></tr>
+        <tr><td><svg class="em em-wm em-wm-ch" viewBox="0 0 409 123"><use href="#wm-corehard"></use></svg><br><span class="tag">Минск</span></td><td>2015–2019</td><td>Минск</td><td>4 → 48 за сезон · 177 в архиве (163 проведено)</td><td>~400 (2019)</td></tr>
         <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-cppsiberia-badge"></use></svg></span><b>C++ Siberia</b><br><span class="tag">локальная</span></td><td>2015–2021</td><td>Новосибирск</td><td>8–13 за сезон</td><td>—</td></tr>
         <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-cpparmenia-badge"></use></svg></span><b>C++ Armenia</b><br><span class="tag">локальная</span></td><td>2015–2024</td><td>Ереван</td><td>митапы; 10-й — 25.10.2024</td><td>—</td></tr>
         <tr><td><span class="table-logo"><svg class="em em-badge"><use href="#em-cppserbia-badge"></use></svg></span><b>C++ Serbia</b><br><span class="tag">локальная</span></td><td>2024–2026</td><td>Белград</td><td>митапы и воркшопы</td><td>—</td></tr>
@@ -468,7 +474,7 @@
           <p>20 → 80 человек (2013–2014). Сеть: СПб, Москва, Н. Новгород, Казань, Иннополис, Екатеринбург, Новосибирск. Telegram: канал <b>354</b>, чат <b>435</b>.</p>
         </div>
         <div class="card" style="margin-bottom:10px">
-          <h3><svg class="em em-badge"><use href="#em-corehard-badge"></use></svg> CoreHard · Минск</h3>
+          <h3><svg class="em em-wm em-wm-ch" viewBox="0 0 409 123"><use href="#wm-corehard"></use></svg> · Минск</h3>
           <p>2015–2019: <b>177 в архиве</b> (163 у проведённых сезонов), до 48 за сезон, <b>~400 участников</b> (2019). Spring 2020 отменена. Чат <b>386</b>, канал <b>65</b>.</p>
         </div>
         <div class="card" style="margin-bottom:10px">
