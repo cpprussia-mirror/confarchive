@@ -91,7 +91,6 @@
       originalProfile: 'Профиль на cppconf.ru',
       map: 'Карта',
       mapTitle: 'Карта конференций',
-      research: 'Исследование сообщества',
       mapLead: 'Все офлайн-площадки C++ Russia с 2015 по 2026 год: Москва и Санкт-Петербург. Нажмите на точку или карточку, чтобы увидеть годы и адрес.',
       allCities: 'Все города',
       moscow: 'Москва',
@@ -214,7 +213,6 @@
       originalProfile: 'Profile on cppconf.ru',
       map: 'Map',
       mapTitle: 'Conference map',
-      research: 'Community research',
       mapLead: 'Every offline C++ Russia venue from 2015 to 2026 in Moscow and Saint Petersburg. Click a pin or a card to see the years and address.',
       allCities: 'All cities',
       moscow: 'Moscow',
@@ -571,8 +569,7 @@
 
     html += '<div class="home-search"><input id="homeSearch" type="search" placeholder="' + esc(t('searchPlaceholder')) + '" aria-label="' + esc(t('search')) + '"></div>';
     html += '<div class="links-row" style="margin:12px 0 4px"><a class="btn btn--primary" href="#/' + r.lang + '/speakers">' + esc(t('allSpeakers')) + ' · ' + PEOPLE.length + '</a>';
-    html += '<a class="btn" href="#/' + r.lang + '/map">' + esc(t('mapTitle')) + '</a>';
-    html += '<a class="btn" href="presentation/">' + esc(t('research')) + '</a></div>';
+    html += '<a class="btn" href="#/' + r.lang + '/map">' + esc(t('mapTitle')) + '</a></div>';
 
     html += '<div class="section-title"><h2>' + esc(t('yearsTitle')) + '</h2><span>' + esc(t('yearsSub')) + '</span></div>';
     html += '<div class="yeargrid">';
