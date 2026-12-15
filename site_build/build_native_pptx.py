@@ -655,32 +655,37 @@ footnote(s, "JUG Ru Group: «C++ Russia: прошлое, настоящее и �
 # ---------------- slide 10: conclusion ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
 add_text(s, 0.78, 0.45, 9.0, 0.30, "ВЫВОД", 12, ACCENT, True)
-add_text(s, 0.76, 0.95, 11.6, 0.55, "Сообщество живо.", 34, TEXT, True)
-add_text(s, 0.76, 1.50, 11.7, 0.65, "Вопрос — кто соберёт его в одну точку.", 34, TEXT, True)
-# accent phrase in second line is not simple with single run; use rich
-# cover the title line with rich text (replaces the previous plain line visually by overlap is undesirable)
-# remove not possible; use a new rich line on top with transparent? Instead build proper two lines now.
-# (the previous line is deliberately replaced below by a richer version)
-# -- simpler: leave black phrase, add accent word overlay is skipped --
+add_text(s, 0.76, 0.82, 11.9, 0.50, "Сообщество живо.", 30, TEXT, True)
+add_text(s, 0.76, 1.25, 11.9, 0.50, "Вендоры уже создают притяжение.", 30, TEXT, True)
+add_rich(s, 0.76, 1.68, 11.9, 0.50,
+         [("Мы не строим свою планету — ", True, TEXT),
+          ("используем их гравитацию для манёвра", True, ACCENT), (".", True, TEXT)],
+         size=21, line_spacing=1.0)
+add_text(s, 0.78, 2.16, 11.85, 0.55,
+         "Не важно, платная конференция или бесплатный митап. Важно, что место встречи уже есть. Наш манёвр — не заменить вендоров, а пройти рядом и унести дальше то, чего у сообщества нет: общую карту, календарь и память.",
+         12.5, MUTED)
 card_data = [
-    ("База есть", "Москва, Санкт-Петербург, Минск, Новосибирск, Екатеринбург, Казань/Иннополис, Ереван, Белград. Митапы, чаты, локальные конференции (CoreHard, C++ Siberia) — всё это сохранилось.",
-     ["em-cppusergroup-badge", "em-corehard-badge", "em-cppsiberia-badge", "em-cpparmenia-badge", "em-cppserbia-badge", "em-yadro-badge"]),
-    ("Общая площадка — под вопросом", "C++ Russia закрыта после 2026 года. «Большая» C++-конференция выпала из календаря именно тогда, когда локальная сеть жива.",
-     ["em-cpprussia-badge", "em-hydra-badge", "em-sysconf-badge", "em-zerocost-badge", "em-b2b-badge", "em-jugru-badge"]),
-    ("Запрос считывается", "Back to Back (Москва–Белград–Ереван, бесплатно), YADRO C++/System Level и региональные митапы собирают ту же аудиторию. Нужна нейтральная площадка, где встречаются все города.",
-     ["em-b2b-badge", "em-yadro-badge", "em-cppusergroup-badge"]),
+    ("Гравитация есть",
+     "Яндекс, YADRO, локальные группы: бюджет, регулярность, города, бесплатный вход, онлайн и офлайн. Это уже работает.",
+     ["em-yandex-badge", "em-yadro-badge", "em-cppusergroup-badge"]),
+    ("Наш аппарат",
+     "Зеркало архива, карта площадок, будущий календарь событий. Независимо, без мандата и без правил для вендоров.",
+     ["em-cpprussia-badge"]),
+    ("Манёвр",
+     "Не новая конференция, не фонд, не общий CFP. Использовать публичные события вендоров как точки входа для карты и памяти. Если они сами захотят участвовать — это их решение.",
+     ["em-cppusergroup-badge", "em-corehard-badge", "em-cppsiberia-badge", "em-cpparmenia-badge", "em-cppserbia-badge"]),
 ]
 for i, (head, body, badges) in enumerate(card_data):
     x = 0.78 + i * 3.82
-    add_card(s, x, 2.55, 3.64, 2.25)
+    add_card(s, x, 2.84, 3.64, 2.05)
     for j, b in enumerate(badges):
-        add_badge(s, b, x + 0.16 + j * 0.32, 2.70, height=0.25)
-    add_text(s, x + 0.16, 3.06, 3.3, 0.28, head, 11.5, TEXT, True)
-    add_text(s, x + 0.16, 3.40, 3.3, 1.25, body, 9.2, MUTED)
-add_text(s, 0.82, 5.10, 11.5, 0.70,
-         "Следующий шаг: проверить спрос на 2027 год — опрос в каналах, 2–3 пилотных митапа, партнёрство с C++ Armenia, C++ Serbia и C++ User Group.",
-         13, TEXT)
-footnote(s, "Оценка: 100–160 тыс. русскоязычных C++-разработчиков; активное ядро — 30–35 тыс.; офлайн-ядро — 0,5–1 тыс. на конференцию.", y=6.95, size=8.0)
+        add_badge(s, b, x + 0.16 + j * 0.30, 2.99, height=0.24)
+    add_text(s, x + 0.16, 3.36, 3.3, 0.28, head, 11.2, TEXT, True)
+    add_text(s, x + 0.16, 3.69, 3.3, 1.05, body, 8.7, MUTED, line_spacing=1.0)
+add_text(s, 0.80, 5.08, 11.85, 0.65,
+         "Первый шаг: страница «Календарь сообщества» на зеркале. Собирать публичные анонсы вендоров и локальных групп, вести на первоисточники, обновлять по мере новостей. Одна страница, без новой организации.",
+         12, TEXT)
+footnote(s, "Фонд, общий CFP и единая программа — отдельный сценарий, не наш план. Мы не говорим от имени вендоров и не диктуем им правила.", y=6.95, size=8.0)
 
 # ---------------- slide 11: sources ----------------
 s = prs.slides.add_slide(BLANK); bg(s)

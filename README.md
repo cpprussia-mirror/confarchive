@@ -87,6 +87,13 @@ Workflow `.github/workflows/pages.yml` на каждый пуш в `main`:
 Пуш в `main` → автоматическая пересборка и деплой. Ручной запуск —
 вкладка **Actions → Build and deploy C++ Russia mirror → Run workflow**.
 
+
+## Старый логотип C++ Russia с хохломой
+
+Векторная реконструкция логотипа 2015 года с хохломской росписью —
+`data/logos/old_cpprussia/` (SVG и EMF, посмотреть все варианты: `preview.html`).
+Внутри полный и брендовый локапы, эмблема, орнамент, светлые варианты и тёмная плашка.
+
 ## Источники
 
 - архив конференции: https://cppconf.ru/archive/

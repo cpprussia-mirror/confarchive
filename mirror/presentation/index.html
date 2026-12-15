@@ -243,6 +243,7 @@
 
   .bigquote { font-size: clamp(22px, 2.6vw, 36px); line-height: 1.25; font-weight: 800; max-width: 1050px; }
   .bigquote .hl { color: var(--accent); }
+  .bigquote.gravity { font-size: clamp(22px, 2.2vw, 36px); max-width: 1250px; }
 
   .controls {
     position: fixed; right: 22px; bottom: 16px; display: flex; gap: 8px; align-items: center; z-index: 10;
@@ -293,6 +294,7 @@
     ul.clean li { font-size: 23px; margin-bottom: 13px; }
     .thesis { font-size: 38px; }
     .bigquote { font-size: 52px; max-width: 1560px; }
+    .bigquote.gravity { font-size: 42px; max-width: 1720px; }
     .stat { padding: 18px 22px; min-width: 175px; }
     .stat b { font-size: 38px; }
     .stat span { font-size: 15px; }
@@ -592,14 +594,15 @@
   <!-- 10 -->
   <section class="slide">
     <div class="kicker">Вывод</div>
-    <div class="bigquote">Сообщество живо.<br>Вопрос — <span class="hl">кто соберёт его в одну точку</span>.</div>
-    <div class="cols three" style="margin-top:22px">
-      <div class="card"><div class="card-logo"><svg class="em em-badge"><use href="#em-cppusergroup-badge"></use></svg><svg class="em em-badge"><use href="#em-corehard-badge"></use></svg><svg class="em em-badge"><use href="#em-cppsiberia-badge"></use></svg><svg class="em em-badge"><use href="#em-cpparmenia-badge"></use></svg><svg class="em em-badge"><use href="#em-cppserbia-badge"></use></svg><svg class="em em-badge"><use href="#em-yadro-badge"></use></svg></div><h3>База есть</h3><p>Москва, Санкт-Петербург, Минск, Новосибирск, Екатеринбург, Казань/Иннополис, Ереван, Белград. Митапы, чаты, локальные конференции (CoreHard, C++ Siberia) — всё это сохранилось.</p></div>
-      <div class="card"><div class="card-logo"><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg><svg class="em em-badge"><use href="#em-hydra-badge"></use></svg><svg class="em em-badge"><use href="#em-sysconf-badge"></use></svg><svg class="em em-badge"><use href="#em-zerocost-badge"></use></svg><svg class="em em-badge"><use href="#em-b2b-badge"></use></svg><svg class="em em-badge"><use href="#em-jugru-badge"></use></svg></div><h3>Общая площадка — под вопросом</h3><p>C++ Russia закрыта после 2026 года. «Большая» C++-конференция выпала из календаря именно тогда, когда локальная сеть жива.</p></div>
-      <div class="card"><div class="card-logo"><svg class="em em-badge"><use href="#em-b2b-badge"></use></svg><svg class="em em-badge"><use href="#em-yadro-badge"></use></svg><svg class="em em-badge"><use href="#em-cppusergroup-badge"></use></svg></div><h3>Запрос считывается</h3><p>Back to Back (Москва–Белград–Ереван, бесплатно), YADRO C++/System Level и региональные митапы собирают ту же аудиторию. Нужна нейтральная площадка, где встречаются все города.</p></div>
+    <div class="bigquote gravity">Сообщество живо.<br>Вендоры уже создают притяжение.<br>Мы не строим свою планету — <span class="hl">используем их гравитацию для манёвра</span>.</div>
+    <p class="lead" style="margin-top:14px">Не важно, платная конференция или бесплатный митап. Важно, что место встречи уже есть. Наш манёвр — не заменить вендоров, а пройти рядом и унести дальше то, чего у сообщества нет: общую карту, календарь и память.</p>
+    <div class="cols three" style="margin-top:16px">
+      <div class="card"><div class="card-logo"><svg class="em em-badge"><use href="#em-yandex-badge"></use></svg><svg class="em em-badge"><use href="#em-yadro-badge"></use></svg><svg class="em em-badge"><use href="#em-cppusergroup-badge"></use></svg></div><h3>Гравитация есть</h3><p>Яндекс, YADRO, локальные группы: бюджет, регулярность, города, бесплатный вход, онлайн и офлайн. Это уже работает.</p></div>
+      <div class="card"><div class="card-logo"><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg></div><h3>Наш аппарат</h3><p>Зеркало архива, карта площадок, будущий календарь событий. Независимо, без мандата и без правил для вендоров.</p></div>
+      <div class="card"><div class="card-logo"><svg class="em em-badge"><use href="#em-cppusergroup-badge"></use></svg><svg class="em em-badge"><use href="#em-corehard-badge"></use></svg><svg class="em em-badge"><use href="#em-cppsiberia-badge"></use></svg><svg class="em em-badge"><use href="#em-cpparmenia-badge"></use></svg><svg class="em em-badge"><use href="#em-cppserbia-badge"></use></svg></div><h3>Манёвр</h3><p>Не новая конференция, не фонд, не общий CFP. Использовать публичные события вендоров как точки входа для карты и памяти. Если они сами захотят участвовать — это их решение.</p></div>
     </div>
-    <p class="lead" style="margin-top:18px">Следующий шаг: проверить спрос на 2027 год — опрос в каналах, 2–3 пилотных митапа, партнёрство с C++ Armenia, C++ Serbia и C++ User Group.</p>
-    <div class="footnote">Оценка: 100–160 тыс. русскоязычных C++-разработчиков; активное ядро — 30–35 тыс.; офлайн-ядро — 0,5–1 тыс. на конференцию.</div>
+    <p class="lead" style="margin-top:14px">Первый шаг: страница «Календарь сообщества» на зеркале. Собирать публичные анонсы вендоров и локальных групп, вести на первоисточники, обновлять по мере новостей. Одна страница, без новой организации.</p>
+    <div class="footnote">Фонд, общий CFP и единая программа — отдельный сценарий, не наш план. Мы не говорим от имени вендоров и не диктуем им правила.</div>
   </section>
 
   <!-- 11 -->
