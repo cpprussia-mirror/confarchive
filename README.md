@@ -9,6 +9,10 @@
 
 **Презентация «Судьба конференции и живость сообщества»:** https://cpprussia-mirror.github.io/confarchive/presentation/
 
+Презентация — самодостаточный `mirror/presentation/index.html`: скрипты `countries.js` и
+`logos.js` встроены в файл, поэтому он открывается в браузере напрямую, без сервера и
+соседних файлов.
+
 ## Что внутри
 
 ```
