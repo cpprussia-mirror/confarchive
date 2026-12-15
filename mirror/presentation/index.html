@@ -157,6 +157,11 @@
   .bar { border-radius: 6px 6px 0 0; background: color-mix(in srgb, var(--accent) 70%, transparent); position: relative; min-height: 3px; transition: height .5s ease; }
   .bar.online { background: color-mix(in srgb, var(--blue) 62%, transparent); }
   .bar.hybrid { background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--blue) 70%, transparent)); }
+  .bar.stack { background: transparent; display: flex; flex-direction: column-reverse; overflow: visible; }
+  .bar.stack .seg { width: 100%; display: flex; align-items: center; justify-content: center; font-size: 10px; font-family: var(--mono); color: var(--panel); box-sizing: border-box; background: color-mix(in srgb, var(--accent) 70%, transparent); }
+  .bar.stack.online .seg { background: color-mix(in srgb, var(--blue) 62%, transparent); }
+  .bar.stack .seg:last-child { border-radius: 6px 6px 0 0; border-bottom: 2px solid var(--panel); }
+  .bar.stack .seg:only-child { border-bottom: 0; }
   .bar b { position: absolute; top: -19px; left: 0; right: 0; text-align: center; font-size: 11px; font-family: var(--mono); color: var(--text); }
   .barlabel { text-align: center; font-size: 10px; color: var(--muted); margin-top: 6px; font-family: var(--mono); }
   .barlabel.hot { color: var(--amber); }
@@ -467,13 +472,13 @@
   <!-- 4 -->
   <section class="slide">
     <div class="kicker">C++ Russia в цифрах</div>
-    <h2 class="h2logo"><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg>Число докладов по сезонам</h2>
+    <h2 class="h2logo"><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg>Число докладов по годам</h2>
     <div class="chart" id="cppChart"></div>
     <div class="chart-note">
       <span><i class="tag g">офлайн</i></span>
       <span><i class="tag b">онлайн</i></span>
       <span><i class="tag a">гибрид</i></span>
-      <span>2019 — 600+ участников в Москве; 2019 Piter — отдельный сезон.</span>
+      <span>2019 и 2020 — по две конференции; столбик — сумма, сегменты — Москва и Питер (2019: 28+30, 2020: 36+28).</span>
     </div>
     <div class="stats" style="margin-top:16px">
       <div class="stat"><b>537</b><span>докладов/видео</span></div>
@@ -482,7 +487,7 @@
       <div class="stat"><b>270</b><span>PDF-презентаций</span></div>
       <div class="stat"><b>9</b><span>площадок</span></div>
     </div>
-    <div class="footnote">Подсчёт по данным зеркала: mirror/data.js, mirror/people.js. Пик — 2023 год (64 доклада), финальный сезон 2026 — 50.</div>
+    <div class="footnote">Подсчёт по данным зеркала: mirror/data.js, mirror/people.js. Пик — 2020 и 2023 (по 64 доклада), финальный сезон 2026 — 50.</div>
   </section>
 
   <!-- 5 -->
@@ -692,10 +697,8 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
     { y: '2016', date: '26–27 фев', city: 'Санкт-Петербург', talks: 25, fmt: 'offline' },
     { y: '2017', date: '23–25 фев', city: 'Москва', talks: 26, fmt: 'offline' },
     { y: '2018', date: '19–21 апр', city: 'Санкт-Петербург', talks: 34, fmt: 'offline' },
-    { y: '2019', date: '19–20 апр', city: 'Москва', talks: 28, fmt: 'offline', note: '600+' },
-    { y: '2019P', label: '2019 P', date: '31 окт–1 ноя', city: 'Санкт-Петербург', talks: 30, fmt: 'offline' },
-    { y: '2020M', label: '2020 M', date: '29 июн–2 июл', city: 'online', talks: 36, fmt: 'online' },
-    { y: '2020P', label: '2020 P', date: '11–14 ноя', city: 'online', talks: 28, fmt: 'online' },
+    { y: '2019', date: '19–20 апр + 31 окт–1 ноя', city: 'Москва + Санкт-Петербург', talks: 58, fmt: 'offline', parts: [{ label: 'Москва', talks: 28 }, { label: 'Питер', talks: 30 }], note: '600+' },
+    { y: '2020', date: '29 июн–2 июл + 11–14 ноя', city: 'online', talks: 64, fmt: 'online', parts: [{ label: 'М', talks: 36 }, { label: 'П', talks: 28 }] },
     { y: '2021', date: '15–18 ноя', city: 'online', talks: 50, fmt: 'online' },
     { y: '2022', date: '6–8 июн + 26 июн', city: 'online + СПб', talks: 54, fmt: 'hybrid' },
     { y: '2023', date: '11–12 мая + 23–24 мая', city: 'online + Москва', talks: 64, fmt: 'hybrid' },
@@ -1221,16 +1224,33 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
   /* ---------------- C++ Russia chart ---------------- */
   (function chart() {
     const el = document.getElementById('cppChart');
-    const max = 64;
+    const max = 70;
     CPP.forEach((e) => {
       const wrap = document.createElement('div');
       wrap.className = 'barwrap';
       const bar = document.createElement('div');
-      bar.className = 'bar' + (e.fmt === 'online' ? ' online' : (e.fmt === 'hybrid' ? ' hybrid' : ''));
+      const hasParts = e.parts && e.parts.length > 1;
+      bar.className = 'bar' + (hasParts ? ' stack' : '') + (e.fmt === 'online' ? ' online' : (e.fmt === 'hybrid' ? ' hybrid' : ''));
       bar.style.height = Math.max(3, (e.talks / max * 100)) + '%';
-      const b = document.createElement('b');
-      b.textContent = e.talks;
-      bar.appendChild(b);
+      if (hasParts) {
+        e.parts.forEach((part) => {
+          const seg = document.createElement('div');
+          seg.className = 'seg';
+          seg.style.height = (part.talks / e.talks * 100) + '%';
+          seg.textContent = part.talks;
+          seg.title = part.label + ' · ' + part.talks;
+          bar.appendChild(seg);
+        });
+      } else {
+        const b = document.createElement('b');
+        b.textContent = e.talks;
+        bar.appendChild(b);
+      }
+      if (hasParts) {
+        const total = document.createElement('b');
+        total.textContent = e.talks;
+        bar.appendChild(total);
+      }
       wrap.appendChild(bar);
       const lab = document.createElement('div');
       lab.className = 'barlabel' + (e.note === 'финал' ? ' hot' : '');

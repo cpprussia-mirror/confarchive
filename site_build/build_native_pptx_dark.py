@@ -408,50 +408,45 @@ footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015�
 
 # ---------------- slide 4: C++ Russia chart ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
-heading(s, "C++ RUSSIA В ЦИФРАХ", "Число докладов по сезонам", 28)
+heading(s, "C++ RUSSIA В ЦИФРАХ", "Число докладов по годам", 28)
 add_badge(s, "em-cpprussia-badge", 0.78, 1.23, height=0.36)
-chart_cats = ["2015", "2016", "2017", "2018", "2019", "2019 P", "2020 M", "2020 P", "2021", "2022", "2023", "2024", "2025", "2026"]
-chart_vals = [14, 25, 26, 34, 28, 30, 36, 28, 50, 54, 64, 51, 47, 50]
-chart_fmt = ["offline", "offline", "offline", "offline", "offline", "offline", "online", "online", "online",
-             "hybrid", "hybrid", "hybrid", "hybrid", "hybrid"]
-cd = CategoryChartData()
-cd.categories = chart_cats
-cd.add_series("Доклады", chart_vals)
-gf = s.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, Inches(0.80), Inches(1.55), Inches(11.75), Inches(3.15), cd)
-chart = gf.chart
-chart.has_title = False
-chart.has_legend = False
-plot = chart.plots[0]
-plot.gap_width = 45
-plot.has_data_labels = True
-plot.data_labels.show_value = True
-plot.data_labels.font.size = Pt(8)
-plot.data_labels.font.color.rgb = TEXT
-chart.value_axis.maximum_scale = 70
-chart.value_axis.minimum_scale = 0
-chart.value_axis.has_major_gridlines = True
-chart.value_axis.tick_labels.font.size = Pt(8)
-chart.category_axis.tick_labels.font.size = Pt(8)
-chart.value_axis.tick_labels.font.color.rgb = TEXT
-chart.category_axis.tick_labels.font.color.rgb = TEXT
-chart.value_axis.format.line.color.rgb = LINE
-chart.category_axis.format.line.color.rgb = LINE
-chart.value_axis.major_gridlines.format.line.color.rgb = LINE
-chart.font.color.rgb = TEXT
-apply_dark_chart(chart)
-colors = {"offline": ACCENT, "online": BLUE, "hybrid": RGBColor(0x52, 0xC7, 0xA9)}
-for i, fmt in enumerate(chart_fmt):
-    point = plot.series[0].points[i]
-    point.format.fill.solid()
-    point.format.fill.fore_color.rgb = colors[fmt]
-add_text(s, 0.80, 4.82, 11.5, 0.28,
-         "офлайн: 2015–2019 · онлайн: 2020–2021 · гибрид: 2022–2026 · 2019 — 600+ участников в Москве",
-         9, MUTED)
+chart_cats = ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+chart_vals = [14, 25, 26, 34, 58, 64, 50, 54, 64, 51, 47, 50]
+chart_fmt = ["offline", "offline", "offline", "offline", "offline", "online", "online", "hybrid", "hybrid", "hybrid", "hybrid", "hybrid"]
+chart_parts = [None, None, None, None, [28, 30], [36, 28], None, None, None, None, None, None]
+chart_colors = {"offline": ACCENT, "online": BLUE, "hybrid": RGBColor(0x52, 0xC7, 0xA9)}
+chart_top = {"offline": RGBColor(0xB3, 0xE8, 0x98), "online": RGBColor(0xA9, 0xD6, 0xFF)}
+chart_seg_text = RGBColor(0x07, 0x13, 0x0A)
+cx0 = 0.80; cw = 11.75; base_y = 4.55; plot_h = 2.90; max_v = 70; bar_w = 0.68
+cell = cw / len(chart_cats)
+add_card(s, cx0, base_y, cw, 0.01, fill=LINE, line=None, radius=False)
+for i, year in enumerate(chart_cats):
+    total = chart_vals[i]
+    parts = chart_parts[i]
+    x = cx0 + (i + 0.5) * cell - bar_w / 2
+    color = chart_colors[chart_fmt[i]]
+    if parts:
+        bottom, top_part = parts
+        hb = bottom / max_v * plot_h
+        ht = top_part / max_v * plot_h
+        add_card(s, x, base_y - hb, bar_w, hb, fill=color, line=None, radius=False)
+        add_card(s, x, base_y - hb - ht, bar_w, ht, fill=chart_top[chart_fmt[i]], line=None, radius=False)
+        add_text(s, x, base_y - hb + hb / 2 - 0.09, bar_w, 0.18, str(bottom), 7.5, chart_seg_text, True, align=PP_ALIGN.CENTER)
+        add_text(s, x, base_y - hb - ht + ht / 2 - 0.09, bar_w, 0.18, str(top_part), 7.5, chart_seg_text, True, align=PP_ALIGN.CENTER)
+    else:
+        h = total / max_v * plot_h
+        add_card(s, x, base_y - h, bar_w, h, fill=color, line=None, radius=False)
+    top_y = base_y - total / max_v * plot_h
+    add_text(s, x - 0.15, top_y - 0.22, bar_w + 0.30, 0.18, str(total), 8, TEXT, True, align=PP_ALIGN.CENTER)
+    add_text(s, x - 0.20, base_y + 0.06, bar_w + 0.40, 0.18, year, 8, MUTED, align=PP_ALIGN.CENTER)
+add_text(s, 0.80, 4.82, 11.5, 0.22,
+         "офлайн: 2015–2019 · онлайн: 2020–2021 · гибрид: 2022–2026 · 2019 и 2020 — по две конференции: 28+30 и 36+28",
+         8.5, MUTED)
 stat_cards(s, [
     ("537", "докладов/видео"), ("472", "в каталоге"), ("396", "спикеров"),
     ("270", "PDF-презентаций"), ("9", "площадок")
 ], 0.80, 5.18, 1.92, 0.82, gap=0.14)
-footnote(s, "Подсчёт по данным зеркала: mirror/data.js, mirror/people.js. Пик — 2023 год (64 доклада), финальный сезон 2026 — 50.", y=6.95, size=8.5)
+footnote(s, "Подсчёт по данным зеркала: mirror/data.js, mirror/people.js. Пик — 2020 и 2023 (по 64 доклада), финальный сезон 2026 — 50.", y=6.95, size=8.5)
 
 # ---------------- slide 5: conference table ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
