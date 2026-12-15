@@ -209,6 +209,8 @@ def event_badge(title):
         return "em-hydra-badge"
     if "C++ Siberia" in t:
         return "em-cppsiberia-badge"
+    if "C++ Party" in t:
+        return "em-yandex-badge"
     if "Zero Cost" in t:
         return "em-zerocost-badge"
     if "Back to Back" in t:
@@ -311,7 +313,8 @@ GANTT = [
       "2020": "online", "2021": "online", "2022": "hybrid", "2023": "hybrid", "2024": "hybrid",
       "2025": "hybrid", "2026": "hybrid"}),
     ("HydraConf", "СПб · online", "em-hydra-badge", [2019, 2020, 2021, 2022], {}, {"2020": "online", "2021": "online", "2022": "hybrid"}),
-    ("Яндекс: Zero Cost → Back to Back", "Москва · Белград · Ереван", "em-yandex-badge", [2023, 2024, 2025, 2026], {}, {}),
+    ("Яндекс: C++ Party", "Минск · Москва · СПб · Новосибирск", "em-yandex-badge", [2014, 2015, 2016, 2017, 2018, 2019, 2020], {}, "est"),
+    ("Яндекс: Zero Cost → Back to Back", "online · Москва · Белград · Ереван · СПб", "em-yandex-badge", [2021, 2022, 2023, 2024, 2025, 2026], {}, {"2021": "online", "2022": "online", "2023": "hybrid", "2024": "hybrid", "2025": "hybrid", "2026": "hybrid"}),
     ("YADRO C++ / System Level", "Москва · СПб · online", "em-yadro-badge", [2023, 2024, 2025, 2026], {}, "est"),
     ("sysConf", "Москва", "em-sysconf-badge", [2025], {}, {}),
     ("C++ Armenia", "Ереван", "em-cpparmenia-badge", list(range(2015, 2025)), {}, "est"),
@@ -323,15 +326,15 @@ gap_x = 0.03
 cell_w = (11.85 - label_w - 14 * gap_x) / 14
 head_y = 1.55
 row_y0 = 1.80
-row_h = 0.40
+row_h = 0.36
 row_gap = 0.02
 for i, year in enumerate(range(2013, 2027)):
     add_text(s, start_x + label_w + i * (cell_w + gap_x), head_y, cell_w, 0.22, str(year), 8, MUTED, align=PP_ALIGN.CENTER)
 for r, (name, city, logo, years, counts, formats) in enumerate(GANTT):
     y = row_y0 + r * (row_h + row_gap)
-    add_badge(s, logo, start_x, y + 0.01, height=0.22)
-    add_text(s, start_x + 0.29, y - 0.02, label_w - 0.29, 0.26, name, 8.2, TEXT, True)
-    add_text(s, start_x + 0.29, y + 0.19, label_w - 0.29, 0.16, city, 6.8, MUTED)
+    add_badge(s, logo, start_x, y + 0.01, height=0.19)
+    add_text(s, start_x + 0.27, y - 0.02, label_w - 0.27, 0.20, name, 7.4, TEXT, True)
+    add_text(s, start_x + 0.27, y + 0.15, label_w - 0.27, 0.13, city, 6.1, MUTED)
     for i, year in enumerate(range(2013, 2027)):
         if year not in years:
             continue
@@ -357,7 +360,7 @@ for i, (label, col) in enumerate(leg):
     add_card(s, lx, 6.15, 0.12, 0.12, fill=col, line=CELL_LINE, radius=False, line_width=0.5)
     add_text(s, lx + 0.18, 6.11, 2.2, 0.20, label, 8, MUTED)
     lx += 2.32 if i < 4 else 0
-footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Zero Cost Conf — 2023–2025, Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.", y=6.95, size=7.6)
+footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.", y=6.95, size=7.6)
 
 # ---------------- slide 4: C++ Russia chart ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
@@ -405,7 +408,7 @@ heading(s, "СОСЕДНИЕ КОНФЕРЕНЦИИ", "Та же метрика:
 TABLE = [
     ("HydraConf", "JUG Ru Group", "2019–2022", "СПб · онлайн", "19 → 25 → 26 → 44", "400–500 (2020, оценка)", "em-hydra-badge"),
     ("sysConf", "JUG Ru Group", "2025", "Москва", "22", "—", "em-sysconf-badge"),
-    ("C++ Zero Cost Conf", "Яндекс", "2023, 2024, 2025", "Москва · Белград · Ереван · СПб · онлайн", "13 (2025)", "бесплатно", "em-zerocost-badge"),
+    ("C++ Zero Cost Conf", "Яндекс", "2021–2025", "онлайн (2021–2022) · Москва, Белград, Ереван, СПб", "13 (2025)", "бесплатно", "em-zerocost-badge"),
     ("Back to Back", "Яндекс", "2026", "Москва · Белград · Ереван", "3 трека", "бесплатно, гибрид", "em-b2b-badge"),
     ("CoreHard", "Минск", "2015–2019", "Минск", "4 → 48 за сезон · 177 в архиве (163 проведено)", "~400 (2019)", "em-corehard-badge"),
     ("C++ Siberia", "локальная", "2015–2021", "Новосибирск", "8–13 за сезон", "—", "em-cppsiberia-badge"),
@@ -446,7 +449,7 @@ for ri, row in enumerate(TABLE, start=1):
         r = p.add_run(); r.text = val; r.font.size = Pt(8.6); r.font.name = FONT; r.font.color.rgb = TEXT
     y = 1.55 + 0.42 + (ri - 1) * 0.45 + 0.11
     add_badge(s, badge, 0.78 + 0.06, y, height=0.24)
-footnote(s, "HydraConf: hydraconf.com/archive. sysConf: sysconf.pro (22 марта 2025, Москва). Zero Cost: 29.07.2023 Москва+Белград; 27.07.2024 Москва+Ереван; 02.08.2025 Москва+Белград+СПб. C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр». C++ Armenia — 10-й митап, AUA, Ереван. CoreHard: corehard.io, 177 докладов. YADRO: meetups.yadro.com, 8 встреч.", y=6.55, size=7.2)
+footnote(s, "HydraConf: hydraconf.com/archive. sysConf: sysconf.pro (22 марта 2025, Москва). Zero Cost: 31.07.2021 онлайн; 30.07.2022 онлайн; 29.07.2023 Москва+Белград; 27.07.2024 Москва+Ереван; 02.08.2025 Москва+Белград+СПб. До этого — C++ Party Яндекса (2014–2020). C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр». C++ Armenia — 10-й митап, AUA, Ереван. CoreHard: corehard.io, 177 докладов. YADRO: meetups.yadro.com, 8 встреч.", y=6.55, size=7.2)
 
 # ---------------- slide 6: communities ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
@@ -575,7 +578,7 @@ for year in range(2013, 2027):
     add_card(slide, 8.42, 1.15, 4.40, 4.42)
     add_text(slide, 8.62, 1.26, 2.0, 0.40, str(year), 24, TEXT, True)
     y0 = 1.72
-    row_h = 0.55
+    row_h = 0.50
     for i, e in enumerate(events):
         y = y0 + i * row_h
         if y + row_h > 5.45:
@@ -585,7 +588,7 @@ for year in range(2013, 2027):
         add_text(slide, 8.86, y - 0.01, 3.75, 0.20, e.get("t", ""), 8.8, TEXT, True)
         detail = event_place(e) + " · " + e.get("d", "")
         add_text(slide, 8.86, y + 0.18, 3.75, 0.32, detail, 7.4, MUTED)
-    footnote(slide, "Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой.", y=6.95, size=8.0)
+    footnote(slide, "Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой; C++ Party — серия митапов, на карте показаны отдельные встречи.", y=6.95, size=8.0)
     # buttons will be added after all slides are created
     year_slides[year] = slide
 
@@ -630,7 +633,7 @@ INST = [
     ("2022–2026", "Гибрид: онлайн-дни + офлайн в СПб (2022) и Москве (2023–2026).", ["em-cpprussia-badge"]),
     ("2019–2020", "CoreHard в Минске — до 48 докладов и ~400 участников за сезон; Spring 2020 отменена из-за пандемии.", ["em-corehard-badge"]),
     ("2022", "HydraConf проводит последний сезон (44 доклада); C++ Siberia не проводилась после 2021.", ["em-hydra-badge", "em-cppsiberia-badge"]),
-    ("2023", "Яндекс запускает C++ Zero Cost Conf в Москве и Белграде; YADRO — серию C++ Meetup (21 ноября, Москва).", ["em-zerocost-badge", "em-yadro-badge"]),
+    ("2014–2023", "Яндекс: серия C++ Party в Минске, Москве, Петербурге и Новосибирске (2014–2020); с 2021 — C++ Zero Cost Conf (онлайн), с 2023 — офлайн в Москве и Белграде. YADRO — серия C++ Meetup (21 ноября, Москва).", ["em-yandex-badge", "em-zerocost-badge", "em-yadro-badge"]),
     ("2025", "YADRO проводит System Level Meetup с параллельными треками C++ и Linux kernel (25 мая СПб, 22 ноября Москва).", ["em-yadro-badge"]),
     ("2025", "JUG Ru Group запускает sysConf (22 доклада, Москва).", ["em-sysconf-badge", "em-jugru-badge"]),
     ("2026", "C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в Back to Back (Москва, Белград, Ереван); YADRO и C++ Russia проводят совместную встречу (10 сентября), YADRO C++ Meetup — 3 декабря.", ["em-cpprussia-badge", "em-b2b-badge", "em-yadro-badge"]),
@@ -666,7 +669,7 @@ add_text(s, 0.78, 2.16, 11.85, 0.55,
          12.5, MUTED)
 card_data = [
     ("Гравитация есть",
-     "Яндекс, YADRO, локальные группы: бюджет, регулярность, города, бесплатный вход, онлайн и офлайн. Это уже работает.",
+     "Яндекс ведёт C++-события с 2014 года: C++ Party → Zero Cost Conf → Back to Back. YADRO и локальные группы добавляют бюджет, города и бесплатный вход.",
      ["em-yandex-badge", "em-yadro-badge", "em-cppusergroup-badge"]),
     ("Наш аппарат",
      "Зеркало архива, карта площадок, будущий календарь событий. Независимо, без мандата и без правил для вендоров.",
@@ -696,7 +699,8 @@ SRC_LEFT = [
     ("Архив C++ Russia 2015–2026.", "cppconf.ru/archive; данные зеркала: data.js, people.js, venues.js, photos.js.", None, None),
     ("HydraConf.", "Архив 2019–2022", "https://hydraconf.com/archive/", "hydraconf.com/archive"),
     ("sysConf 2025.", "22 марта, Москва", "https://sysconf.pro/", "sysconf.pro"),
-    ("C++ Zero Cost Conf.", "2023: Москва и Белград; 2024: Москва и Ереван; 2025: 2 августа, Москва, Белград и Санкт-Петербург (онлайн из Москвы и Белграда)", "https://habr.com/ru/companies/yandex/articles/929520/", "Habr/Яндекс"),
+    ("Yandex C++ Party.", "2014–2020, Минск · Москва · СПб · Новосибирск", "https://events.yandex.ru/events/cpp-party/18-dec-2014", "events.yandex.ru"),
+    ("C++ Zero Cost Conf.", "2021–2022 онлайн; 2023 Москва и Белград; 2024 Москва и Ереван; 2025 Москва, Белград и СПб", "https://habr.com/ru/companies/yandex/articles/929520/", "Habr/Яндекс"),
     ("Back to Back 2026.", "1 августа, Москва, Белград, Ереван", "https://habr.com/ru/companies/yandex/news/1053936/", "Habr/Яндекс"),
 ]
 SRC_RIGHT = [
