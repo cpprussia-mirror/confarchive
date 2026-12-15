@@ -143,7 +143,7 @@
   .gcell.on { background: color-mix(in srgb, var(--accent) 24%, transparent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
   .gcell.on.meetup { border-style: dashed; background: color-mix(in srgb, var(--accent2) 16%, transparent); }
   .gcell.on.est { opacity: .6; }
-  .gcell.jugru { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--amber) 55%, transparent); background: color-mix(in srgb, var(--amber) 14%, var(--panel)); }
+  .gcell.jugru { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--amber) 70%, transparent); background: color-mix(in srgb, var(--amber) 14%, var(--panel)); }
   .gcell.on .glabel { position: absolute; inset: 0; display: grid; place-items: center; font-size: 10px; color: var(--text); font-family: var(--mono); }
   .gcell.on.online { background: color-mix(in srgb, var(--blue) 22%, transparent); border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
   .gcell.on.hybrid { background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 26%, transparent) 50%, color-mix(in srgb, var(--blue) 22%, transparent) 50%); }
@@ -463,7 +463,7 @@
       <span><i style="background:var(--accent)"></i>конференция</span>
       <span><i style="background:color-mix(in srgb,var(--accent2) 50%,transparent);border:1px dashed var(--accent2)"></i>митапы</span>
       <span><i style="background:var(--blue)"></i>онлайн/гибрид</span>
-      <span><i style="background:var(--amber)"></i>период JUG Ru Group (2019–2026)</span>
+      <span><i style="background:transparent;border:2px solid var(--amber)"></i>JUG Ru Group (рамка)</span>
       <span><i style="background:var(--panel);opacity:.6"></i>оценка по неполным данным</span>
     </div>
     <div class="footnote">C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.</div>
@@ -712,11 +712,11 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
     { name: 'CoreHard (Минск)', logo: 'em-corehard-badge', city: 'Минск · Беларусь', years: [2015, 2016, 2017, 2018, 2019, 2020], kind: 'conf', counts: { 2015: 4, 2016: 32, 2017: 39, 2018: 40, 2019: 48, 2020: 'отмена' } },
     { name: 'C++ Siberia', logo: 'em-cppsiberia-badge', city: 'Новосибирск', years: [2015, 2016, 2017, 2019, 2020, 2021], kind: 'conf' },
     { name: 'C++ Russia', logo: 'em-cpprussia-badge', city: 'Москва · СПб · online', from: 2015, to: 2026, kind: 'conf', jugru: 2019, counts: { 2015: 14, 2016: 25, 2017: 26, 2018: 34, 2019: '28+30', 2020: '36+28', 2021: 50, 2022: 54, 2023: 64, 2024: 51, 2025: 47, 2026: 50 }, formats: { 2020: 'online', 2021: 'online', 2022: 'hybrid', 2023: 'hybrid', 2024: 'hybrid', 2025: 'hybrid', 2026: 'hybrid' } },
-    { name: 'HydraConf', logo: 'em-hydra-badge', city: 'СПб · online', years: [2019, 2020, 2021, 2022], kind: 'conf', formats: { 2020: 'online', 2021: 'online', 2022: 'hybrid' } },
+    { name: 'HydraConf', logo: 'em-hydra-badge', city: 'СПб · online', years: [2019, 2020, 2021, 2022], kind: 'conf', jugru: 2019, formats: { 2020: 'online', 2021: 'online', 2022: 'hybrid' } },
     { name: 'Яндекс: C++ Party', logo: 'em-yandex-badge', city: 'Минск · Москва · СПб · Новосибирск', years: [2014, 2015, 2016, 2017, 2018, 2019, 2020], kind: 'meetup' },
     { name: 'Яндекс: Zero Cost → Back to Back', logo: 'em-yandex-badge', city: 'online · Москва · Белград · Ереван · СПб', years: [2021, 2022, 2023, 2024, 2025, 2026], kind: 'conf', formats: { 2021: 'online', 2022: 'online', 2023: 'hybrid', 2024: 'hybrid', 2025: 'hybrid', 2026: 'hybrid' } },
     { name: 'YADRO C++ / System Level', logo: 'em-yadro-badge', city: 'Москва · СПб · online', years: [2023, 2024, 2025, 2026], kind: 'conf' },
-    { name: 'sysConf', logo: 'em-sysconf-badge', city: 'Москва', years: [2025], kind: 'conf' },
+    { name: 'sysConf', logo: 'em-sysconf-badge', city: 'Москва', years: [2025], kind: 'conf', jugru: 2025 },
     { name: 'C++ Armenia', logo: 'em-cpparmenia-badge', city: 'Ереван', from: 2015, to: 2024, kind: 'meetup', est: true },
     { name: 'C++ Serbia', logo: 'em-cppserbia-badge', city: 'Белград', from: 2024, to: 2026, kind: 'meetup', est: true }
   ];

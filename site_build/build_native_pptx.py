@@ -330,6 +330,7 @@ row_h = 0.36
 row_gap = 0.02
 for i, year in enumerate(range(2013, 2027)):
     add_text(s, start_x + label_w + i * (cell_w + gap_x), head_y, cell_w, 0.22, str(year), 8, MUTED, align=PP_ALIGN.CENTER)
+jugru_since = {"C++ Russia": 2019, "HydraConf": 2019, "sysConf": 2025}
 for r, (name, city, logo, years, counts, formats) in enumerate(GANTT):
     y = row_y0 + r * (row_h + row_gap)
     add_badge(s, logo, start_x, y + 0.01, height=0.19)
@@ -346,18 +347,21 @@ for r, (name, city, logo, years, counts, formats) in enumerate(GANTT):
         else:
             fmt = formats.get(key, "offline")
             fill = {"online": BLUE_BG, "hybrid": TEAL_BG, "offline": GREEN_BG}.get(fmt, GREEN_BG)
-            line_col = AMBER if name == "C++ Russia" and year >= 2019 else CELL_LINE
+            is_jugru = name in jugru_since and year >= jugru_since[name]
+            line_col = AMBER if is_jugru else CELL_LINE
         if counts.get(key) == "отмена":
             fill = AMBER_BG
-        cell = add_card(s, x, y + 0.04, cell_w, 0.30, fill=fill, line=line_col, radius=False, line_width=0.75)
+        line_width = 1.5 if (name in jugru_since and year >= jugru_since[name]) else 0.75
+        cell = add_card(s, x, y + 0.04, cell_w, 0.30, fill=fill, line=line_col, radius=False, line_width=line_width)
         if key in counts:
             add_text(s, x, y + 0.085, cell_w, 0.20, counts[key], 7.4, TEXT, align=PP_ALIGN.CENTER)
 # legend
 leg = [("конференция", GREEN_BG), ("митапы", MEET_BG), ("онлайн", BLUE_BG), ("гибрид", TEAL_BG),
-       ("JUG Ru Group (2019–2026)", AMBER_BG)]
+       ("JUG Ru Group (рамка)", AMBER_BG)]
 lx = 0.80
 for i, (label, col) in enumerate(leg):
-    add_card(s, lx, 6.15, 0.12, 0.12, fill=col, line=CELL_LINE, radius=False, line_width=0.5)
+    is_jug = label.startswith("JUG Ru")
+    add_card(s, lx, 6.15, 0.12, 0.12, fill=BG if is_jug else col, line=AMBER if is_jug else CELL_LINE, radius=False, line_width=1.5 if is_jug else 0.5)
     add_text(s, lx + 0.18, 6.11, 2.2, 0.20, label, 8, MUTED)
     lx += 2.32 if i < 4 else 0
 footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.", y=6.95, size=7.6)
