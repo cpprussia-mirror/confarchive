@@ -145,6 +145,7 @@
   .gcell.on.est { opacity: .6; }
   .gcell.jugru { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--amber) 70%, transparent); background: color-mix(in srgb, var(--amber) 14%, var(--panel)); }
   .gcell.on .glabel { position: absolute; inset: 0; display: grid; place-items: center; font-size: 10px; color: var(--text); font-family: var(--mono); }
+  .gcell .seas { position: absolute; right: 4px; bottom: 2px; font-size: 9px; color: var(--text); font-family: var(--mono); opacity: .85; }
   .gcell.on.online { background: color-mix(in srgb, var(--blue) 22%, transparent); border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
   .gcell.on.hybrid { background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 26%, transparent) 50%, color-mix(in srgb, var(--blue) 22%, transparent) 50%); }
   .gcell.on.cancel { background: color-mix(in srgb, var(--amber) 16%, transparent); border-color: color-mix(in srgb, var(--amber) 45%, transparent); }
@@ -241,6 +242,7 @@
   .geoevent b { display: block; font-size: 12.5px; line-height: 1.3; }
   .geoevent span { font-size: 11.5px; color: var(--muted); }
   .geoevent .tag { margin-top: 4px; }
+  .geoevent.cancelled { opacity: .62; }
 
   .subs { margin-top: 8px; }
   .subrow { display: grid; grid-template-columns: 180px 1fr 70px; gap: 8px; align-items: center; margin: 7px 0; font-size: 12.5px; }
@@ -465,8 +467,9 @@
       <span><i style="background:var(--blue)"></i>онлайн/гибрид</span>
       <span><i style="background:transparent;border:2px solid var(--amber)"></i>JUG Ru Group (рамка)</span>
       <span><i style="background:var(--panel);opacity:.6"></i>оценка по неполным данным</span>
+      <span><b>×N</b> — несколько сезонов в году</span>
     </div>
-    <div class="footnote">C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.</div>
+    <div class="footnote">C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 2016–2017 — по 3 сезона, 2018–2019 — по 2. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.</div>
   </section>
 
   <!-- 4 -->
@@ -572,7 +575,7 @@
         <div id="geolist"></div>
       </div>
     </div>
-    <div class="footnote">Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой; C++ Party — серия митапов, на карте показаны отдельные встречи.</div>
+    <div class="footnote">Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой; C++ Party — серия митапов, на карте показаны отдельные встречи. Отменённые события не подсвечивают город.</div>
   </section>
 
   <!-- 8 -->
@@ -709,7 +712,7 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
 
   const GANTT = [
     { name: 'C++ User Group', logo: 'em-cppusergroup-badge', city: 'СПб · Москва · регионы', from: 2013, to: 2026, kind: 'meetup' },
-    { name: 'CoreHard (Минск)', logo: 'em-corehard-badge', city: 'Минск · Беларусь', years: [2015, 2016, 2017, 2018, 2019, 2020], kind: 'conf', counts: { 2015: 4, 2016: 32, 2017: 39, 2018: 40, 2019: 48, 2020: 'отмена' } },
+    { name: 'CoreHard (Минск)', logo: 'em-corehard-badge', city: 'Минск · Беларусь', years: [2015, 2016, 2017, 2018, 2019, 2020], kind: 'conf', counts: { 2015: 4, 2016: 32, 2017: 39, 2018: 40, 2019: 48, 2020: 'отмена' }, seasons: { 2015: 1, 2016: 3, 2017: 3, 2018: 2, 2019: 2, 2020: 1 } },
     { name: 'C++ Siberia', logo: 'em-cppsiberia-badge', city: 'Новосибирск', years: [2015, 2016, 2017, 2019, 2020, 2021], kind: 'conf' },
     { name: 'C++ Russia', logo: 'em-cpprussia-badge', city: 'Москва · СПб · online', from: 2015, to: 2026, kind: 'conf', jugru: 2019, counts: { 2015: 14, 2016: 25, 2017: 26, 2018: 34, 2019: '28+30', 2020: '36+28', 2021: 50, 2022: 54, 2023: 64, 2024: 51, 2025: 47, 2026: 50 }, formats: { 2020: 'online', 2021: 'online', 2022: 'hybrid', 2023: 'hybrid', 2024: 'hybrid', 2025: 'hybrid', 2026: 'hybrid' } },
     { name: 'HydraConf', logo: 'em-hydra-badge', city: 'СПб · online', years: [2019, 2020, 2021, 2022], kind: 'conf', jugru: 2019, formats: { 2020: 'online', 2021: 'online', 2022: 'hybrid' } },
@@ -957,7 +960,8 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
       "c": "mins",
       "t": "C++ CoreHard Spring 2020",
       "d": "отменена",
-      "k": "note"
+      "k": "note",
+      "cancelled": true
     },
     {
       "c": "nsk",
@@ -1201,6 +1205,7 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
         const cell = document.createElement('div');
         cell.className = 'gcell';
         const active = row.from != null ? (y >= row.from && y <= row.to) : (row.years || []).includes(y);
+        const seasons = row.seasons && row.seasons[y];
         if (active) {
           cell.classList.add('on');
           if (row.kind === 'meetup') cell.classList.add('meetup');
@@ -1214,7 +1219,13 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
             l.textContent = row.counts[y];
             cell.appendChild(l);
           }
-          cell.title = row.name + ' · ' + y;
+          if (seasons && seasons > 1) {
+            const s2 = document.createElement('span');
+            s2.className = 'seas';
+            s2.textContent = '×' + seasons;
+            cell.appendChild(s2);
+          }
+          cell.title = row.name + ' · ' + y + (seasons && seasons > 1 ? ' · ' + seasons + ' сезона' : '');
         }
         el.appendChild(cell);
       });
@@ -1362,10 +1373,11 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
       return e.c === 'online' ? [] : [e.c];
     }
     const active = new Set();
-    events.forEach((e) => citiesOf(e).forEach((c) => { if (c !== 'online') active.add(c); }));
+    events.forEach((e) => { if (e.cancelled) return; citiesOf(e).forEach((c) => { if (c !== 'online') active.add(c); }); });
     active.forEach((id) => cityNodes[id] && cityNodes[id].classList.add('on'));
     const byCity = {};
     events.forEach((e) => {
+      if (e.cancelled) return;
       const lid = logoForEvent(e);
       citiesOf(e).forEach((c) => {
         if (!CITIES[c]) return;
@@ -1393,9 +1405,11 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
       const place = Array.isArray(e.c)
         ? e.c.map((c) => c === 'online' ? 'online' : (CITIES[c] ? CITIES[c].name : c)).join(' · ')
         : (e.c === 'online' ? 'online' : (CITIES[e.c] ? CITIES[e.c].name : e.c));
+      const cancelled = !!e.cancelled || /отмен/i.test(e.d || '');
+      if (cancelled) d.classList.add('cancelled');
       d.innerHTML = '<b>' + em(logoForEvent(e), 'em-badge evlogo') + e.t + '</b><span>' + place + ' · ' + e.d + '</span>' +
-        '<span class="tag ' + (e.k === 'online' ? 'b' : (e.k === 'meetup' ? 'g' : (e.k === 'note' ? 'a' : ''))) + '">' +
-        (e.k === 'online' ? 'онлайн' : (e.k === 'meetup' ? 'митап' : (e.k === 'note' ? 'институция' : 'конференция'))) + '</span>';
+        '<span class="tag ' + (cancelled ? 'a' : (e.k === 'online' ? 'b' : (e.k === 'meetup' ? 'g' : (e.k === 'note' ? 'a' : '')))) + '">' +
+        (cancelled ? 'отменено' : (e.k === 'online' ? 'онлайн' : (e.k === 'meetup' ? 'митап' : (e.k === 'note' ? 'институция' : 'конференция')))) + '</span>';
       geolist.appendChild(d);
     });
     if (!events.length) geolist.innerHTML = '<p class="muted small">Нет событий в выбранном году.</p>';
