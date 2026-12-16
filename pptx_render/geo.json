@@ -198,7 +198,8 @@
       "c": "mins",
       "t": "C++ CoreHard Spring 2020",
       "d": "отменена",
-      "k": "note"
+      "k": "note",
+      "cancelled": true
     },
     {
       "c": "nsk",

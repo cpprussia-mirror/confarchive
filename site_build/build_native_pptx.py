@@ -331,6 +331,7 @@ row_gap = 0.02
 for i, year in enumerate(range(2013, 2027)):
     add_text(s, start_x + label_w + i * (cell_w + gap_x), head_y, cell_w, 0.22, str(year), 8, MUTED, align=PP_ALIGN.CENTER)
 jugru_since = {"C++ Russia": 2019, "HydraConf": 2019, "sysConf": 2025}
+corehard_seasons = {2015: 1, 2016: 3, 2017: 3, 2018: 2, 2019: 2, 2020: 1}
 for r, (name, city, logo, years, counts, formats) in enumerate(GANTT):
     y = row_y0 + r * (row_h + row_gap)
     add_badge(s, logo, start_x, y + 0.01, height=0.19)
@@ -349,12 +350,17 @@ for r, (name, city, logo, years, counts, formats) in enumerate(GANTT):
             fill = {"online": BLUE_BG, "hybrid": TEAL_BG, "offline": GREEN_BG}.get(fmt, GREEN_BG)
             is_jugru = name in jugru_since and year >= jugru_since[name]
             line_col = AMBER if is_jugru else CELL_LINE
-        if counts.get(key) == "отмена":
+        count_val = counts.get(year, counts.get(key))
+        if count_val == "отмена":
             fill = AMBER_BG
         line_width = 1.5 if (name in jugru_since and year >= jugru_since[name]) else 0.75
         cell = add_card(s, x, y + 0.04, cell_w, 0.30, fill=fill, line=line_col, radius=False, line_width=line_width)
-        if key in counts:
-            add_text(s, x, y + 0.085, cell_w, 0.20, counts[key], 7.4, TEXT, align=PP_ALIGN.CENTER)
+        if count_val is not None:
+            add_text(s, x, y + 0.085, cell_w, 0.20, count_val, 7.4, TEXT, align=PP_ALIGN.CENTER)
+        if name == "CoreHard (Минск)":
+            nseasons = corehard_seasons.get(year)
+            if nseasons and nseasons > 1:
+                add_text(s, x + cell_w - 0.22, y + 0.175, 0.20, 0.10, "×" + str(nseasons), 5.5, TEXT, True, align=PP_ALIGN.RIGHT)
 # legend
 leg = [("конференция", GREEN_BG), ("митапы", MEET_BG), ("онлайн", BLUE_BG), ("гибрид", TEAL_BG),
        ("JUG Ru Group (рамка)", AMBER_BG)]
@@ -364,7 +370,7 @@ for i, (label, col) in enumerate(leg):
     add_card(s, lx, 6.15, 0.12, 0.12, fill=BG if is_jug else col, line=AMBER if is_jug else CELL_LINE, radius=False, line_width=1.5 if is_jug else 0.5)
     add_text(s, lx + 0.18, 6.11, 2.2, 0.20, label, 8, MUTED)
     lx += 2.32 if i < 4 else 0
-footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.", y=6.95, size=7.6)
+footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 2016–2017 — по 3 сезона, 2018–2019 — по 2. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.", y=6.95, size=7.6)
 
 # ---------------- slide 4: C++ Russia chart ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
@@ -547,6 +553,8 @@ for year in range(2013, 2027):
     active = set()
     by_city = {}
     for e in events:
+        if e.get("cancelled"):
+            continue
         cs = e.get("c")
         if not isinstance(cs, list):
             cs = [] if cs == "online" else [cs]
@@ -594,7 +602,7 @@ for year in range(2013, 2027):
         add_text(slide, 8.86, y - 0.01, 3.75, 0.20, e.get("t", ""), 8.8, TEXT, True)
         detail = event_place(e) + " · " + e.get("d", "")
         add_text(slide, 8.86, y + 0.18, 3.75, 0.32, detail, 7.4, MUTED)
-    footnote(slide, "Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой; C++ Party — серия митапов, на карте показаны отдельные встречи.", y=6.95, size=8.0)
+    footnote(slide, "Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой; C++ Party — серия митапов, на карте показаны отдельные встречи. Отменённые события не подсвечивают город.", y=6.95, size=8.0)
     # buttons will be added after all slides are created
     year_slides[year] = slide
 
