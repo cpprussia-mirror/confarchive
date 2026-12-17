@@ -35,6 +35,7 @@ jobs:
           python site_build/build_site_data.py
           python site_build/build_venues.py
           python site_build/build_photos.py
+          python site_build/build_yt_top.py
 
       - name: Disable Jekyll
         run: touch mirror/.nojekyll

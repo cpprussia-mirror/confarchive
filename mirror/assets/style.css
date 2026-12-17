@@ -452,6 +452,18 @@ mark { background: color-mix(in srgb, var(--accent) 22%, transparent); color: in
 .mappop__years { margin: 6px 0; }
 .map-fallback { padding: 24px; color: var(--muted); }
 
+/* ---------- top videos ---------- */
+.table-wrap { overflow-x: auto; margin: 16px 0 8px; }
+.top-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+.top-table th { text-align: left; color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.top-table th.num, .top-table td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.top-table td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.top-table td.rank { color: var(--muted); width: 38px; text-align: right; font-variant-numeric: tabular-nums; }
+.top-table td.season { color: var(--muted); white-space: nowrap; }
+.top-table td a { color: var(--text); }
+.top-table td a:hover { color: var(--accent); }
+.top-table .ext { color: var(--muted); font-size: 12px; }
+
 /* ---------- photos ---------- */
 .gallery { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin: 8px 0; }
 .shot { display: block; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; background: var(--panel-2); border: 1px solid var(--line); }

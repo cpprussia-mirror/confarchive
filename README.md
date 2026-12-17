@@ -94,6 +94,17 @@ Workflow `.github/workflows/pages.yml` на каждый пуш в `main`:
 `data/logos/old_cpprussia/` (SVG и EMF, посмотреть все варианты: `preview.html`).
 Внутри полный и брендовый локапы, эмблема, орнамент, светлые варианты и тёмная плашка.
 
+
+## Топ видео
+
+Страница `#/ru/top` (или `#/en/top`) — самые популярные видео канала за всю
+историю: топ-20 по просмотрам, лайкам и комментариям, с переключателем
+«все видео / только C++ Russia». Данные лежат в `data/yt_stats.json` (снимок
+YouTube от 17.12.2026), страница собирается скриптом `site_build/build_yt_top.py`
+в `mirror/top.js`.
+
+Полный отчёт: [`CppRussia_YouTube_top20.md`](CppRussia_YouTube_top20.md).
+
 ## Источники
 
 - архив конференции: https://cppconf.ru/archive/

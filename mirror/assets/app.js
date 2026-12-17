@@ -71,6 +71,19 @@
       translationMissing: 'Перевод недоступен — показан оригинал',
       speakers: 'Спикеры',
       allSpeakers: 'Все спикеры',
+      topTitle: 'Топ видео',
+      topLead: 'Самые популярные видео канала за всю историю: просмотры, лайки и комментарии.',
+      topAllVideos: 'Все видео',
+      topArchive: 'Только C++ Russia',
+      topViews: 'Просмотры',
+      topLikes: 'Лайки',
+      topComments: 'Комментарии',
+      topVideo: 'Видео',
+      topSeason: 'Сезон',
+      topSnapshot: 'Снимок статистики',
+      topNote: function (total, archive) {
+        return 'Всего ' + total + ' видео: ' + archive + ' докладов C++ Russia и ' + (total - archive) + ' других материалов канала (C++ Siberia, интервью, дискуссии).';
+      },
       scheduleView: 'Расписание',
       listView: 'Список докладов',
       moscowTime: 'время московское',
@@ -193,6 +206,19 @@
       translationMissing: 'Translation unavailable — showing the original',
       speakers: 'Speakers',
       allSpeakers: 'All speakers',
+      topTitle: 'Top videos',
+      topLead: 'The most popular videos on the channel: views, likes and comments.',
+      topAllVideos: 'All videos',
+      topArchive: 'C++ Russia only',
+      topViews: 'Views',
+      topLikes: 'Likes',
+      topComments: 'Comments',
+      topVideo: 'Video',
+      topSeason: 'Season',
+      topSnapshot: 'Statistics snapshot',
+      topNote: function (total, archive) {
+        return total + ' videos in total: ' + archive + ' C++ Russia talks and ' + (total - archive) + ' other channel videos (C++ Siberia, interviews, discussions).';
+      },
       scheduleView: 'Schedule',
       listView: 'Talk list',
       moscowTime: 'Moscow time',
@@ -434,6 +460,8 @@
       route.view = 'speakers';
     } else if (parts[1] === 'map') {
       route.view = 'map';
+    } else if (parts[1] === 'top') {
+      route.view = 'top';
     } else if (parts[1] === 'person') {
       route.view = 'person';
       route.personId = decodeURIComponent(parts[2] || '');
@@ -456,6 +484,7 @@
     if (route.q != null) parts.push('search', encodeURIComponent(route.q));
     else if (route.view === 'speakers') parts.push('speakers');
     else if (route.view === 'map') parts.push('map');
+    else if (route.view === 'top') parts.push('top');
     else if (route.view === 'person') parts.push('person', encodeURIComponent(route.personId || ''));
     else if (route.year) {
       parts.push(encodeURIComponent(route.year));
@@ -485,6 +514,7 @@
     renderYearNav(r);
     if (r.view === 'search') renderSearch(r);
     else if (r.view === 'map') renderMap(r);
+    else if (r.view === 'top') renderTop(r);
     else if (r.view === 'speakers') renderSpeakers(r);
     else if (r.view === 'yearSpeakers') renderSpeakers(r, r.year);
     else if (r.view === 'person') renderPerson(r);
@@ -507,6 +537,7 @@
     if (r.year) return base + ' ' + r.year + ' — ' + (r.lang === 'ru' ? 'архив' : 'archive');
     if (r.q) return (r.lang === 'ru' ? 'Поиск' : 'Search') + ': ' + r.q + ' — ' + base;
     if (r.view === 'map') return (r.lang === 'ru' ? 'Карта конференций' : 'Conference map') + ' — ' + base;
+    if (r.view === 'top') return (r.lang === 'ru' ? 'Топ видео' : 'Top videos') + ' — ' + base;
     if (r.view === 'speakers') return (r.lang === 'ru' ? 'Спикеры' : 'Speakers') + ' — ' + base;
     if (r.view === 'yearSpeakers') return (r.lang === 'ru' ? 'Спикеры' : 'Speakers') + ' ' + r.year + ' — ' + base;
     if (r.view === 'person') {
@@ -569,7 +600,8 @@
 
     html += '<div class="home-search"><input id="homeSearch" type="search" placeholder="' + esc(t('searchPlaceholder')) + '" aria-label="' + esc(t('search')) + '"></div>';
     html += '<div class="links-row" style="margin:12px 0 4px"><a class="btn btn--primary" href="#/' + r.lang + '/speakers">' + esc(t('allSpeakers')) + ' · ' + PEOPLE.length + '</a>';
-    html += '<a class="btn" href="#/' + r.lang + '/map">' + esc(t('mapTitle')) + '</a></div>';
+    html += '<a class="btn" href="#/' + r.lang + '/map">' + esc(t('mapTitle')) + '</a>';
+    html += '<a class="btn" href="#/' + r.lang + '/top">' + esc(t('topTitle')) + '</a></div>';
 
     html += '<div class="section-title"><h2>' + esc(t('yearsTitle')) + '</h2><span>' + esc(t('yearsSub')) + '</span></div>';
     html += '<div class="yeargrid">';
@@ -1083,6 +1115,60 @@
     });
 
     initMap(places, lang);
+  }
+
+  function fmtNum(n) {
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+
+  function renderTop(r) {
+    var TOP = window.CPPRUSSIA_TOP || { all: {}, archiveTop: {}, total: 0, archive: 0, generated: '' };
+    state.topScope = state.topScope || 'all';
+    state.topMetric = state.topMetric || 'views';
+    var lang = r.lang, scope = state.topScope, metric = state.topMetric;
+    var pack = scope === 'archive' ? (TOP.archiveTop || {}) : (TOP.all || {});
+    var items = pack[metric] || [];
+
+    var html = '<div class="crumbs"><a href="#/' + lang + '">' + esc(t('home')) + '</a><span>›</span><span>' + esc(t('topTitle')) + '</span></div>';
+    html += '<div class="pagehead"><div><h1>' + esc(t('topTitle')) + '</h1><div class="sub">' + esc(t('topLead')) + '</div>';
+    html += '<div class="sub">' + esc(T('topNote', TOP.total, TOP.archive)) + ' ' + esc(t('topSnapshot')) + ': ' + esc(TOP.generated) + '.</div></div></div>';
+
+    html += '<div class="yearrow">';
+    html += '<button class="chip' + (scope === 'all' ? ' chip--active' : '') + '" data-scope="all">' + esc(t('topAllVideos')) + ' · ' + TOP.total + '</button>';
+    html += '<button class="chip' + (scope === 'archive' ? ' chip--active' : '') + '" data-scope="archive">' + esc(t('topArchive')) + ' · ' + TOP.archive + '</button>';
+    html += '</div><div class="yearrow" style="margin-top:8px">';
+    ['views', 'likes', 'comments'].forEach(function (m) {
+      html += '<button class="chip' + (metric === m ? ' chip--active' : '') + '" data-metric="' + m + '">' + esc(t(m === 'views' ? 'topViews' : m === 'likes' ? 'topLikes' : 'topComments')) + '</button>';
+    });
+    html += '</div>';
+
+    html += '<div class="table-wrap"><table class="top-table"><thead><tr>';
+    html += '<th>#</th><th>' + esc(t('topVideo')) + '</th><th>' + esc(t('topSeason')) + '</th>';
+    html += '<th class="num">' + esc(t('topViews')) + '</th><th class="num">' + esc(t('topLikes')) + '</th><th class="num">' + esc(t('topComments')) + '</th>';
+    html += '</tr></thead><tbody>';
+    items.forEach(function (v, i) {
+      var internal = v.archive && v.talk && v.edition;
+      var href = internal
+        ? '#/' + lang + '/' + encodeURIComponent(v.edition) + '/' + encodeURIComponent(v.talk)
+        : 'https://www.youtube.com/watch?v=' + v.id;
+      var attrs = internal ? '' : ' target="_blank" rel="noopener"';
+      html += '<tr>';
+      html += '<td class="rank">' + (i + 1) + '</td>';
+      html += '<td><a href="' + esc(href) + '"' + attrs + '>' + esc(v.title) + '</a>' + (internal ? '' : ' <span class="ext">↗</span>') + '</td>';
+      html += '<td class="season">' + esc(v.edition || '—') + '</td>';
+      html += '<td class="num">' + fmtNum(v.views) + '</td><td class="num">' + fmtNum(v.likes) + '</td><td class="num">' + fmtNum(v.comments) + '</td>';
+      html += '</tr>';
+    });
+    html += '</tbody></table></div>';
+
+    app.innerHTML = html;
+
+    app.querySelectorAll('[data-scope]').forEach(function (b) {
+      b.addEventListener('click', function () { state.topScope = b.getAttribute('data-scope'); render(); });
+    });
+    app.querySelectorAll('[data-metric]').forEach(function (b) {
+      b.addEventListener('click', function () { state.topMetric = b.getAttribute('data-metric'); render(); });
+    });
   }
 
   function renderSpeakers(r, yearId) {
