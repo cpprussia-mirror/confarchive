@@ -33,6 +33,6 @@ C++ Zero Cost Conf и Back to Back — текстовые надписи в фи
 
 Данные в структурированном виде: `community.json`.
 Очертания стран для карты: `countries.js` (Natural Earth 110m, проекция Меркатора).
-Оценки помечены в тексте; числа докладов посчитаны по архивам конференций.
+Оценки помечены в тексте; числа докладов — по программам, архивам и YouTube; где данных нет, стоит «?». Методика и источники — в `data/research/timeline_counts.md`.
 
 На GitHub Pages: https://cpprussia-mirror.github.io/confarchive/presentation/

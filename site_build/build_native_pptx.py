@@ -192,6 +192,7 @@ CITIES = {
     "inn": dict(name="Иннополис", x=417.8, y=211.8, lx=10, ly=18),
     "ekb": dict(name="Екатеринбург", x=519.4, y=195.5, lx=10, ly=4),
     "nsk": dict(name="Новосибирск", x=710.8, y=223.2, lx=10, ly=4),
+    "tomsk": dict(name="Томск", x=728.2, y=201.0, lx=10, ly=-4),
     "sar": dict(name="Саратов", x=394.5, y=273.5, lx=10, ly=4),
     "evn": dict(name="Ереван", x=381.5, y=413.9, lx=10, ly=4),
     "bgr": dict(name="Белград", x=175.3, y=359.9, lx=10, ly=4),
@@ -239,6 +240,38 @@ def event_place(e):
     return CITIES.get(c, {}).get("name", c)
 
 
+def add_count_label(slide, x, y, w, h, text, size=7.4, color=TEXT):
+    raw = str(text)
+    parts = raw.split("+")
+    if len(parts) > 10:
+        third = math.ceil(len(parts) / 3)
+        lines = ["+".join(parts[:third]), "+".join(parts[third:third * 2]), "+".join(parts[third * 2:])]
+        size = min(size, 5.8)
+    elif len(parts) > 4:
+        half = math.ceil(len(parts) / 2)
+        lines = ["+".join(parts[:half]), "+".join(parts[half:])]
+        size = min(size, 6.0)
+    else:
+        lines = [raw]
+    tb = slide.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
+    tf = tb.text_frame
+    tf.word_wrap = True
+    tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    for idx, line in enumerate(lines):
+        p = tf.paragraphs[0] if idx == 0 else tf.add_paragraph()
+        p.alignment = PP_ALIGN.CENTER
+        p.space_before = Pt(0)
+        p.space_after = Pt(0)
+        r = p.add_run()
+        r.text = line
+        r.font.name = FONT
+        r.font.size = Pt(size)
+        r.font.bold = False
+        r.font.color.rgb = color
+    return tb
+
+
 # ---------------- slide 1: title ----------------
 s = prs.slides.add_slide(BLANK)
 bg(s)
@@ -277,7 +310,7 @@ add_text(s, 1.00, 1.65, 11.2, 1.0,
          19, TEXT, True)
 card_data = [
     ("01 · 2013–2014", "Спрос появился снизу",
-     "Первый митап C++ User Group в Санкт-Петербурге (декабрь 2013) — 20 человек. Через два месяца в Москве — уже 80. Дальше — Нижний Новгород, Казань, Иннополис, Екатеринбург, Новосибирск; в Минске с 2015 года — своя конференция CoreHard.",
+     "Первый митап C++ User Group в Санкт-Петербурге (декабрь 2013) — 20 человек. Через два месяца в Москве — уже 80. Дальше — Нижний Новгород, Иннополис (Казань/Татарстан), Екатеринбург, Новосибирск, Саратов, Великий Новгород; в Минске с 2015 года — своя конференция CoreHard.",
      "em-cppusergroup-badge"),
     ("02 · 2015–2018", "Появилась конференция",
      "C++ Russia: Москва и Санкт-Петербург. 14 докладов в 2015 → 34 в 2018. Конференция выросла из сети митапов, а не наоборот.",
@@ -302,23 +335,32 @@ footnote(s, "Источники: Habr / JUG Ru Group, «C++ Russia: прошло
 s = prs.slides.add_slide(BLANK); bg(s)
 heading(s, "ХРОНОЛОГИЯ", "Конференции и митапы, 2013–2026", 28)
 GANTT = [
-    ("C++ User Group", "СПб · Москва · регионы", "em-cppusergroup-badge", list(range(2013, 2027)), {}, "est"),
+    ("C++ User Group", "СПб · Москва · регионы · online", "em-cppusergroup-badge", list(range(2013, 2025)),
+     {2013: "3", 2014: "5+4+3+4+5", 2015: "3+3", 2016: "2+1+2", 2017: "1+1+1+1+1+1+1+1+3+2+1", 2018: "2+1+2+1+1+2+1+1+1+1+1+1+1+1+1+1+2+1", 2019: "2+1+1+1+2+1+1+2+1+1+2+2+1+3+3+3+2", 2020: "1+2+3+1+2+3", 2021: "0", 2022: "1", 2023: "2", 2024: "2"}, "est"),
     ("CoreHard (Минск)", "Минск · Беларусь", "em-corehard-badge", [2015, 2016, 2017, 2018, 2019, 2020],
-     {2015: "4", 2016: "32", 2017: "39", 2018: "40", 2019: "48", 2020: "отмена"}, {"2020": "cancel"}),
-    ("C++ Siberia", "Новосибирск", "em-cppsiberia-badge", [2015, 2016, 2017, 2019, 2020, 2021], {}, {}),
+     {2015: "4", 2016: "9+8+12", 2017: "10+11+13", 2018: "19+21", 2019: "24+21", 2020: "отмена"}, {"2020": "cancel"}),
+    ("C++ Siberia", "Новосибирск · Томск · online", "em-cppsiberia-badge", [2015, 2016, 2017, 2018, 2019, 2020, 2021],
+     {2015: "13", 2016: "11", 2017: "8", 2018: "?", 2019: "12", 2020: "10", 2021: "10"}, {"2021": "online"}),
     ("C++ Russia", "Москва · СПб · online", "em-cpprussia-badge", list(range(2015, 2027)),
      {2015: "14", 2016: "25", 2017: "26", 2018: "34", 2019: "28+30", 2020: "36+28", 2021: "50",
       2022: "54", 2023: "64", 2024: "51", 2025: "47", 2026: "50"},
      {"2015": "offline", "2016": "offline", "2017": "offline", "2018": "offline", "2019": "offline",
       "2020": "online", "2021": "online", "2022": "hybrid", "2023": "hybrid", "2024": "hybrid",
       "2025": "hybrid", "2026": "hybrid"}),
-    ("HydraConf", "СПб · online", "em-hydra-badge", [2019, 2020, 2021, 2022], {}, {"2020": "online", "2021": "online", "2022": "hybrid"}),
-    ("Яндекс: C++ Party", "Минск · Москва · СПб · Новосибирск", "em-yandex-badge", [2014, 2015, 2016, 2017, 2018, 2019, 2020], {}, "est"),
-    ("Яндекс: Zero Cost → Back to Back", "online · Москва · Белград · Ереван · СПб", "em-yandex-badge", [2021, 2022, 2023, 2024, 2025, 2026], {}, {"2021": "online", "2022": "online", "2023": "hybrid", "2024": "hybrid", "2025": "hybrid", "2026": "hybrid"}),
-    ("YADRO C++ / System Level", "Москва · СПб · online", "em-yadro-badge", [2023, 2024, 2025, 2026], {}, "est"),
-    ("sysConf", "Москва", "em-sysconf-badge", [2025], {}, {}),
-    ("C++ Armenia", "Ереван", "em-cpparmenia-badge", list(range(2015, 2025)), {}, "est"),
-    ("C++ Serbia", "Белград", "em-cppserbia-badge", [2024, 2025, 2026], {}, "est"),
+    ("HydraConf", "СПб · online", "em-hydra-badge", [2019, 2020, 2021, 2022],
+     {2019: "19", 2020: "25", 2021: "26", 2022: "44"}, {"2020": "online", "2021": "online", "2022": "hybrid"}),
+    ("Яндекс: C++ Party", "Минск · Москва · СПб · Новосибирск", "em-yandex-badge", [2014, 2015, 2016, 2017, 2018, 2019, 2020],
+     {2014: "2+2+1+2+2+2+3", 2015: "2+2+2", 2016: "1+2+3+2", 2017: "3+2+3", 2018: "2+2+2", 2019: "2+2+2", 2020: "2"}, "est"),
+    ("Яндекс: Zero Cost → Back to Back", "online · Москва · Белград · Ереван · СПб", "em-yandex-badge", [2021, 2022, 2023, 2024, 2025, 2026],
+     {2021: "6+6", 2022: "7", 2023: "6+6", 2024: "7+6", 2025: "6+6+3", 2026: "7+6+6+5"},
+     {"2021": "online", "2022": "online", "2023": "hybrid", "2024": "hybrid", "2025": "hybrid", "2026": "hybrid"}),
+    ("YADRO C++ / System Level", "Москва · СПб · online", "em-yadro-badge", [2023, 2024, 2025, 2026],
+     {2023: "2", 2024: "2+2+5", 2025: "10+12", 2026: "2+3"}, "est"),
+    ("sysConf", "Москва", "em-sysconf-badge", [2025], {2025: "22"}, {}),
+    ("C++ Armenia", "Ереван", "em-cpparmenia-badge", [2020, 2021, 2022, 2023, 2024],
+     {2020: "1", 2021: "2", 2022: "1+2+3+2+2", 2023: "2+3", 2024: "2"}, "est"),
+    ("C++ Serbia", "Белград · Нови-Сад", "em-cppserbia-badge", [2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026],
+     {2016: "0", 2017: "0", 2018: "1", 2019: "1", 2022: "1+1+1+1+1+1+1+1+9", 2023: "1+1+1+1+1+1+1+1+1+1+1+7", 2024: "1+1+1+1+1+1+1+1+5", 2025: "1+1+1+1+1+1+1", 2026: "1+1+1+1+1+3+1"}, "est"),
 ]
 start_x = 0.78
 label_w = 2.40
@@ -331,7 +373,6 @@ row_gap = 0.02
 for i, year in enumerate(range(2013, 2027)):
     add_text(s, start_x + label_w + i * (cell_w + gap_x), head_y, cell_w, 0.22, str(year), 8, MUTED, align=PP_ALIGN.CENTER)
 jugru_since = {"C++ Russia": 2019, "HydraConf": 2019, "sysConf": 2025}
-corehard_seasons = {2015: 1, 2016: 3, 2017: 3, 2018: 2, 2019: 2, 2020: 1}
 for r, (name, city, logo, years, counts, formats) in enumerate(GANTT):
     y = row_y0 + r * (row_h + row_gap)
     add_badge(s, logo, start_x, y + 0.01, height=0.19)
@@ -356,11 +397,7 @@ for r, (name, city, logo, years, counts, formats) in enumerate(GANTT):
         line_width = 1.5 if (name in jugru_since and year >= jugru_since[name]) else 0.75
         cell = add_card(s, x, y + 0.04, cell_w, 0.30, fill=fill, line=line_col, radius=False, line_width=line_width)
         if count_val is not None:
-            add_text(s, x, y + 0.085, cell_w, 0.20, count_val, 7.4, TEXT, align=PP_ALIGN.CENTER)
-        if name == "CoreHard (Минск)":
-            nseasons = corehard_seasons.get(year)
-            if nseasons and nseasons > 1:
-                add_text(s, x + cell_w - 0.22, y + 0.175, 0.20, 0.10, "×" + str(nseasons), 5.5, TEXT, True, align=PP_ALIGN.RIGHT)
+            add_count_label(s, x, y + 0.04, cell_w, 0.30, count_val, 7.4, TEXT)
 # legend
 leg = [("конференция", GREEN_BG), ("митапы", MEET_BG), ("онлайн", BLUE_BG), ("гибрид", TEAL_BG),
        ("JUG Ru Group (рамка)", AMBER_BG)]
@@ -370,7 +407,7 @@ for i, (label, col) in enumerate(leg):
     add_card(s, lx, 6.15, 0.12, 0.12, fill=BG if is_jug else col, line=AMBER if is_jug else CELL_LINE, radius=False, line_width=1.5 if is_jug else 0.5)
     add_text(s, lx + 0.18, 6.11, 2.2, 0.20, label, 8, MUTED)
     lx += 2.32 if i < 4 else 0
-footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 2016–2017 — по 3 сезона, 2018–2019 — по 2. HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021. C++ Armenia — митапы с 2015, 10-й — октябрь 2024. C++ Serbia — активна в 2024–2026.", y=6.95, size=7.6)
+footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 152 доклада в 11 сезонах (177 записей в архиве). HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021 (2018 — нет данных). C++ Armenia — 10 митапов, 2020–2024. C++ Serbia — 2016–2026 (пауза 2020–2021). C++ User Group — 2013–2024 (2023–2024 — C++ Moscow).", y=6.95, size=7.6)
 
 # ---------------- slide 4: C++ Russia chart ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
@@ -420,13 +457,13 @@ heading(s, "СОСЕДНИЕ КОНФЕРЕНЦИИ", "Та же метрика:
 TABLE = [
     ("HydraConf", "JUG Ru Group", "2019–2022", "СПб · онлайн", "19 → 25 → 26 → 44", "400–500 (2020, оценка)", "em-hydra-badge"),
     ("sysConf", "JUG Ru Group", "2025", "Москва", "22", "—", "em-sysconf-badge"),
-    ("C++ Zero Cost Conf", "Яндекс", "2021–2025", "онлайн (2021–2022) · Москва, Белград, Ереван, СПб", "13 (2025)", "бесплатно", "em-zerocost-badge"),
-    ("Back to Back", "Яндекс", "2026", "Москва · Белград · Ереван", "3 трека", "бесплатно, гибрид", "em-b2b-badge"),
-    ("CoreHard", "Минск", "2015–2019", "Минск", "4 → 48 за сезон · 177 в архиве (163 проведено)", "~400 (2019)", "em-corehard-badge"),
-    ("C++ Siberia", "локальная", "2015–2021", "Новосибирск", "8–13 за сезон", "—", "em-cppsiberia-badge"),
-    ("C++ Armenia", "локальная", "2015–2024", "Ереван", "митапы; 10-й — 25.10.2024", "—", "em-cpparmenia-badge"),
-    ("C++ Serbia", "локальная", "2024–2026", "Белград", "митапы и воркшопы", "—", "em-cppserbia-badge"),
-    ("YADRO C++ / System Level", "YADRO", "2023–2026", "Москва · СПб · онлайн", "8 митапов; 2 System Level (C++ + Linux kernel)", "бесплатно", "em-yadro-badge"),
+    ("C++ Zero Cost Conf", "Яндекс", "2021–2025", "онлайн (2021–2022) · Москва, Белград, Ереван, СПб", "15 (2025)", "бесплатно", "em-zerocost-badge"),
+    ("Back to Back", "Яндекс", "2026", "Москва · Белград · Ереван", "24 доклада · 4 трека", "бесплатно, гибрид", "em-b2b-badge"),
+    ("CoreHard", "Минск", "2015–2019", "Минск", "4 → 24 за сезон · 152 доклада (177 записей в архиве)", "~400 (2019)", "em-corehard-badge"),
+    ("C++ Siberia", "локальная", "2015–2021", "Новосибирск · Томск · online", "8–13 за сезон · 2018 — нет данных", "—", "em-cppsiberia-badge"),
+    ("C++ Armenia", "локальная", "2020–2024", "Ереван", "10 митапов · 20 докладов", "—", "em-cpparmenia-badge"),
+    ("C++ Serbia", "локальная", "2016–2026 (без 2020–2021)", "Белград · Нови-Сад", "66+ докладов (2024 — 13, 2025 — 7, 2026 — 9+)", "—", "em-cppserbia-badge"),
+    ("YADRO C++ / System Level", "YADRO", "2023–2026", "Москва · СПб · онлайн", "38 докладов · 8 митапов · 2 System Level (C++ + Linux kernel)", "бесплатно", "em-yadro-badge"),
 ]
 tbl_shape = s.shapes.add_table(len(TABLE) + 1, 6, Inches(0.78), Inches(1.55), Inches(11.85), Inches(4.5))
 table = tbl_shape.table
@@ -461,17 +498,17 @@ for ri, row in enumerate(TABLE, start=1):
         r = p.add_run(); r.text = val; r.font.size = Pt(8.6); r.font.name = FONT; r.font.color.rgb = TEXT
     y = 1.55 + 0.42 + (ri - 1) * 0.45 + 0.11
     add_badge(s, badge, 0.78 + 0.06, y, height=0.24)
-footnote(s, "HydraConf: hydraconf.com/archive. sysConf: sysconf.pro (22 марта 2025, Москва). Zero Cost: 31.07.2021 онлайн; 30.07.2022 онлайн; 29.07.2023 Москва+Белград; 27.07.2024 Москва+Ереван; 02.08.2025 Москва+Белград+СПб. До этого — C++ Party Яндекса (2014–2020). C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр». C++ Armenia — 10-й митап, AUA, Ереван. CoreHard: corehard.io, 177 докладов. YADRO: meetups.yadro.com, 8 встреч.", y=6.55, size=7.2)
+footnote(s, "HydraConf: hydraconf.com/archive. sysConf: sysconf.pro (22 марта 2025, Москва). Zero Cost: 31.07.2021 — 12; 30.07.2022 — 7; 29.07.2023 — 12; 27.07.2024 — 13; 02.08.2025 — 15. B2B 2026 — 24 доклада, 4 трека. C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр»; 2018 — нет данных. C++ Armenia — 10 митапов, 2020–2024. CoreHard: corehard.io, 152 доклада (177 записей в архиве). C++ Serbia — с 2016; 2024–2026: 13/7/9+ докладов. YADRO: meetups.yadro.com, 8 встреч, 38 докладов.", y=6.55, size=7.2)
 
 # ---------------- slide 6: communities ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
 heading(s, "ЛЮДИ И КАНАЛЫ", "Локальные сообщества не исчезли", 28)
 comm = [
-    ("C++ User Group · Москва и СПб", "20 → 80 человек (2013–2014). Сеть: СПб, Москва, Н. Новгород, Казань, Иннополис, Екатеринбург, Новосибирск. Telegram: канал 354, чат 435.", "em-cppusergroup-badge"),
-    ("CoreHard · Минск", "2015–2019: 177 в архиве (163 у проведённых сезонов), до 48 за сезон, ~400 участников (2019). Spring 2020 отменена. Чат 386, канал 65.", "em-corehard-badge"),
-    ("C++ Siberia · Новосибирск", "2015–2021, 8–13 докладов за сезон. Чат — 108 участников. Независимая от Москвы площадка.", "em-cppsiberia-badge"),
-    ("C++ Armenia · Ереван", "10-й митап — 25 октября 2024, American University of Armenia (AUA).", "em-cpparmenia-badge"),
-    ("C++ Serbia · Белград", "События 2026: C++ Serbia Assembly (25 марта) и Picnic (14 августа). Локальная половина Back to Back 2026.", "em-cppserbia-badge"),
+    ("C++ User Group · Москва и СПб", "2013–2022: не менее 75 встреч и 113 докладов; 2023–2024 — C++ Moscow. Сеть: СПб, Москва, регионы. Telegram: канал 354, чат 435.", "em-cppusergroup-badge"),
+    ("CoreHard · Минск", "2015–2019: 152 доклада в 11 сезонах (177 записей в архиве), до 24 за сезон, ~400 участников (2019). Spring 2020 отменена. Чат 386, канал 65.", "em-corehard-badge"),
+    ("C++ Siberia · Новосибирск / Томск / online", "2015–2021, 8–13 докладов за сезон; 2017 — Томск, 2021 — онлайн; 2018 — нет данных. Чат — 108 участников. Независимая от Москвы площадка.", "em-cppsiberia-badge"),
+    ("C++ Armenia · Ереван", "10 митапов (#1–#10), декабрь 2020 — октябрь 2024; 20 докладов. 10-й — 25 октября 2024, American University of Armenia (AUA). После 2024 данных о встречах нет.", "em-cpparmenia-badge"),
+    ("C++ Serbia · Белград", "С 2016 года; 2020–2021 — пауза. 2024 — 13 докладов, 2025 — 7, 2026 — 9+; Assembly 25 марта, Picnic 14 августа. Локальная половина Back to Back 2026.", "em-cppserbia-badge"),
 ]
 for i, (head, body, logo) in enumerate(comm):
     y = 1.45 + i * 1.0
@@ -505,9 +542,9 @@ add_card(s, 7.78, 4.95, 4.80, 1.45)
 add_badge(s, "em-yadro-badge", 7.95, 5.13, height=0.32)
 add_text(s, 8.35, 5.05, 3.9, 0.25, "YADRO C++ / System Level", 10.8, TEXT, True)
 add_text(s, 7.96, 5.40, 4.35, 1.0,
-         "С 2023 года — серия больших митапов: 8 встреч в Москве, Санкт-Петербурге и онлайн. Два System Level (2025) — параллельные треки C++ и Linux kernel. 10.09.2026 — YADRO × C++ Russia. Канал «Истовый инженер» — 12,7 тыс. подписчиков.",
+         "С 2023 года — серия больших митапов: 8 встреч, 38 докладов в Москве, Санкт-Петербурге и онлайн. Два System Level (2025) — 24 мая СПб и 22 ноября Москва, параллельные треки C++ и Linux kernel. 10.09.2026 — YADRO × C++ Russia. Канал «Истовый инженер» — 12,7 тыс. подписчиков.",
          8.0, MUTED)
-footnote(s, "Числа подписчиков — публичные счётчики Telegram (t.me) на 14.12.2026. Первые митапы — из рассказа Сергея Платонова (Habr, 2019).", y=6.95, size=8.0)
+footnote(s, "Числа подписчиков — публичные счётчики Telegram (t.me) на 17.12.2026. Первые митапы — из рассказа Сергея Платонова (Habr, 2019).", y=6.95, size=8.0)
 
 # ---------------- slide 7: year hub ----------------
 hub = prs.slides.add_slide(BLANK); bg(hub); topbar(hub)
@@ -592,7 +629,7 @@ for year in range(2013, 2027):
     add_card(slide, 8.42, 1.15, 4.40, 4.42)
     add_text(slide, 8.62, 1.26, 2.0, 0.40, str(year), 24, TEXT, True)
     y0 = 1.72
-    row_h = 0.50
+    row_h = 0.45
     for i, e in enumerate(events):
         y = y0 + i * row_h
         if y + row_h > 5.45:
@@ -602,7 +639,7 @@ for year in range(2013, 2027):
         add_text(slide, 8.86, y - 0.01, 3.75, 0.20, e.get("t", ""), 8.8, TEXT, True)
         detail = event_place(e) + " · " + e.get("d", "")
         add_text(slide, 8.86, y + 0.18, 3.75, 0.32, detail, 7.4, MUTED)
-    footnote(slide, "Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой; C++ Party — серия митапов, на карте показаны отдельные встречи. Отменённые события не подсвечивают город.", y=6.95, size=8.0)
+    footnote(slide, "Проекция Меркатора; очертания стран — Natural Earth (110m). Города — по координатам; онлайн-события помечены отдельно. Однодневные события Яндекса в нескольких городах показаны одной строкой; C++ Party — серия митапов, на карте показаны отдельные встречи. Полная хронология — на таймлайне. Отменённые события не подсвечивают город.", y=6.95, size=8.0)
     # buttons will be added after all slides are created
     year_slides[year] = slide
 
@@ -640,17 +677,17 @@ footnote(s, "Оценка, не перепись. Источники: Минци
 s = prs.slides.add_slide(BLANK); bg(s)
 heading(s, "ИНСТИТУЦИИ", "Кто и когда владел конференцией", 28)
 INST = [
-    ("2013–2014", "C++ User Group: Сергей Платонов. Первый митап в СПб — 20 человек, в Москве — 80.", ["em-cppusergroup-badge"]),
+    ("2013–2014", "C++ User Group: Сергей Платонов. Первый митап в СПб — 3 доклада и 20 человек, в Москве — 5 докладов и 80.", ["em-cppusergroup-badge"]),
     ("2015", "C++ Russia в Москве (14 докладов) и C++ CoreHard в Минске (4 доклада). Две независимые конференции.", ["em-cpprussia-badge", "em-corehard-badge"]),
     ("2019", "Организацию берёт JUG Ru Group. C++ Russia 2019 Москва — 600+ участников; появляется отдельный сезон в Санкт-Петербурге.", ["em-jugru-badge", "em-cpprussia-badge"]),
     ("2020–2021", "Пандемия: оба сезона 2020 и 2021 — полностью онлайн (36 и 28 докладов в 2020, 50 — в 2021).", ["em-cpprussia-badge"]),
     ("2022–2026", "Гибрид: онлайн-дни + офлайн в СПб (2022) и Москве (2023–2026).", ["em-cpprussia-badge"]),
-    ("2019–2020", "CoreHard в Минске — до 48 докладов и ~400 участников за сезон; Spring 2020 отменена из-за пандемии.", ["em-corehard-badge"]),
+    ("2019–2020", "CoreHard в Минске — 11 сезонов, до 24 докладов и ~400 участников за сезон; Spring 2020 отменена из-за пандемии.", ["em-corehard-badge"]),
     ("2022", "HydraConf проводит последний сезон (44 доклада); C++ Siberia не проводилась после 2021.", ["em-hydra-badge", "em-cppsiberia-badge"]),
-    ("2014–2023", "Яндекс: серия C++ Party в Минске, Москве, Петербурге и Новосибирске (2014–2020); с 2021 — C++ Zero Cost Conf (онлайн), с 2023 — офлайн в Москве и Белграде. YADRO — серия C++ Meetup (21 ноября, Москва).", ["em-yandex-badge", "em-zerocost-badge", "em-yadro-badge"]),
-    ("2025", "YADRO проводит System Level Meetup с параллельными треками C++ и Linux kernel (25 мая СПб, 22 ноября Москва).", ["em-yadro-badge"]),
+    ("2014–2023", "Яндекс: серия C++ Party в Минске, Москве, Петербурге и Новосибирске (2014–2020, 24 встречи, 50 докладов); с 2021 — C++ Zero Cost Conf (онлайн), с 2023 — офлайн в Москве и Белграде. YADRO — серия C++ Meetup (с 2023, 8 встреч, 38 докладов).", ["em-yandex-badge", "em-zerocost-badge", "em-yadro-badge"]),
+    ("2025", "YADRO проводит System Level Meetup с параллельными треками C++ и Linux kernel (24 мая СПб, 22 ноября Москва).", ["em-yadro-badge"]),
     ("2025", "JUG Ru Group запускает sysConf (22 доклада, Москва).", ["em-sysconf-badge", "em-jugru-badge"]),
-    ("2026", "C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в Back to Back (Москва, Белград, Ереван); YADRO и C++ Russia проводят совместную встречу (10 сентября), YADRO C++ Meetup — 3 декабря.", ["em-cpprussia-badge", "em-b2b-badge", "em-yadro-badge"]),
+    ("2026", "C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в Back to Back (Москва, Белград, Ереван; 4 трека, 24 доклада); YADRO и C++ Russia проводят совместную встречу (10 сентября), YADRO C++ Meetup — 3 декабря.", ["em-cpprussia-badge", "em-b2b-badge", "em-yadro-badge"]),
 ]
 y = 1.55
 for year, body, badges in INST:
@@ -713,17 +750,17 @@ SRC_LEFT = [
     ("Архив C++ Russia 2015–2026.", "cppconf.ru/archive; данные зеркала: data.js, people.js, venues.js, photos.js.", None, None),
     ("HydraConf.", "Архив 2019–2022", "https://hydraconf.com/archive/", "hydraconf.com/archive"),
     ("sysConf 2025.", "22 марта, Москва", "https://sysconf.pro/", "sysconf.pro"),
-    ("Yandex C++ Party.", "2014–2020, Минск · Москва · СПб · Новосибирск", "https://events.yandex.ru/events/cpp-party/18-dec-2014", "events.yandex.ru"),
-    ("C++ Zero Cost Conf.", "2021–2022 онлайн; 2023 Москва и Белград; 2024 Москва и Ереван; 2025 Москва, Белград и СПб", "https://habr.com/ru/companies/yandex/articles/929520/", "Habr/Яндекс"),
-    ("Back to Back 2026.", "1 августа, Москва, Белград, Ереван", "https://habr.com/ru/companies/yandex/news/1053936/", "Habr/Яндекс"),
+    ("Yandex C++ Party.", "2014–2020, 24 встречи, 50 докладов", "https://events.yandex.ru/events/cpp-party/18-dec-2014", "events.yandex.ru"),
+    ("C++ Zero Cost Conf.", "2021 — 12; 2022 — 7; 2023 — 12; 2024 — 13; 2025 — 15 докладов", "https://habr.com/ru/companies/yandex/articles/929520/", "Habr/Яндекс"),
+    ("Back to Back 2026.", "1 августа, Москва, Белград, Ереван; 4 трека, 24 доклада", "https://habr.com/ru/companies/yandex/news/1053936/", "Habr/Яндекс"),
 ]
 SRC_RIGHT = [
-    ("CoreHard (Минск).", "Архив конференций и докладов; 400 участников (2019)", "https://corehard.io/conferences", "corehard.io/conferences"),
-    ("YADRO C++ / System Level.", "События; YADRO × C++ Russia 10.09.2026", "https://meetups.yadro.com/", "meetups.yadro.com"),
-    ("C++ Siberia.", "14–16 февраля 2019, «Новосибирск Экспоцентр»; 2020", "https://www.novosibexpo.ru/news/13.html?y=2019", "novosibexpo.ru"),
-    ("C++ Armenia.", "10-й митап, 25.10.2024, AUA", "https://www.linkedin.com/posts/ashvardanian_were-back-with-the-10th-anniversary-edition-activity-7251973384740245510-QrWR", "LinkedIn"),
-    ("C++ Serbia.", "События и сообщество", "https://cppserbia.org/en", "cppserbia.org"),
-    ("YADRO Events.", "Митапы, в т.ч. YADRO × C++ Russia 10.09.2026", "https://meetups.yadro.com/cpp-msk-0926/", "meetups.yadro.com"),
+    ("CoreHard (Минск).", "152 доклада (177 записей); 400 участников (2019)", "https://corehard.io/conferences", "corehard.io/conferences"),
+    ("YADRO C++ / System Level.", "8 встреч, 38 докладов; YADRO × C++ Russia 10.09.2026", "https://meetups.yadro.com/", "meetups.yadro.com"),
+    ("C++ Siberia.", "2015–2021; 2018 — нет данных; 2019 — 14–16 февраля", "https://www.novosibexpo.ru/news/13.html?y=2019", "novosibexpo.ru"),
+    ("C++ Armenia.", "10 митапов, 2020–2024; 10-й — 25.10.2024", "https://github.com/cpp-armenia/meetings", "GitHub"),
+    ("C++ Serbia.", "С 2016; 2024–2026: 13 / 7 / 9+ докладов", "https://cppserbia.org/en", "cppserbia.org"),
+    ("C++ User Group.", "2013–2024; Habr 212793, 480584; Meetup/Wayback", "https://habr.com/ru/articles/212793/", "Habr"),
     ("Telegram-каналы.", "cpprussia_channel, cppmoscow_channel, cppmoscow, CppSiberia, Yandex4Developers — публичные счётчики t.me.", None, None),
     ("Рынок.", "1 млн IT-специалистов в России (2024) — «Ведомости»/Минцифры; TIOBE Index, январь 2024.", None, None),
 ]
@@ -759,7 +796,7 @@ try:
     archive_link.text_frame.paragraphs[0].runs[0].font.underline = True
 except Exception:
     pass
-footnote(s, "Данные актуальны на 14.12.2026. Оценки помечены в тексте; числа докладов C++ Russia, HydraConf, sysConf и Zero Cost 2025 — подсчитаны по архивам.", y=6.95, size=8.0)
+footnote(s, "Данные актуальны на 17.12.2026. Числа докладов — по программам конференций, архивам и YouTube; где данных нет, стоит «?».", y=6.95, size=8.0)
 
 # ---------------- year navigation buttons and hub links ----------------
 after_geo_first = None

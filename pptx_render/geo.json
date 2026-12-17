@@ -31,7 +31,7 @@
     {
       "c": "nsk",
       "t": "C++ Siberia 2015",
-      "d": "13 видео",
+      "d": "13 докладов",
       "k": "conf"
     },
     {
@@ -57,13 +57,13 @@
     {
       "c": "nsk",
       "t": "C++ Siberia 2016",
-      "d": "11 видео",
+      "d": "11 докладов",
       "k": "conf"
     },
     {
       "c": "mins",
       "t": "C++ CoreHard 2016",
-      "d": "32 доклада (Summer + Autumn)",
+      "d": "3 сезона · 29 докладов",
       "k": "conf"
     },
     {
@@ -81,15 +81,15 @@
       "k": "conf"
     },
     {
-      "c": "nsk",
+      "c": "tomsk",
       "t": "C++ Siberia 2017",
-      "d": "8 видео",
+      "d": "24–26 августа · 8 видео",
       "k": "conf"
     },
     {
       "c": "mins",
       "t": "C++ CoreHard 2017",
-      "d": "3 сезона · 39 докладов",
+      "d": "3 сезона · 34 доклада",
       "k": "conf"
     },
     {
@@ -147,13 +147,13 @@
     {
       "c": "nsk",
       "t": "C++ Siberia 2019",
-      "d": "14–16 февраля · 12 видео",
+      "d": "14–16 февраля · 12 докладов",
       "k": "conf"
     },
     {
       "c": "mins",
       "t": "C++ CoreHard 2019",
-      "d": "2 сезона · 48 докладов · 400 участников",
+      "d": "2 сезона · 45 докладов · 400 участников",
       "k": "conf"
     },
     {
@@ -191,7 +191,7 @@
     {
       "c": "nsk",
       "t": "C++ Siberia 2020",
-      "d": "11 видео",
+      "d": "28–29 февраля · 10 докладов + мастер-класс",
       "k": "conf"
     },
     {
@@ -205,6 +205,12 @@
       "c": "nsk",
       "t": "Yandex C++ Party",
       "d": "26 февраля",
+      "k": "meetup"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #1",
+      "d": "5 декабря · онлайн",
       "k": "meetup"
     }
   ],
@@ -222,9 +228,9 @@
       "k": "online"
     },
     {
-      "c": "nsk",
+      "c": "online",
       "t": "C++ Siberia 2021",
-      "d": "12 видео",
+      "d": "25–27 февраля · онлайн · 12 сессий",
       "k": "conf"
     },
     {
@@ -232,6 +238,12 @@
       "t": "C++ Zero Cost Conf 2021",
       "d": "31 июля · два потока",
       "k": "online"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #2",
+      "d": "13 декабря · ISTC",
+      "k": "meetup"
     }
   ],
   "2022": [
@@ -252,6 +264,36 @@
       "t": "C++ Zero Cost Conf 2022",
       "d": "30 июля",
       "k": "online"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #3",
+      "d": "27 января · ISTC",
+      "k": "meetup"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #4",
+      "d": "3 марта · TUMO",
+      "k": "meetup"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #5",
+      "d": "29 июня · ISTC",
+      "k": "meetup"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #6",
+      "d": "21 октября · AUA",
+      "k": "meetup"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #7",
+      "d": "17 декабря · ISTC",
+      "k": "meetup"
     }
   ],
   "2023": [
@@ -274,6 +316,18 @@
       "c": "msk",
       "t": "YADRO C++ Meetup",
       "d": "21 ноября · ДК «Рассвет»",
+      "k": "meetup"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #8",
+      "d": "20 сентября · AUA",
+      "k": "meetup"
+    },
+    {
+      "c": "evn",
+      "t": "C++ Armenia Meetup #9",
+      "d": "1 ноября · AUA",
       "k": "meetup"
     }
   ],
@@ -302,13 +356,19 @@
     {
       "c": "spb",
       "t": "YADRO C++ Meetup",
-      "d": "20 марта · онлайн",
+      "d": "20 марта · Санкт-Петербург",
       "k": "meetup"
     },
     {
       "c": "msk",
       "t": "YADRO C++ Meetup",
-      "d": "14 ноября · онлайн",
+      "d": "14 ноября · Москва",
+      "k": "meetup"
+    },
+    {
+      "c": "online",
+      "t": "C++ meetup (Evrone × YADRO)",
+      "d": "28 ноября · 5 докладов",
       "k": "meetup"
     }
   ],
@@ -338,13 +398,13 @@
     {
       "c": "spb",
       "t": "YADRO System Level Meetup",
-      "d": "25 мая · C++ + Linux kernel · 2 трека",
+      "d": "24 мая · СПб · C++ + Linux kernel · 2 трека",
       "k": "meetup"
     },
     {
       "c": "msk",
       "t": "YADRO System Level Meetup",
-      "d": "22 ноября · C++ + Linux kernel",
+      "d": "22 ноября · Москва · C++ + Linux kernel",
       "k": "meetup"
     }
   ],
@@ -380,7 +440,13 @@
     {
       "c": "spb",
       "t": "YADRO C++ Meetup",
-      "d": "3 декабря · онлайн",
+      "d": "3 декабря · СПб",
+      "k": "meetup"
+    },
+    {
+      "c": "bgr",
+      "t": "C++ Serbia Picnic",
+      "d": "14 августа",
       "k": "meetup"
     }
   ]
