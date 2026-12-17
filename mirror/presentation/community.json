@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-17",
  "note": "Оценка сообщества: факты по архивам конференций и публичным счётчикам; оценённые величины помечены estimated.",
  "cpprussia": {
   "organizer": "JUG Ru Group с 2019 (до этого — Сергей Платонов / C++ User Group)",
@@ -177,39 +177,39 @@
      "dates": "31 июля",
      "city": "онлайн",
      "format": "online",
-     "talks": null
+     "talks": 12
     },
     {
      "year": 2022,
      "dates": "30 июля",
      "city": "онлайн",
      "format": "online",
-     "talks": null
+     "talks": 7
     },
     {
      "year": 2023,
      "dates": "29 июля",
      "city": "Москва и Белград",
      "format": "hybrid",
-     "talks": null
+     "talks": 12
     },
     {
      "year": 2024,
      "dates": "27 июля",
      "city": "Москва и Ереван",
      "format": "offline",
-     "talks": null
+     "talks": 13
     },
     {
      "year": 2025,
      "dates": "2 августа",
      "city": "Москва, Белград, Санкт-Петербург; онлайн из Москвы и Белграда",
      "format": "hybrid",
-     "talks": 13
+     "talks": 15
     }
    ],
    "free": true,
-   "note": "2021–2022 — онлайн; 2023 — Москва и Белград; 2024 — Москва и Ереван; 2025 — Москва, Белград и Санкт-Петербург. Выросла из C++ Party Яндекса (2014–2020)."
+   "note": "2021–2022 — онлайн; 2023 — Москва и Белград; 2024 — Москва и Ереван; 2025 — Москва, Белград и Санкт-Петербург. Доклады: 12, 7, 12, 13, 15. Выросла из C++ Party Яндекса (2014–2020)."
   },
   {
    "name": "Back to Back",
@@ -221,11 +221,12 @@
      "dates": "1 августа",
      "city": "Москва, Белград, Ереван",
      "format": "hybrid",
-     "tracks": 3
+     "tracks": 4,
+     "talks": 24
     }
    ],
    "free": true,
-   "note": "Выросла из C++ Zero Cost Conf; в Белграде половина программы сформирована локальным сообществом."
+   "note": "Выросла из C++ Zero Cost Conf. 2026: Москва, Белград, Ереван; 4 трека, 24 доклада; в Белграде половина программы сформирована локальным сообществом."
   },
   {
    "name": "C++ CoreHard",
@@ -234,13 +235,13 @@
    "city": "Минск",
    "talksByYear": {
     "2015": 4,
-    "2016": 32,
-    "2017": 39,
+    "2016": 29,
+    "2017": 34,
     "2018": 40,
-    "2019": 48,
-    "2020": 14
+    "2019": 45,
+    "2020": 0
    },
-   "totalTalks": 177,
+   "totalTalks": 152,
    "attendees": "~400 (Autumn 2019)",
    "telegram": {
     "chat": "@corehard_by",
@@ -248,8 +249,8 @@
     "channel": "@corehard_channel",
     "subscribers": 65
    },
-   "note": "177 записей в архиве: 163 у проведённых сезонов + 14 у отменённого Spring 2020; 2019 Autumn — 29–30 ноября, 21 доклад 30 ноября, ~400 участников. 2015 — 1 сезон; 2016–2017 — по 3; 2018–2019 — по 2; Spring 2020 отменён.",
-   "heldTalks": 163,
+   "note": "152 доклада в программах 11 проведённых сезонов: 2015 — 4; 2016 — 9+8+12=29; 2017 — 10+11+13=34; 2018 — 19+21=40; 2019 — 24+21=45. Spring 2020 отменён, 14 анонсированных докладов. В архиве 177 report-URL, из них 163 у проведённых сезонов (с дублями /ru/reports и /reports).",
+   "heldTalks": 152,
    "seasonsByYear": {
     "2015": 1,
     "2016": 3,
@@ -257,38 +258,88 @@
     "2018": 2,
     "2019": 2,
     "2020": 1
-   }
+   },
+   "archiveReportUrlsByYear": {
+    "2015": 4,
+    "2016": 32,
+    "2017": 39,
+    "2018": 40,
+    "2019": 48,
+    "2020": 14
+   },
+   "archivedReportUrls": 177,
+   "heldReportUrls": 163,
+   "cancelledAnnouncedTalks": 14
   },
   {
    "name": "C++ Siberia",
    "organizer": "локальное сообщество",
    "years": "2015–2021",
-   "city": "Новосибирск",
+   "city": "Новосибирск, Томск, online",
    "talksByYear": {
     "2015": 13,
     "2016": 11,
     "2017": 8,
+    "2018": null,
     "2019": 12,
-    "2020": 11,
-    "2021": 12
+    "2020": 10,
+    "2021": 10
    },
-   "note": "C++ Siberia 2019 — 14–16 февраля, «Новосибирск Экспоцентр»; C++ Siberia 2020 — февраль."
+   "note": "2015 — 13 докладов; 2016 — 11; 2017 — 8 видео (доклады не восстановлены); 2018 — данные не найдены; 2019 — 12; 2020 — 10 докладов + мастер-класс; 2021 — онлайн, 10 докладов + интервью и quiz."
   },
   {
    "name": "C++ Armenia",
    "organizer": "локальное сообщество",
-   "years": "≈2015–2024",
+   "years": "2020–2024",
    "city": "Ереван",
-   "note": "10-й митап — 25 октября 2024, American University of Armenia (AUA).",
-   "estimatedStart": true
+   "note": "10 митапов #1–#10, декабрь 2020 — октябрь 2024; 20 докладов. До 2020 и после 2024 встреч не найдено; «10th-anniversary edition» = 10-й митап, не 10 лет.",
+   "meetups": 10,
+   "totalTalks": 20,
+   "talksByYear": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 10,
+    "2023": 5,
+    "2024": 2
+   },
+   "meetupsByYear": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 5,
+    "2023": 2,
+    "2024": 1
+   }
   },
   {
    "name": "C++ Serbia",
    "organizer": "локальное сообщество",
-   "years": "≈2024–2026",
-   "city": "Белград",
-   "note": "События 2026: C++ Serbia Assembly (25 марта), C++ Serbia Picnic (14 августа); белградская часть Back to Back 2026.",
-   "estimatedStart": true
+   "years": "2016–2026 (без 2020–2021)",
+   "city": "Белград, Нови-Сад",
+   "note": "С 2016 года; 2020–2021 — пауза. 2024 — 13 докладов, 2025 — 7, 2026 — 9 известных (23 декабря — TBD). Back to Back 2026 — событие Яндекса с участием сообщества, не входит в счёт C++ Serbia.",
+   "meetups": 64,
+   "totalTalks": 66,
+   "talksByYear": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 1,
+    "2019": 1,
+    "2022": 17,
+    "2023": 18,
+    "2024": 13,
+    "2025": 7,
+    "2026": 9
+   },
+   "eventsByYear": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 1,
+    "2019": 1,
+    "2022": 9,
+    "2023": 16,
+    "2024": 12,
+    "2025": 9,
+    "2026": 14
+   }
   },
   {
    "name": "YADRO C++ / System Level",
@@ -300,56 +351,67 @@
      "date": "2023-11-21",
      "city": "Москва",
      "title": "YADRO × Moscow User Group C++ Meetup",
-     "format": "hybrid"
+     "format": "hybrid",
+     "talks": 2
     },
     {
      "date": "2024-03-20",
      "city": "Санкт-Петербург",
      "title": "YADRO C++ Meetup",
-     "format": "hybrid"
+     "format": "hybrid",
+     "talks": 2
     },
     {
      "date": "2024-11-14",
      "city": "Москва",
      "title": "YADRO C++ Meetup",
-     "format": "hybrid"
+     "format": "hybrid",
+     "talks": 2
     },
     {
      "date": "2024-11-28",
      "city": "online",
      "title": "C++ meetup (Evrone × YADRO)",
-     "format": "online"
+     "format": "online",
+     "talks": 5
     },
     {
-     "date": "2025-05-25",
+     "date": "2025-05-24",
      "city": "Санкт-Петербург",
      "title": "System Level Meetup (C++ + Linux kernel)",
      "format": "hybrid",
-     "tracks": 2
+     "tracks": 2,
+     "talks": 10
     },
     {
      "date": "2025-11-22",
      "city": "Москва",
      "title": "System Level Meetup (C++ + Linux kernel)",
      "format": "hybrid",
-     "tracks": 2
+     "tracks": 2,
+     "talks": 12
     },
     {
      "date": "2026-09-10",
      "city": "Москва",
      "title": "YADRO × C++ Russia",
-     "format": "hybrid"
+     "format": "hybrid",
+     "talks": 2
     },
     {
      "date": "2026-12-03",
      "city": "Санкт-Петербург",
      "title": "YADRO C++ Meetup",
-     "format": "hybrid"
+     "format": "hybrid",
+     "talks": 3
     }
    ],
    "telegram": "@ultimate_engineer",
    "telegramSubscribers": 12700,
-   "note": "Публичный канал YADRO — «Истовый инженер»; отдельный публичный канал YADRO C++ не найден, вероятно закрытый чат."
+   "note": "8 встреч, 38 технических докладов, 2 System Level (2025): 24 мая СПб (10 докладов), 22 ноября Москва (12). 2024 — 2+2+5 (включая Evrone × YADRO 28 ноября онлайн); 2023 — 2; 2026 — 2+3. Публичный канал YADRO — «Истовый инженер».",
+   "meetups": 8,
+   "totalTalks": 38,
+   "systemLevel": 2
   }
  ],
  "meetups": {
@@ -368,18 +430,53 @@
     "Санкт-Петербург",
     "Москва",
     "Нижний Новгород",
-    "Казань",
     "Иннополис",
     "Екатеринбург",
     "Новосибирск",
-    "Саратов"
+    "Саратов",
+    "Великий Новгород"
    ],
    "telegram": {
     "channel": "@cppmoscow_channel",
     "subscribers": 354,
     "chat": "@cppmoscow",
     "chatMembers": 435
-   }
+   },
+   "years": "2013–2024",
+   "meetups": 75,
+   "talks": 113,
+   "successorMeetups": 3,
+   "successorTalks": 4,
+   "successor": "C++ Moscow (2023–2024)",
+   "talksByYear": {
+    "2013": 3,
+    "2014": 21,
+    "2015": 6,
+    "2016": 5,
+    "2017": 14,
+    "2018": 22,
+    "2019": 29,
+    "2020": 12,
+    "2021": 0,
+    "2022": 1,
+    "2023": 2,
+    "2024": 2
+   },
+   "eventsByYear": {
+    "2013": 1,
+    "2014": 5,
+    "2015": 2,
+    "2016": 3,
+    "2017": 11,
+    "2018": 19,
+    "2019": 20,
+    "2020": 7,
+    "2021": 2,
+    "2022": 5,
+    "2023": 1,
+    "2024": 2
+   },
+   "note": "2013–2022: 75 встреч, 113 докладов (2013–2016 — неполные данные); 2023–2024 — C++ Moscow (3 встречи, 4 доклада). Отдельного митапа в Казани не найдено: событие 2016 года прошло в Иннополисе. 2025–2026 публичных встреч не найдено."
   },
   "channels": [
    {
@@ -454,7 +551,7 @@
     "Санкт-Петербург",
     "Новосибирск"
    ],
-   "note": "Серия митапов Яндекса; с 2021 года — C++ Zero Cost Conf. Встречались также C++ Club (2016), C++ meetup Яндекс.Маркета (2019) и встречи РГ21 С++ (2019, 2022).",
+   "note": "Серия C++ Party 2014–2020: 24 встречи, 50 докладов. Отдельно: РГ21 (17 докладов в 2017–2020, ещё 2 в 2022 и 2 в 2024), C++ meetup Яндекс.Маркета (8), C++ Party Pro (2), C++ User Group Meeting (6). C++ Club 2016 не подтверждён.",
    "examples": [
     {
      "date": "18.12.2014",
@@ -476,7 +573,44 @@
      "city": "Новосибирск / онлайн",
      "url": "https://events.yandex.ru/events/cpp-party/pro/3-nov-2020"
     }
-   ]
+   ],
+   "coreCppParty": {
+    "events": 24,
+    "talks": 50,
+    "talksByYear": {
+     "2014": 14,
+     "2015": 6,
+     "2016": 8,
+     "2017": 8,
+     "2018": 6,
+     "2019": 6,
+     "2020": 2
+    },
+    "note": "2017 — две страницы с неясным статусом не включены."
+   },
+   "relatedSeries": {
+    "rg21": {
+     "events": 8,
+     "talks": 17,
+     "post2020": {
+      "2022": 2,
+      "2024": 2
+     }
+    },
+    "yandexMarketCpp": {
+     "events": 2,
+     "talks": 8
+    },
+    "cppPartyPro": {
+     "events": 1,
+     "talks": 2
+    },
+    "cppUserGroupMeeting": {
+     "events": 1,
+     "talks": 6
+    },
+    "cppClub2016": "не подтверждён"
+   }
   }
  },
  "audience": {
@@ -490,28 +624,32 @@
   "assumption": "Оценка, не перепись: доля C++ — диапазон по TIOBE (10,29% в 2024) и опросам; активное ядро — по публичным счётчикам Telegram и данным конференций; Беларусь (Минск) добавлена как отдельный хаб (CoreHard)."
  },
  "sources": [
-  "https://habr.com/ru/companies/jugru/articles/480584/",
-  "https://pcnews.ru/blogs/c_russia_2019_nebolsoj_otcet_s_mesta_sobytij_i_anons_sleduusej_konferencii_v_sankt_peterburge-894850.html",
-  "https://hydraconf.com/archive/",
-  "https://sysconf.pro/",
-  "https://habr.com/ru/companies/yandex/articles/929520/",
-  "https://habr.com/ru/companies/yandex/news/1053936/",
-  "https://www.novosibexpo.ru/news/13.html?y=2019",
-  "https://isocpp.org/blog/2020/04/trip-report-cpp-siberia-2020",
-  "https://www.linkedin.com/posts/ashvardanian_were-back-with-the-10th-anniversary-edition-activity-7251973384740245510-QrWR",
-  "https://cppserbia.org/en",
-  "https://meetups.yadro.com/cpp-msk-0926/",
   "https://corehard.io/conferences",
   "https://corehard.io/sitemap.xml",
-  "https://t.me/corehard_by",
-  "https://habr.com/ru/companies/pvs-studio/articles/481792/",
-  "https://meetups.yadro.com/",
-  "https://habr.com/ru/companies/yadro/articles/1090332/",
-  "https://t.me/ultimate_engineer",
+  "https://cppmoscow.com/",
+  "https://cppserbia.org/en",
+  "https://cppzerocostconf.yandex.ru/cxxzerocostconf_cc-2022",
   "https://events.yandex.ru/events/cpp-party/18-dec-2014",
   "https://events.yandex.ru/events/cpp-party/25-feb-2016",
+  "https://github.com/cpp-armenia/meetings",
+  "https://github.com/cppserbia/cppserbia-org-website/tree/main/events",
+  "https://habr.com/ru/articles/212793/",
+  "https://habr.com/ru/companies/jugru/articles/480584/",
+  "https://habr.com/ru/companies/pvs-studio/articles/481792/",
+  "https://habr.com/ru/companies/yadro/articles/1090332/",
+  "https://habr.com/ru/companies/yandex/articles/929520/",
+  "https://habr.com/ru/companies/yandex/news/1053936/",
+  "https://hydraconf.com/archive/",
+  "https://isocpp.org/blog/2020/04/trip-report-cpp-siberia-2020",
+  "https://meetups.yadro.com/",
+  "https://meetups.yadro.com/cpp-msk-0926/",
+  "https://pcnews.ru/blogs/c_russia_2019_nebolsoj_otcet_s_mesta_sobytij_i_anons_sleduusej_konferencii_v_sankt_peterburge-894850.html",
+  "https://sysconf.pro/",
+  "https://t.me/corehard_by",
+  "https://t.me/cpprussia_channel/494",
+  "https://t.me/ultimate_engineer",
   "https://web.archive.org/web/20210705183728/https://events.yandex.ru/events/c-zero-cost-conf",
-  "https://cppzerocostconf.yandex.ru/cxxzerocostconf_cc-2022",
-  "https://t.me/cpprussia_channel/494"
+  "https://www.linkedin.com/posts/ashvardanian_were-back-with-the-10th-anniversary-edition-activity-7251973384740245510-QrWR",
+  "https://www.novosibexpo.ru/news/13.html?y=2019"
  ]
 }
