@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-20",
  "note": "Оценка сообщества: факты по архивам конференций и публичным счётчикам; оценённые величины помечены estimated.",
  "cpprussia": {
   "organizer": "JUG Ru Group с 2019 (до этого — Сергей Платонов / C++ User Group)",
@@ -611,6 +611,40 @@
     },
     "cppClub2016": "не подтверждён"
    }
+  },
+  "zurichCppMeetup": {
+   "city": "Цюрих, Швейцария",
+   "years": "2015–2019, 2022–2026",
+   "gap": "2020–2021",
+   "events": 39,
+   "talks": 50,
+   "eventsByYear": {
+    "2015": 1,
+    "2016": 11,
+    "2017": 7,
+    "2018": 4,
+    "2019": 2,
+    "2022": 1,
+    "2023": 4,
+    "2024": 5,
+    "2025": 3,
+    "2026": 1
+   },
+   "talksByYear": {
+    "2015": 1,
+    "2016": 9,
+    "2017": 9,
+    "2018": 4,
+    "2019": 2,
+    "2022": 3,
+    "2023": 9,
+    "2024": 7,
+    "2025": 5,
+    "2026": 1
+   },
+   "organizer": "Benny Gächter / Zürich C++ Meetup; Сергей Платонов — хост с 7 декабря 2023",
+   "note": "Клуб в Цюрихе; после паузы 2020–2021 перезапущен в июне 2022. Сергей Платонов (C++ User Group) — хост событий с декабря 2023. В 2016 году два квиза без докладов; в 2017 Lightning Talks — 3 доклада.",
+   "url": "https://www.meetup.com/zurich-c-meetup/events/"
   }
  },
  "audience": {
@@ -650,6 +684,7 @@
   "https://t.me/ultimate_engineer",
   "https://web.archive.org/web/20210705183728/https://events.yandex.ru/events/c-zero-cost-conf",
   "https://www.linkedin.com/posts/ashvardanian_were-back-with-the-10th-anniversary-edition-activity-7251973384740245510-QrWR",
+  "https://www.meetup.com/zurich-c-meetup/events/",
   "https://www.novosibexpo.ru/news/13.html?y=2019"
  ]
 }

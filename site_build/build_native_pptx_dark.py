@@ -405,6 +405,8 @@ GANTT = [
      {2020: "1", 2021: "2", 2022: "1+2+3+2+2", 2023: "2+3", 2024: "2"}, "est"),
     ("C++ Serbia", "Белград · Нови-Сад", "em-cppserbia-badge", [2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026],
      {2016: "0", 2017: "0", 2018: "1", 2019: "1", 2022: "1+1+1+1+1+1+1+1+9", 2023: "1+1+1+1+1+1+1+1+1+1+1+7", 2024: "1+1+1+1+1+1+1+1+5", 2025: "1+1+1+1+1+1+1", 2026: "1+1+1+1+1+3+1"}, "est"),
+    ("Zürich C++ Meetup", "Цюрих · Швейцария · offline", "em-cppusergroup-badge", [2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026],
+     {2015: "1", 2016: "1+0+1+1+1+1+1+1+1+1+0", 2017: "1+1+3+1+1+1+1", 2018: "1+1+1+1", 2019: "1+1", 2022: "3", 2023: "1+3+2+3", 2024: "1+2+1+2+1", 2025: "2+1+2", 2026: "1"}, "est"),
 ]
 start_x = 0.78
 label_w = 2.40
@@ -412,7 +414,7 @@ gap_x = 0.03
 cell_w = (11.85 - label_w - 14 * gap_x) / 14
 head_y = 1.55
 row_y0 = 1.80
-row_h = 0.36
+row_h = 0.34
 row_gap = 0.02
 for i, year in enumerate(range(2013, 2027)):
     add_text(s, start_x + label_w + i * (cell_w + gap_x), head_y, cell_w, 0.22, str(year), 8, MUTED, align=PP_ALIGN.CENTER)
@@ -451,7 +453,7 @@ for i, (label, col) in enumerate(leg):
     add_card(s, lx, 6.15, 0.12, 0.12, fill=BG if is_jug else col, line=AMBER if is_jug else CELL_LINE, radius=False, line_width=1.5 if is_jug else 0.5)
     add_text(s, lx + 0.18, 6.11, 2.2, 0.20, label, 8, MUTED)
     lx += 2.32 if i < 4 else 0
-footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 152 доклада в 11 сезонах (177 записей в архиве). HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021 (2018 — нет данных). C++ Armenia — 10 митапов, 2020–2024. C++ Serbia — 2016–2026 (пауза 2020–2021). C++ User Group — 2013–2024 (2023–2024 — C++ Moscow).", y=6.95, size=7.6)
+footnote(s, "C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 152 доклада в 11 сезонах (177 записей в архиве). HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021 (2018 — нет данных). C++ Armenia — 10 митапов, 2020–2024. C++ Serbia — 2016–2026 (пауза 2020–2021). C++ User Group — 2013–2024 (2023–2024 — C++ Moscow). Zürich C++ Meetup — 39 встреч, 50 докладов (2015–2019, 2022–2026; пауза 2020–2021); Сергей Платонов — хост с декабря 2023.", y=6.95, size=7.6)
 
 # ---------------- slide 4: C++ Russia chart ----------------
 s = prs.slides.add_slide(BLANK); bg(s)
@@ -733,6 +735,7 @@ INST = [
     ("2025", "YADRO проводит System Level Meetup с параллельными треками C++ и Linux kernel (24 мая СПб, 22 ноября Москва).", ["em-yadro-badge"]),
     ("2025", "JUG Ru Group запускает sysConf (22 доклада, Москва).", ["em-sysconf-badge", "em-jugru-badge"]),
     ("2026", "C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в Back to Back (Москва, Белград, Ереван; 4 трека, 24 доклада); YADRO и C++ Russia проводят совместную встречу (10 сентября), YADRO C++ Meetup — 3 декабря.", ["em-cpprussia-badge", "em-b2b-badge", "em-yadro-badge"]),
+    ("2015–2026", "Zürich C++ Meetup: 39 встреч, 50 докладов; пауза 2020–2021, перезапуск в 2022; Сергей Платонов — хост с декабря 2023.", ["em-cppusergroup-badge"]),
 ]
 y = 1.55
 for year, body, badges in INST:
@@ -806,6 +809,7 @@ SRC_RIGHT = [
     ("C++ Armenia.", "10 митапов, 2020–2024; 10-й — 25.10.2024", "https://github.com/cpp-armenia/meetings", "GitHub"),
     ("C++ Serbia.", "С 2016; 2024–2026: 13 / 7 / 9+ докладов", "https://cppserbia.org/en", "cppserbia.org"),
     ("C++ User Group.", "2013–2024; Habr 212793, 480584; Meetup/Wayback", "https://habr.com/ru/articles/212793/", "Habr"),
+    ("Zürich C++ Meetup.", "2015–2019, 2022–2026; 39 встреч, 50 докладов; Сергей Платонов — хост с декабря 2023", "https://www.meetup.com/zurich-c-meetup/events/", "Meetup"),
     ("Telegram-каналы.", "cpprussia_channel, cppmoscow_channel, cppmoscow, CppSiberia, Yandex4Developers — публичные счётчики t.me.", None, None),
     ("Рынок.", "1 млн IT-специалистов в России (2024) — «Ведомости»/Минцифры; TIOBE Index, январь 2024.", None, None),
 ]
@@ -841,7 +845,7 @@ try:
     archive_link.text_frame.paragraphs[0].runs[0].font.underline = True
 except Exception:
     pass
-footnote(s, "Данные актуальны на 17.12.2026. Числа докладов — по программам конференций, архивам и YouTube; где данных нет, стоит «?».", y=6.95, size=8.0)
+footnote(s, "Данные актуальны на 20.12.2026. Числа докладов — по программам конференций, архивам и YouTube; где данных нет, стоит «?».", y=6.95, size=8.0)
 
 # ---------------- year navigation buttons and hub links ----------------
 after_geo_first = None

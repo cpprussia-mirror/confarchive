@@ -377,6 +377,22 @@
     .frow { grid-template-columns: 1fr; }
     .subrow { grid-template-columns: 130px 1fr 60px; }
   }
+
+  /* 12-row dense chronology (Zürich added) */
+  .gantt.dense { grid-template-columns: 250px repeat(14, minmax(0,1fr)); }
+  .gantt.dense .gcell { height: 35px; }
+  .gantt.dense .rowlabel { padding: 3px 0; }
+  .gantt.dense .rowlabel b { font-size: 12px; }
+  .gantt.dense .rowlabel b .em-badge { width: 18px; height: 18px; }
+  .gantt.dense .rowlabel span { font-size: 10px; padding-left: 24px; }
+  @media (min-width: 1600px) {
+    .gantt.dense { grid-template-columns: 270px repeat(14, minmax(0,1fr)); }
+    .gantt.dense .gcell { height: 45px; }
+    .gantt.dense .rowlabel { padding: 4px 0; }
+    .gantt.dense .rowlabel b { font-size: 13px; gap: 7px; }
+    .gantt.dense .rowlabel b .em-badge { width: 20px; height: 20px; }
+    .gantt.dense .rowlabel span { font-size: 11px; padding-left: 27px; }
+  }
 </style>
 </head>
 <body>
@@ -467,7 +483,7 @@
       <span><i style="background:transparent;border:2px solid var(--amber)"></i>JUG Ru Group (рамка)</span>
       <span><i style="background:var(--panel);opacity:.6"></i>оценка по неполным данным</span>
     </div>
-    <div class="footnote">C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 152 доклада в 11 сезонах (177 записей в архиве). HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021 (2018 — нет данных). C++ Armenia — 10 митапов, 2020–2024. C++ Serbia — 2016–2026 (пауза 2020–2021). C++ User Group — 2013–2024 (2023–2024 — C++ Moscow).</div>
+    <div class="footnote">C++ Russia — 14 сезонов (2015–2026). CoreHard — 2015–2019, Spring 2020 отменена; 152 доклада в 11 сезонах (177 записей в архиве). HydraConf — 2019–2022. sysConf — 2025. Яндекс: C++ Party — 2014–2020; C++ Zero Cost Conf — 2021–2025; Back to Back — 2026. YADRO C++ / System Level — 2023–2026. C++ Siberia — 2015–2021 (2018 — нет данных). C++ Armenia — 10 митапов, 2020–2024. C++ Serbia — 2016–2026 (пауза 2020–2021). C++ User Group — 2013–2024 (2023–2024 — C++ Moscow). Zürich C++ Meetup — 39 встреч, 50 докладов (2015–2019, 2022–2026; пауза 2020–2021); Сергей Платонов — хост с декабря 2023.</div>
   </section>
 
   <!-- 4 -->
@@ -610,6 +626,7 @@
       <li><b>2025.</b><span class="bullet-logos"><svg class="em em-badge"><use href="#em-yadro-badge"></use></svg></span> YADRO проводит <b>System Level Meetup</b> с параллельными треками C++ и Linux kernel (24 мая СПб, 22 ноября Москва).</li>
       <li><b>2025.</b><span class="bullet-logos"><svg class="em em-badge"><use href="#em-sysconf-badge"></use></svg><svg class="em em-badge"><use href="#em-jugru-badge"></use></svg></span> JUG Ru Group запускает <b>sysConf</b> (22 доклада, Москва).</li>
       <li><b>2026.</b><span class="bullet-logos"><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg><svg class="em em-badge"><use href="#em-b2b-badge"></use></svg><svg class="em em-badge"><use href="#em-yadro-badge"></use></svg></span> C++ Russia — последний сезон (50 докладов); Яндекс превращает Zero Cost в <b>Back to Back</b> (Москва, Белград, Ереван; 4 трека, 24 доклада); YADRO и C++ Russia проводят совместную встречу (10 сентября), YADRO C++ Meetup — 3 декабря.</li>
+      <li><b>2015–2026.</b><span class="bullet-logos"><svg class="em em-badge"><use href="#em-cppusergroup-badge"></use></svg></span> Zürich C++ Meetup: 39 встреч, 50 докладов; пауза 2020–2021, перезапуск в 2022; Сергей Платонов — хост с декабря 2023.</li>
     </ul>
     <div class="footnote">JUG Ru Group: «C++ Russia: прошлое, настоящее и будущее» (Habr, 17.12.2019). C++ Russia 2019 Москва — 600+ (pcnews). Hydra 2022 — последний сезон (hydraconf.com).</div>
   </section>
@@ -637,6 +654,7 @@
       <p><svg class="em em-badge"><use href="#em-cpprussia-badge"></use></svg> <b>C++ Russia 2019: 600+ участников.</b> Отчёт с конференции — <a href="https://pcnews.ru/blogs/c_russia_2019_nebolsoj_otcet_s_mesta_sobytij_i_anons_sleduusej_konferencii_v_sankt_peterburge-894850.html">pcnews.ru</a></p>
       <p><b>Архив C++ Russia 2015–2026.</b> cppconf.ru/archive; данные зеркала: data.js, people.js, venues.js, photos.js.</p>
       <p><svg class="em em-badge"><use href="#em-cppusergroup-badge"></use></svg> <b>C++ User Group.</b> 2013–2024: Habr <a href="https://habr.com/ru/articles/212793/">212793</a>, <a href="https://habr.com/ru/companies/jugru/articles/480584/">480584</a>; Meetup/Wayback; C++ Moscow — <a href="https://cppmoscow.com/">cppmoscow.com</a></p>
+      <p><svg class="em em-badge"><use href="#em-cppusergroup-badge"></use></svg> <b>Zürich C++ Meetup.</b> 2015–2019, 2022–2026: 39 встреч, 50 докладов; Сергей Платонов — хост с декабря 2023 — <a href="https://www.meetup.com/zurich-c-meetup/events/">meetup.com/zurich-c-meetup/events</a></p>
       <p><svg class="em em-badge"><use href="#em-hydra-badge"></use></svg> <b>HydraConf.</b> Архив 2019–2022 — <a href="https://hydraconf.com/archive/">hydraconf.com/archive</a></p>
       <p><svg class="em em-badge"><use href="#em-sysconf-badge"></use></svg> <b>sysConf 2025.</b> 22 марта, Москва — <a href="https://sysconf.pro/">sysconf.pro</a></p>
       <p><svg class="em em-badge"><use href="#em-yandex-badge"></use></svg> <b>Yandex C++ Party.</b> 2014–2020, 24 встречи, 50 докладов; Минск · Москва · СПб · Новосибирск — <a href="https://events.yandex.ru/events/cpp-party/18-dec-2014">events.yandex.ru</a></p>
@@ -659,7 +677,7 @@
         <div class="archive-text">14 сезонов, 537 докладов, 396 спикеров, расписание, карта площадок и это исследование — на одном сайте:<br><a href="https://cpprussia-mirror.github.io/confarchive/">https://cpprussia-mirror.github.io/confarchive/</a></div>
       </div>
     </div>
-    <div class="footnote">Данные актуальны на 17.12.2026. Числа докладов — по программам конференций, архивам и YouTube; где данных нет, стоит «?».</div>
+    <div class="footnote">Данные актуальны на 20.12.2026. Числа докладов — по программам конференций, архивам и YouTube; где данных нет, стоит «?».</div>
   </section>
 
 </div>
@@ -720,7 +738,8 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
     { name: 'YADRO C++ / System Level', logo: 'em-yadro-badge', city: 'Москва · СПб · online', years: [2023, 2024, 2025, 2026], kind: 'conf', counts: { 2023: '2', 2024: '2+2+5', 2025: '10+12', 2026: '2+3' } },
     { name: 'sysConf', logo: 'em-sysconf-badge', city: 'Москва', years: [2025], kind: 'conf', jugru: 2025, counts: { 2025: '22' } },
     { name: 'C++ Armenia', logo: 'em-cpparmenia-badge', city: 'Ереван', years: [2020, 2021, 2022, 2023, 2024], kind: 'meetup', counts: { 2020: '1', 2021: '2', 2022: '1+2+3+2+2', 2023: '2+3', 2024: '2' }, notes: { 2022: '5 митапов', 2023: '2 митапа', 2024: '10-й митап' } },
-    { name: 'C++ Serbia', logo: 'em-cppserbia-badge', city: 'Белград · Нови-Сад', years: [2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026], kind: 'meetup', counts: { 2016: '0', 2017: '0', 2018: '1', 2019: '1', 2022: '1+1+1+1+1+1+1+1+9', 2023: '1+1+1+1+1+1+1+1+1+1+1+7', 2024: '1+1+1+1+1+1+1+1+5', 2025: '1+1+1+1+1+1+1', 2026: '1+1+1+1+1+3+1' }, notes: { 2016: 'без формальных докладов', 2017: 'без формальных докладов', 2022: '9 встреч', 2023: '16 встреч', 2024: '12 встреч', 2025: '9 встреч', 2026: '9 известных докладов; 23 декабря — TBD' } }
+    { name: 'C++ Serbia', logo: 'em-cppserbia-badge', city: 'Белград · Нови-Сад', years: [2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026], kind: 'meetup', counts: { 2016: '0', 2017: '0', 2018: '1', 2019: '1', 2022: '1+1+1+1+1+1+1+1+9', 2023: '1+1+1+1+1+1+1+1+1+1+1+7', 2024: '1+1+1+1+1+1+1+1+5', 2025: '1+1+1+1+1+1+1', 2026: '1+1+1+1+1+3+1' }, notes: { 2016: 'без формальных докладов', 2017: 'без формальных докладов', 2022: '9 встреч', 2023: '16 встреч', 2024: '12 встреч', 2025: '9 встреч', 2026: '9 известных докладов; 23 декабря — TBD' } },
+    { name: 'Zürich C++ Meetup', logo: 'em-cppusergroup-badge', city: 'Цюрих · Швейцария · offline', years: [2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026], kind: 'meetup', counts: { 2015: '1', 2016: '1+0+1+1+1+1+1+1+1+1+0', 2017: '1+1+3+1+1+1+1', 2018: '1+1+1+1', 2019: '1+1', 2022: '3', 2023: '1+3+2+3', 2024: '1+2+1+2+1', 2025: '2+1+2', 2026: '1' }, notes: { 2015: 'основан в 2015', 2016: '11 встреч, 9 докладов и 2 квиза', 2022: 'перезапуск после паузы 2020–2021', 2023: 'Сергей Платонов — хост с декабря' } },
   ];
 
   const SUBS = [
@@ -1251,6 +1270,7 @@ window.LOGO_SPRITE = "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"position
   /* ---------------- Gantt ---------------- */
   (function gantt() {
     const el = document.getElementById('gantt');
+    if (GANTT.length > 11) el.classList.add('dense');
     const years = Array.from({ length: 14 }, (_, i) => 2013 + i);
     const head = document.createElement('div');
     head.className = 'gh';
