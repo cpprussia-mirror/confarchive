@@ -1269,9 +1269,15 @@
       return String(b.year).localeCompare(String(a.year)) || a.title.localeCompare(b.title, 'ru');
     });
 
+    var person = found.personId ? PERSON_BY_ID[found.personId] : null;
+    var company = person ? (pick(person.company, lang) || pick(person.company, lang === 'ru' ? 'en' : 'ru')) : '';
     var html = '<div class="crumbs"><a href="#/' + lang + '">' + esc(t('home')) + '</a><span>›</span><span>' + esc(found.name) + '</span></div>';
     html += '<article class="personpage">';
-    html += '<div class="person-head"><div class="person-head__info"><h1>' + esc(found.name) + '</h1>';
+    html += '<div class="person-head">';
+    if (person) html += avatarHTML(person, 'avatar--lg');
+    else if (found.photo) html += '<span class="avatar avatar--lg"><img src="' + esc(found.photo) + '" alt="" loading="lazy" onerror="this.remove()"></span>';
+    html += '<div class="person-head__info"><h1>' + esc(found.name) + '</h1>';
+    if (company) html += '<div class="person-head__company">' + esc(company) + '</div>';
     var aliases = (found.aliases || []).filter(function (a) { return a !== found.name; });
     if (aliases.length) html += '<div class="person-head__company">' + esc(t('speakerAliases')) + ' ' + esc(aliases.join(' · ')) + '</div>';
     html += '</div></div>';
