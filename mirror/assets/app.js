@@ -73,6 +73,10 @@
       allSpeakers: 'Все спикеры',
       topTitle: 'Топ видео',
       topLead: 'Самые популярные видео канала за всю историю: просмотры, лайки и комментарии.',
+      galaxyTitle: 'Галактика C++Russia',
+      galaxyLead: 'Связи между конференциями и митапами через общих спикеров. В центре — C++ Russia. Нажмите на планету, пучок дуг или найдите спикера.',
+      galaxyLabel: 'Галактика C++Russia',
+      showAllConferences: 'Показать все конференции',
       topAllVideos: 'Все видео',
       topArchive: 'Только C++ Russia',
       topViews: 'Просмотры',
@@ -208,6 +212,10 @@
       allSpeakers: 'All speakers',
       topTitle: 'Top videos',
       topLead: 'The most popular videos on the channel: views, likes and comments.',
+      galaxyTitle: 'C++ Russia Galaxy',
+      galaxyLead: 'Connections between conferences and meetups through shared speakers. C++ Russia is at the centre. Click a planet, an arc bundle, or find a speaker.',
+      galaxyLabel: 'C++ Russia Galaxy',
+      showAllConferences: 'Show all conferences',
       topAllVideos: 'All videos',
       topArchive: 'C++ Russia only',
       topViews: 'Views',
@@ -406,12 +414,20 @@
     return url;
   }
 
+  function syncGalaxyFrame() {
+    var f = document.getElementById('galaxyFrame');
+    if (!f || !f.contentWindow) return;
+    f.contentWindow.postMessage({ type: 'cppgraph:theme', theme: state.theme }, '*');
+    f.contentWindow.postMessage({ type: 'cppgraph:lang', lang: state.lang }, '*');
+  }
+
   /* ---------------- theme / lang ---------------- */
   function applyTheme(theme) {
     state.theme = theme;
     document.documentElement.setAttribute('data-theme', theme);
     try { localStorage.setItem('cpprussia.theme', theme); } catch (e) {}
     if (window.__setTiles) window.__setTiles();
+    syncGalaxyFrame();
   }
   function initTheme() {
     var saved = null;
@@ -428,7 +444,14 @@
     document.getElementById('brand').setAttribute('href', '#/' + lang);
     var mb = document.getElementById('mapBtn');
     if (mb) mb.setAttribute('href', '#/' + lang + '/map');
+    var gb = document.getElementById('galaxyBtn');
+    if (gb) {
+      gb.setAttribute('href', '#/' + lang + '/galaxy');
+      gb.setAttribute('aria-label', I18N[lang].galaxyLabel);
+      gb.setAttribute('title', I18N[lang].galaxyLabel);
+    }
     translateStatic();
+    syncGalaxyFrame();
     try { localStorage.setItem('cpprussia.lang', lang); } catch (e) {}
   }
   function translateStatic() {
@@ -452,7 +475,7 @@
       lang = saved === 'en' ? 'en' : 'ru';
       parts.unshift(lang);
     }
-    var route = { lang: lang, year: null, talkId: null, q: null, t: 0, path: parts, view: 'home', personId: null };
+    var route = { lang: lang, year: null, talkId: null, q: null, t: 0, path: parts, view: 'home', personId: null, speaker: null };
     if (parts[1] === 'search') {
       route.view = 'search';
       route.q = decodeURIComponent(parts[2] || '');
@@ -462,6 +485,8 @@
       route.view = 'map';
     } else if (parts[1] === 'top') {
       route.view = 'top';
+    } else if (parts[1] === 'galaxy') {
+      route.view = 'galaxy';
     } else if (parts[1] === 'person') {
       route.view = 'person';
       route.personId = decodeURIComponent(parts[2] || '');
@@ -476,6 +501,10 @@
     if (th) route.theme = th[1];
     var vw = /(?:^|&)view=(list|grid)/.exec(query);
     if (vw) route.sview = vw[1];
+    var sp = /(?:^|&)speaker=([^&]*)/.exec(query);
+    if (sp) {
+      try { route.speaker = decodeURIComponent(sp[1].replace(/\+/g, ' ')); } catch (e) { route.speaker = sp[1]; }
+    }
     return route;
   }
 
@@ -485,6 +514,7 @@
     else if (route.view === 'speakers') parts.push('speakers');
     else if (route.view === 'map') parts.push('map');
     else if (route.view === 'top') parts.push('top');
+    else if (route.view === 'galaxy') parts.push('galaxy');
     else if (route.view === 'person') parts.push('person', encodeURIComponent(route.personId || ''));
     else if (route.year) {
       parts.push(encodeURIComponent(route.year));
@@ -495,6 +525,7 @@
     var qs = [];
     if (route.t) qs.push('t=' + route.t);
     if (route.sview) qs.push('view=' + route.sview);
+    if (route.speaker) qs.push('speaker=' + encodeURIComponent(route.speaker));
     if (qs.length) hash += '?' + qs.join('&');
     if (replace) history.replaceState(null, '', hash);
     else location.hash = hash;
@@ -512,9 +543,11 @@
     if (r.theme) applyTheme(r.theme);
     applyLang(r.lang);
     renderYearNav(r);
+    app.classList.toggle('main--wide', r.view === 'galaxy');
     if (r.view === 'search') renderSearch(r);
     else if (r.view === 'map') renderMap(r);
     else if (r.view === 'top') renderTop(r);
+    else if (r.view === 'galaxy') renderGalaxy(r);
     else if (r.view === 'speakers') renderSpeakers(r);
     else if (r.view === 'yearSpeakers') renderSpeakers(r, r.year);
     else if (r.view === 'person') renderPerson(r);
@@ -538,6 +571,7 @@
     if (r.q) return (r.lang === 'ru' ? 'Поиск' : 'Search') + ': ' + r.q + ' — ' + base;
     if (r.view === 'map') return (r.lang === 'ru' ? 'Карта конференций' : 'Conference map') + ' — ' + base;
     if (r.view === 'top') return (r.lang === 'ru' ? 'Топ видео' : 'Top videos') + ' — ' + base;
+    if (r.view === 'galaxy') return (r.lang === 'ru' ? 'Галактика C++Russia' : 'C++ Russia Galaxy') + ' — ' + base;
     if (r.view === 'speakers') return (r.lang === 'ru' ? 'Спикеры' : 'Speakers') + ' — ' + base;
     if (r.view === 'yearSpeakers') return (r.lang === 'ru' ? 'Спикеры' : 'Speakers') + ' ' + r.year + ' — ' + base;
     if (r.view === 'person') {
@@ -601,7 +635,8 @@
     html += '<div class="home-search"><input id="homeSearch" type="search" placeholder="' + esc(t('searchPlaceholder')) + '" aria-label="' + esc(t('search')) + '"></div>';
     html += '<div class="links-row" style="margin:12px 0 4px"><a class="btn btn--primary" href="#/' + r.lang + '/speakers">' + esc(t('allSpeakers')) + ' · ' + PEOPLE.length + '</a>';
     html += '<a class="btn" href="#/' + r.lang + '/map">' + esc(t('mapTitle')) + '</a>';
-    html += '<a class="btn" href="#/' + r.lang + '/top">' + esc(t('topTitle')) + '</a></div>';
+    html += '<a class="btn" href="#/' + r.lang + '/top">' + esc(t('topTitle')) + '</a>';
+    html += '<a class="btn" href="#/' + r.lang + '/galaxy">' + esc(t('galaxyTitle')) + '</a></div>';
 
     html += '<div class="section-title"><h2>' + esc(t('yearsTitle')) + '</h2><span>' + esc(t('yearsSub')) + '</span></div>';
     html += '<div class="yeargrid">';
@@ -1171,6 +1206,19 @@
     });
   }
 
+  function renderGalaxy(r) {
+    var lang = r.lang;
+    var src = 'galaxy/index.html?embed=1&lang=' + lang + '&theme=' + encodeURIComponent(state.theme);
+    if (r.speaker) src += '&speaker=' + encodeURIComponent(r.speaker);
+    var html = '<div class="crumbs"><a href="#/' + lang + '">' + esc(t('home')) + '</a><span>›</span><span>' + esc(t('galaxyTitle')) + '</span></div>';
+    html += '<div class="pagehead"><div><h1>' + esc(t('galaxyTitle')) + '</h1><div class="sub">' + esc(t('galaxyLead')) + '</div></div></div>';
+    html += '<div class="galaxy-shell"><iframe id="galaxyFrame" class="galaxy-frame" title="' + esc(t('galaxyTitle')) + '" src="' + esc(src) + '"></iframe></div>';
+    app.innerHTML = html;
+    var f = document.getElementById('galaxyFrame');
+    if (f) f.addEventListener('load', syncGalaxyFrame);
+    setTimeout(syncGalaxyFrame, 80);
+  }
+
   function renderSpeakers(r, yearId) {
     var lang = r.lang;
     var base = yearId ? PEOPLE.filter(function (p) { return p.years.indexOf(yearId) >= 0; }) : PEOPLE.slice();
@@ -1279,6 +1327,7 @@
     }
     html += '<div class="links-row" style="margin-top:26px">';
     html += '<a class="btn" href="#/' + lang + '/speakers">← ' + esc(t('backToSpeakers')) + '</a>';
+    html += '<a class="btn" href="#/' + lang + '/galaxy?speaker=' + encodeURIComponent(name) + '">' + esc(t('showAllConferences')) + '</a>';
     if (p.url) html += '<a class="btn" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(t('originalProfile')) + '</a>';
     html += '</div>';
     html += '</article>';
@@ -1492,6 +1541,18 @@
     }
   });
   window.addEventListener('hashchange', render);
+  window.addEventListener('message', function (ev) {
+    var d = ev.data;
+    if (!d || typeof d !== 'object') return;
+    if (d.type === 'cppgraph:height') {
+      var f = document.getElementById('galaxyFrame');
+      if (!f) return;
+      var h = parseInt(d.height, 10);
+      if (!isNaN(h)) f.style.height = Math.max(620, Math.min(5000, h)) + 'px';
+    } else if (d.type === 'cppgraph:ready') {
+      syncGalaxyFrame();
+    }
+  });
 
   /* ---------------- boot ---------------- */
   initTheme();

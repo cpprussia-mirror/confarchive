@@ -68,10 +68,12 @@ syms.append(("wm-yadro", vb(s, "0 0 66 48"), inner(s)))
 s = read("sysconf.svg").replace("#ADADAD", "currentColor").replace("#adadad", "currentColor")
 syms.append(("wm-sysconf", vb(s, "0 0 267 160"), inner(s)))
 
-# CoreHard: official black wordmark + grey rule; black parts use currentColor
-s = read("corehard_black.svg").replace('fill="#000000"', 'fill="currentColor"')
-syms.append(("wm-corehard", "0 0 409 123",
-             '<rect x="38" y="56" width="332" height="10" fill="#8c8c8c"/>' + inner(s)))
+# CoreHard: channel mark, cropped from the square avatar; CD follows text colour
+channel = read("corehard_channel.svg")
+channel_paths = re.findall(r'<path[^>]*>', channel)
+channel_mark = ''.join(p for p in channel_paths if 'fill="#fff"' not in p)
+channel_mark = channel_mark.replace('fill="#231f1e"', 'fill="currentColor"').replace('fill="#575759"', 'fill="#8c8c8c"')
+syms.append(("wm-corehard", "20 220 880 430", channel_mark))
 
 s = read("cppserbia.svg")
 syms.append(("wm-cppserbia", vb(s, "0 0 460 512"), inner(s)))
@@ -112,11 +114,11 @@ syms.append(("em-hydra-badge", "0 0 48 48",
              tile + '<g transform="translate(7,17) scale(0.45)">' + wave.replace('currentColor', '#f1f7ef') + '</g>'))
 syms.append(("em-sysconf-badge", "0 0 48 48", tile + text(24, 30, 18, "sys", "#8f9bff", "800", "middle")))
 
-# CoreHard badge: the big C from the official logo
-csvg = read("corehard_c.svg")
-cpath = inner(csvg).replace('fill="#000000"', 'fill="#f1f7ef"').replace('fill="currentColor"', 'fill="#f1f7ef"')
+# CoreHard badge: channel avatar style — white tile with the CD mark
+channel_badge = ''.join(p for p in channel_paths if 'fill="#fff"' not in p)
 syms.append(("em-corehard-badge", "0 0 48 48",
-             tile + '<g transform="translate(14.9,7) scale(0.33)">' + cpath + '</g>'))
+             '<rect width="48" height="48" rx="12" fill="#ffffff" stroke="#d8e2d4" stroke-width="1.5"/>'
+             + '<g transform="translate(4,14) scale(0.046)">' + channel_badge + '</g>'))
 
 syms.append(("em-cppsiberia-badge", "0 0 48 48",
              '<rect width="48" height="48" rx="12" fill="#27c7e8"/>' + text(24, 31, 19, "C++", "#08202a", "800", "middle")))
