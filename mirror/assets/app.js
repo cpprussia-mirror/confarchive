@@ -77,6 +77,12 @@
       galaxyLead: 'Связи между конференциями и митапами через общих спикеров. В центре — C++ Russia. Нажмите на планету, пучок дуг или найдите спикера.',
       galaxyLabel: 'Галактика C++Russia',
       showAllConferences: 'Показать все конференции',
+      speakerScopeAll: 'Все доклады',
+      speakerScopeRussia: 'Только C++Russia',
+      speakerScopeHint: 'Выберите, какие доклады показать:',
+      speakerCommunityEmpty: 'Докладов в выбранном срезе нет.',
+      speakerOpenGalaxy: 'Открыть в галактике',
+      speakerAliases: 'Также известен как:',
       topAllVideos: 'Все видео',
       topArchive: 'Только C++ Russia',
       topViews: 'Просмотры',
@@ -216,6 +222,12 @@
       galaxyLead: 'Connections between conferences and meetups through shared speakers. C++ Russia is at the centre. Click a planet, an arc bundle, or find a speaker.',
       galaxyLabel: 'C++ Russia Galaxy',
       showAllConferences: 'Show all conferences',
+      speakerScopeAll: 'All talks',
+      speakerScopeRussia: 'C++ Russia only',
+      speakerScopeHint: 'Choose which talks to show:',
+      speakerCommunityEmpty: 'No talks in this selection.',
+      speakerOpenGalaxy: 'Open in galaxy',
+      speakerAliases: 'Also known as:',
       topAllVideos: 'All videos',
       topArchive: 'C++ Russia only',
       topViews: 'Views',
@@ -475,7 +487,7 @@
       lang = saved === 'en' ? 'en' : 'ru';
       parts.unshift(lang);
     }
-    var route = { lang: lang, year: null, talkId: null, q: null, t: 0, path: parts, view: 'home', personId: null, speaker: null };
+    var route = { lang: lang, year: null, talkId: null, q: null, t: 0, path: parts, view: 'home', personId: null, speaker: null, speakerName: null, scope: null };
     if (parts[1] === 'search') {
       route.view = 'search';
       route.q = decodeURIComponent(parts[2] || '');
@@ -487,6 +499,9 @@
       route.view = 'top';
     } else if (parts[1] === 'galaxy') {
       route.view = 'galaxy';
+    } else if (parts[1] === 'speaker') {
+      route.view = 'communitySpeaker';
+      route.speakerName = decodeURIComponent(parts[2] || '');
     } else if (parts[1] === 'person') {
       route.view = 'person';
       route.personId = decodeURIComponent(parts[2] || '');
@@ -505,6 +520,8 @@
     if (sp) {
       try { route.speaker = decodeURIComponent(sp[1].replace(/\+/g, ' ')); } catch (e) { route.speaker = sp[1]; }
     }
+    var sc = /(?:^|&)scope=(all|cpprussia)/.exec(query);
+    if (sc) route.scope = sc[1];
     return route;
   }
 
@@ -515,6 +532,7 @@
     else if (route.view === 'map') parts.push('map');
     else if (route.view === 'top') parts.push('top');
     else if (route.view === 'galaxy') parts.push('galaxy');
+    else if (route.view === 'communitySpeaker') parts.push('speaker', encodeURIComponent(route.speakerName || ''));
     else if (route.view === 'person') parts.push('person', encodeURIComponent(route.personId || ''));
     else if (route.year) {
       parts.push(encodeURIComponent(route.year));
@@ -526,6 +544,7 @@
     if (route.t) qs.push('t=' + route.t);
     if (route.sview) qs.push('view=' + route.sview);
     if (route.speaker) qs.push('speaker=' + encodeURIComponent(route.speaker));
+    if (route.scope) qs.push('scope=' + route.scope);
     if (qs.length) hash += '?' + qs.join('&');
     if (replace) history.replaceState(null, '', hash);
     else location.hash = hash;
@@ -548,6 +567,7 @@
     else if (r.view === 'map') renderMap(r);
     else if (r.view === 'top') renderTop(r);
     else if (r.view === 'galaxy') renderGalaxy(r);
+    else if (r.view === 'communitySpeaker') renderCommunitySpeaker(r);
     else if (r.view === 'speakers') renderSpeakers(r);
     else if (r.view === 'yearSpeakers') renderSpeakers(r, r.year);
     else if (r.view === 'person') renderPerson(r);
@@ -572,6 +592,7 @@
     if (r.view === 'map') return (r.lang === 'ru' ? 'Карта конференций' : 'Conference map') + ' — ' + base;
     if (r.view === 'top') return (r.lang === 'ru' ? 'Топ видео' : 'Top videos') + ' — ' + base;
     if (r.view === 'galaxy') return (r.lang === 'ru' ? 'Галактика C++Russia' : 'C++ Russia Galaxy') + ' — ' + base;
+    if (r.view === 'communitySpeaker') return (r.lang === 'ru' ? 'Спикер' : 'Speaker') + ': ' + r.speakerName + ' — ' + base;
     if (r.view === 'speakers') return (r.lang === 'ru' ? 'Спикеры' : 'Speakers') + ' — ' + base;
     if (r.view === 'yearSpeakers') return (r.lang === 'ru' ? 'Спикеры' : 'Speakers') + ' ' + r.year + ' — ' + base;
     if (r.view === 'person') {
@@ -1219,6 +1240,79 @@
     setTimeout(syncGalaxyFrame, 80);
   }
 
+  function communityTalkHref(talk, lang) {
+    if (talk.family === 'cpprussia' && talk.edition && talk.talkId) {
+      return '#/' + lang + '/' + encodeURIComponent(talk.edition) + '/' + encodeURIComponent(talk.talkId);
+    }
+    if (talk.uid && talk.family !== 'cpprussia') {
+      return 'communities/' + talk.family + '/#/' + lang + '/' + encodeURIComponent(talk.year) + '?talk=' + encodeURIComponent(talk.uid);
+    }
+    if (talk.url && /^https?:\/\//.test(talk.url)) return talk.url;
+    return '';
+  }
+
+  function renderCommunitySpeaker(r) {
+    var data = window.CPP_COMMUNITY_GRAPH || { families: [], speakers: [] };
+    var speakers = data.speakers || [];
+    var found = null;
+    for (var i = 0; i < speakers.length; i++) {
+      if (speakers[i].name === r.speakerName) { found = speakers[i]; break; }
+    }
+    if (!found) return renderNotFound(r);
+    var lang = r.lang, scope = r.scope || 'all';
+    var famById = {};
+    (data.families || []).forEach(function (f) { famById[f.id] = f; });
+    var all = found.talks || [];
+    var cpp = all.filter(function (t) { return t.family === 'cpprussia'; });
+    var talks = scope === 'cpprussia' ? cpp : all.slice();
+    talks.sort(function (a, b) {
+      return String(b.year).localeCompare(String(a.year)) || a.title.localeCompare(b.title, 'ru');
+    });
+
+    var html = '<div class="crumbs"><a href="#/' + lang + '">' + esc(t('home')) + '</a><span>›</span><span>' + esc(found.name) + '</span></div>';
+    html += '<article class="personpage">';
+    html += '<div class="person-head"><div class="person-head__info"><h1>' + esc(found.name) + '</h1>';
+    var aliases = (found.aliases || []).filter(function (a) { return a !== found.name; });
+    if (aliases.length) html += '<div class="person-head__company">' + esc(t('speakerAliases')) + ' ' + esc(aliases.join(' · ')) + '</div>';
+    html += '</div></div>';
+    html += '<div class="yearrow" style="margin:18px 0 4px">';
+    html += '<button class="chip' + (scope === 'all' ? ' chip--active' : '') + '" data-community-scope="all" type="button">' + esc(t('speakerScopeAll')) + ' · ' + all.length + '</button>';
+    html += '<button class="chip' + (scope === 'cpprussia' ? ' chip--active' : '') + '" data-community-scope="cpprussia" type="button">' + esc(t('speakerScopeRussia')) + ' · ' + cpp.length + '</button>';
+    html += '</div><p style="color:var(--muted);font-size:13px;margin:8px 0 0">' + esc(t('speakerScopeHint')) + '</p>';
+    html += '<h2 class="person-sub">' + esc(t('talksByYears')) + '</h2>';
+    if (!talks.length) {
+      html += '<p style="color:var(--muted)">' + esc(t('speakerCommunityEmpty')) + '</p>';
+    } else {
+      html += '<div class="talklist">';
+      talks.forEach(function (tk) {
+        var href = communityTalkHref(tk, lang);
+        var fam = famById[tk.family] || { short: tk.family };
+        var sub = [fam.short, tk.year, tk.event].filter(Boolean).map(esc).join(' · ');
+        var inner = '<span class="talkitem__num">▶</span><span><span class="talkitem__title">' + esc(tk.title) + '</span><span class="talkitem__spk">' + sub + '</span></span><span class="talkitem__side"></span>';
+        if (href) {
+          var ext = /^https?:\/\//.test(href);
+          html += '<a class="talkitem talkitem--slim" href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + inner + '</a>';
+        } else {
+          html += '<div class="talkitem talkitem--slim">' + inner + '</div>';
+        }
+      });
+      html += '</div>';
+    }
+    html += '<div class="links-row" style="margin-top:26px">';
+    html += '<a class="btn btn--primary" href="#/' + lang + '/galaxy?speaker=' + encodeURIComponent(found.name) + '">' + esc(t('speakerOpenGalaxy')) + '</a>';
+    html += '<a class="btn" href="#/' + lang + '/speakers">← ' + esc(t('speakers')) + '</a>';
+    html += '</div></article>';
+    app.innerHTML = html;
+    app.querySelectorAll('[data-community-scope]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var nr = parseHash();
+        nr.scope = b.getAttribute('data-community-scope');
+        nr.view = 'communitySpeaker';
+        setHash(nr, true);
+      });
+    });
+  }
+
   function renderSpeakers(r, yearId) {
     var lang = r.lang;
     var base = yearId ? PEOPLE.filter(function (p) { return p.years.indexOf(yearId) >= 0; }) : PEOPLE.slice();
@@ -1328,6 +1422,7 @@
     html += '<div class="links-row" style="margin-top:26px">';
     html += '<a class="btn" href="#/' + lang + '/speakers">← ' + esc(t('backToSpeakers')) + '</a>';
     html += '<a class="btn" href="#/' + lang + '/galaxy?speaker=' + encodeURIComponent(name) + '">' + esc(t('showAllConferences')) + '</a>';
+    html += '<a class="btn" href="#/' + lang + '/speaker/' + encodeURIComponent(name) + '?scope=all">' + esc(t('speakerScopeAll')) + '</a>';
     if (p.url) html += '<a class="btn" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(t('originalProfile')) + '</a>';
     html += '</div>';
     html += '</article>';

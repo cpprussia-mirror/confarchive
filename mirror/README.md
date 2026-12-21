@@ -81,6 +81,7 @@ mirror/
 #/<lang>/top                      — топ видео
 #/<lang>/galaxy                   — галактика связей сообществ
 #/<lang>/galaxy?speaker=<имя>     — галактика с выбранным спикером
+#/<lang>/speaker/<имя>?scope=all|cpprussia — страница спикера: все доклады или только C++Russia
 ```
 
 - `lang` — `ru` или `en`;
