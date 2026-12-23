@@ -31,6 +31,23 @@ PL_EN = {
     'Избранное с C++ Russia': 'Best of C++ Russia',
 }
 
+# Official VK Video playlists. The count is the number of unique videos
+# currently returned by the album (not the raw number of entries: some
+# playlists contain the same video twice).
+VK_PLAYLISTS = {
+    '2026': ('C++ Russia 2026', '35', 44),
+    '2025': ('C++ Russia 2025', '34', 43),
+    '2024': ('C++ Russia 2024', '32', 49),
+    '2020 Moscow': ('C++ Russia 2020 Moscow: открытый плейлист', '14', 32),
+    '2019 Piter': ('C++ Russia 2019 Piter: открытый плейлист', '15', 28),
+    '2019': ('C++ Russia 2019: лучшее', '18', 24),
+    '2018': ('C++ Russia 2018', '16', 34),
+    '2017': ('C++ Russia 2017', '5', 26),
+    '2016': ('C++ Russia 2016', '25', 25),
+    '2015': ('C++ Russia 2015', '28', 14),
+    '2023': ('C++ Russia 2023', '31', 16),
+}
+
 D2018DT = {}
 try:
     _doc = LH.fromstring(open('data/site2018.html', encoding='utf-8', errors='replace').read())
@@ -55,14 +72,14 @@ META = {
         kind_en='Talk pages on cppconf.ru: abstract, topic, speakers, PDF; video is in the official playlist and behind login',
         note_ru='Официальные плейлисты 2026 года: 44 уникальных видео на YouTube и VK. Пять воркшопов и мастер-классов не записывались: «Ускоряем LLM…» (части 1 и 2), live-разработка Linux-драйвера LCD1602 и «userver» (части 1 и 2). Lightning Talks не предполагалось публиковать.',
         note_en='The official 2026 playlists contain 44 unique videos on YouTube and VK. Five workshops/masterclasses were not recorded: “Accelerating LLM…” (parts 1 and 2), the live Linux LCD1602 driver session, and “userver” (parts 1 and 2). Lightning Talks was not intended for publication.',
-        yt=[('C++ Russia 2026', 'PLZN9ZGiWZoZoT9Gm7xOTFlbfSQaFKNu3H')], vk='https://vkvideo.ru/playlist/-77278886_35'),
+        yt=[('C++ Russia 2026', 'PLZN9ZGiWZoZoT9Gm7xOTFlbfSQaFKNu3H')], vk='https://vk.ru/cpp_russia'),
     '2025': dict(
         dates_ru='13 марта 2025 · online; 20–21 марта 2025 · Москва', dates_en='March 13, 2025 · online; March 20–21, 2025 · Moscow',
         city_ru='Москва + online', city_en='Moscow + online',
         kind_ru='Страницы докладов на cppconf.ru: описание, тема, спикеры, PDF; видео — в личном кабинете',
         kind_en='Talk pages on cppconf.ru: abstract, topic, speakers, PDF; video is behind login',
         note_ru='', note_en='',
-        yt=[('C++ Russia 2025', 'PLZN9ZGiWZoZo5mN-LsyGRfkTdHMEXDVEV')], vk='https://vkvideo.ru/playlist/-77278886_34'),
+        yt=[('C++ Russia 2025', 'PLZN9ZGiWZoZo5mN-LsyGRfkTdHMEXDVEV')], vk='https://vk.ru/cpp_russia'),
     '2024': dict(
         dates_ru='24 мая 2024 · online; 2–3 июня 2024 · Москва', dates_en='May 24, 2024 · online; June 2–3, 2024 · Moscow',
         city_ru='Москва + online', city_en='Moscow + online',
@@ -70,7 +87,8 @@ META = {
         kind_en='Talk pages on cppconf.ru: abstract, topic, speakers, PDF; video is behind login',
         note_ru='Плейлист 2024 года скрыт из общего списка плейлистов канала, но доступен по прямой ссылке.',
         note_en='The 2024 playlist is hidden from the channel’s playlist list but is available via a direct link.',
-        yt=[('C++ Russia 2024', 'PLZN9ZGiWZoZrKa4De7I9BrBbrfIG0grp2')], vk='https://vkvideo.ru/playlist/-77278886_32'),
+        yt=[('C++ Russia 2024', 'PLZN9ZGiWZoZrKa4De7I9BrBbrfIG0grp2'),
+            ('C++ Russia 2024: партнерские доклады', 'PLZN9ZGiWZoZo1iUGxmDNckOc2NZuvzlPL')], vk='https://vk.ru/cpp_russia'),
     '2023': dict(
         dates_ru='11–12 мая 2023 · online; 23–24 мая 2023 · Москва', dates_en='May 11–12, 2023 · online; May 23–24, 2023 · Moscow',
         city_ru='Москва + online', city_en='Moscow + online',
@@ -333,9 +351,16 @@ for y in META:
             info = PLINFO.get(pid, {})
             playlists.append({'title': name, 'titleEn': PL_EN.get(name, name), 'id': pid,
                               'count': info.get('count', 0),
-                              'url': 'https://www.youtube.com/playlist?list=' + pid})
+                              'url': 'https://www.youtube.com/playlist?list=' + pid,
+                              'platform': 'youtube'})
         else:
-            playlists.append({'title': name, 'titleEn': name, 'id': '', 'count': 0, 'url': ''})
+            playlists.append({'title': name, 'titleEn': name, 'id': '', 'count': 0, 'url': '', 'platform': 'youtube'})
+    if y in VK_PLAYLISTS:
+        vk_name, vk_album, vk_count = VK_PLAYLISTS[y]
+        playlists.append({'title': vk_name, 'titleEn': PL_EN.get(vk_name, vk_name),
+                          'id': '-77278886_' + vk_album, 'count': vk_count,
+                          'url': 'https://vkvideo.ru/playlist/-77278886_' + vk_album,
+                          'platform': 'vk'})
     about_ru = ''
     if y == '2018':
         try:

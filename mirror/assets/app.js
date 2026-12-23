@@ -835,7 +835,8 @@
         if (!p.url) {
           html += '<span class="badge">' + esc(p.title) + ' — ' + (r.lang === 'ru' ? 'плейлист ещё не опубликован' : 'playlist not published yet') + '</span>';
         } else {
-          html += '<a class="btn" href="' + esc(p.url) + '" target="_blank" rel="noopener">▶ ' + esc(r.lang === 'en' ? p.titleEn : p.title) + (p.count ? ' · ' + p.count : '') + '</a>';
+          var platform = p.platform === 'vk' ? (r.lang === 'en' ? 'VK Video' : 'VK Видео') : 'YouTube';
+          html += '<a class="btn" href="' + esc(p.url) + '" target="_blank" rel="noopener">▶ ' + esc(platform) + ' · ' + esc(r.lang === 'en' ? p.titleEn : p.title) + (p.count ? ' · ' + p.count : '') + '</a>';
         }
       });
       html += '</div>';
