@@ -5172,10 +5172,11 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
+    "score": 1.0,
+    "yt": "81mmQGkEfNo",
+    "yt_title": "Интервью с программным комитетом С++ Russia (часть 2)",
+    "yt_duration": "28:54",
+    "source": "playlist-audit"
    }
   },
   {
@@ -6748,10 +6749,11 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
+    "score": 1.0,
+    "yt": "HfP8ts3PNLk",
+    "yt_title": "Закрытие конференции C++",
+    "yt_duration": "3:16",
+    "source": "playlist-audit"
    }
   },
   {
@@ -7179,10 +7181,11 @@
    "lang": "EN",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
+    "score": 1.0,
+    "yt": "IYoMM08gdjI",
+    "yt_title": "Андрей Александреску — Безопасное использование (и уничтожение) вариантных типов",
+    "yt_duration": "1:21:49",
+    "source": "playlist-audit"
    }
   }
  ],
@@ -9774,10 +9777,11 @@
    "lang": "EN",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
+    "score": 1.0,
+    "yt": "Ziy3oqXJm8U",
+    "yt_title": "Райнер Гримм — Паттерны параллельного программирования",
+    "yt_duration": "1:00:14",
+    "source": "playlist-audit"
    }
   },
   {
@@ -13104,10 +13108,11 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
+    "score": 1.0,
+    "yt": "0vfyhbTWGcI",
+    "yt_title": "Алексей Алешкин (ИнфоТеКС) — Эффективное использование памяти во встраиваемых системах",
+    "yt_duration": "48:08",
+    "source": "playlist-audit"
    }
   },
   {
@@ -15979,11 +15984,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "_jVZnyxOEdU",
+    "yt_title": "Opening of the C++ Russia 2026 conference",
+    "yt_duration": "14:40"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240017"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20009892-llvm-memprof-tcmalloc-hot-cold-in-practice/",
@@ -16017,8 +16023,9 @@
     "score": 1.0,
     "yt": "98Z-ylpClsE",
     "yt_title": "Алексей Веселовский — LLVM MemProf + TCMalloc hot/cold на практике",
-    "yt_duration": ""
-   }
+    "yt_duration": "1:01:09"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240016"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010202-visual-studio-as-a-frontend-for-a-graphics-engine/",
@@ -16054,11 +16061,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "4Esrw79oEjc",
+    "yt_title": "Alexander Kukharenko — Visual Studio as a Frontend for a Graphics Engine",
+    "yt_duration": "38:35"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240018"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010623-100-to-1/",
@@ -16087,11 +16095,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "-qrDVndwwj4",
+    "yt_title": "100 to 1",
+    "yt_duration": "36:49"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240029"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20009882-what-the-compiler-can-do-with-your-memory/",
@@ -16127,11 +16136,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "eu6gApMXW2s",
+    "yt_title": "Viktor Shamparov — What the compiler can do to your memory",
+    "yt_duration": "58:48"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240015"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010208-rvv-variable-length-variable-pain/",
@@ -16167,11 +16177,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "pw3cOvt8I5A",
+    "yt_title": "Andrey Kushchenko — RVV: If You Love to Change, You Must Love to Suffer",
+    "yt_duration": "54:52"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240025"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010624-2/",
@@ -16207,9 +16218,10 @@
    "match": {
     "score": 1.0,
     "yt": "jeX96GPYSlI",
-    "yt_title": "Интервью с Константином Владимировым",
-    "yt_duration": ""
-   }
+    "yt_title": "Interview with Konstantin Vladimirov",
+    "yt_duration": "39:33"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240035"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20009772-coroutine-practice-writing-tpc-c-on-coroutines/",
@@ -16245,11 +16257,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "_wan8HZn5d0",
+    "yt_title": "Evgeny Ivanov — Coroutine Practice: Writing Your Own TPC-C with Coroutines",
+    "yt_duration": "57:54"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240014"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010268-c-tooling-and-how-we-got-to-this-point/",
@@ -16285,11 +16298,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "xpSH0tkcHIM",
+    "yt_title": "Alexey Gorgurov — C++ Tooling, and How We Ended Up Here",
+    "yt_duration": "59:33"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240027"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010625-database-internals-meet-c-russia/",
@@ -16323,11 +16337,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "0UEKgoD2JOA",
+    "yt_title": "Database Internals visits C++ Russia",
+    "yt_duration": "42:18"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240036"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010276-fiberization-without-attracting-excessive-attention/",
@@ -16369,11 +16384,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "jqA4UpFWijM",
+    "yt_title": "Anton Malakhov, Anton Potapov, Dmitry Olshansky — Fiberizing without alerting the orderlies",
+    "yt_duration": "1:02:09"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240028"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010250-photogrammetry-building-a-3d-city-digital-twin-under-a-16-gb-memory-limit/",
@@ -16410,11 +16426,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "BryZqll1hV0",
+    "yt_title": "Nikolay Polyarny — Photogrammetry: Building a 3D Twin of a City with 16 GB of Memory",
+    "yt_duration": "1:03:51"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240026"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010111-opening-of-the-offline-part-of-the-c-russia-2026-conference/",
@@ -16443,11 +16460,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "0oOhjMVDOt8",
+    "yt_title": "Opening of the offline part of the C++ Russia 2026 conference",
+    "yt_duration": "4:45"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240038"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010240-overload-and-inference-the-challenge-of-coexisting/",
@@ -16485,9 +16503,10 @@
    "match": {
     "score": 1.0,
     "yt": "ebyXav1JAEQ",
-    "yt_title": "Константин Владимиров — Перегрузка и вывод: проблемы жизни вместе",
-    "yt_duration": ""
-   }
+    "yt_title": "Konstantin Vladimirov — Overloading and Deduction: The Challenges of Living Together",
+    "yt_duration": "1:01:14"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240041"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010556-speeding-up-llm-with-our-pytorch-extension-part-1/",
@@ -16556,11 +16575,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "kN5OKmURfwA",
+    "yt_title": "Леонид Меркин — Современный C++ в задачах космической баллистики",
+    "yt_duration": "1:00:18"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240021"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20009639-rust-performance/",
@@ -16598,8 +16618,8 @@
    "match": {
     "score": 1.0,
     "yt": "g9mjctBfo5c",
-    "yt_title": "Юрий Грибов, Захар Акимов — Производительность языка Rust",
-    "yt_duration": ""
+    "yt_title": "Yury Gribov, Zakhar Akimov — Rust Performance",
+    "yt_duration": "1:01:15"
    },
    "vk": "https://vkvideo.ru/video-77278886_456240019",
    "tg_post": 819
@@ -16640,8 +16660,8 @@
    "match": {
     "score": 1.0,
     "yt": "wZ86SsFB3Ro",
-    "yt_title": "Илья Кокорин, Кирилл Гарманов — Верификация конкурентных структур данных на C++",
-    "yt_duration": ""
+    "yt_title": "Ilya Kokorin and Kirill Garmanov — Verification of Concurrent Data Structures in C++",
+    "yt_duration": "1:04:08"
    },
    "vk": "https://vkvideo.ru/video-77278886_456240020",
    "tg_post": 833
@@ -16682,9 +16702,10 @@
    "match": {
     "score": 1.0,
     "yt": "XNaLYM2Dr0w",
-    "yt_title": "Евгений Ерохин — Branch prediction, или Откуда процессор берет производительность (Часть 2)",
-    "yt_duration": ""
-   }
+    "yt_title": "Evgeny Erokhin — Branch Prediction, or Where a Processor Gets Its Performance (Part 2)",
+    "yt_duration": "1:00:30"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240023"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20009732-almost-applied-reflection-formalizing-programming-patterns-in-c-26/",
@@ -16722,8 +16743,8 @@
    "match": {
     "score": 1.0,
     "yt": "M58nlv0lJr4",
-    "yt_title": "Александр Романов — Почти прикладная рефлексия: формализуем паттерны программирования на C++26",
-    "yt_duration": ""
+    "yt_title": "Alexander Romanov — Almost Applied Reflection: Formalizing Programming Patterns in C++26",
+    "yt_duration": "59:56"
    },
    "vk": "https://vkvideo.ru/video-77278886_456240022",
    "tg_post": 831
@@ -16764,11 +16785,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "-cVa-oK_MbY",
+    "yt_title": "Alexey Malov — FFmpeg Without Pain: Video Transcoder Architecture in C++23",
+    "yt_duration": "58:21"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240040"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010114-speeding-up-llm-with-our-pytorch-extension-part-2/",
@@ -16839,8 +16861,8 @@
    "match": {
     "score": 1.0,
     "yt": "Zrwe4vCzvbM",
-    "yt_title": "Векторизация в C++: от ассемблерных вставок к переносимой производительности со std::simd",
-    "yt_duration": ""
+    "yt_title": "Yuliy Tarasov — Vectorization in C++: From Assembly Inserts to Portable Performance with std::simd",
+    "yt_duration": "54:58"
    },
    "vk": "https://vkvideo.ru/video-77278886_456240030",
    "tg_post": 826
@@ -16874,11 +16896,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "mdsBj_x3c68",
+    "yt_title": "Mikhail Fedorenko — State Machine on Steroids: MySQL and PostgreSQL Server Protocols with Boost.Asio",
+    "yt_duration": "44:00"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240032"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010259-slang-converting-thousands-of-shaders-for-a-cross-platform-renderer/",
@@ -16909,11 +16932,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "GMT9lmuaaHQ",
+    "yt_title": "Platon Iofinov — Slang: Converting Thousands of Shaders for a Cross-Platform Renderer",
+    "yt_duration": "57:18"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240042"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010290-live-cross-development-of-linux-lcd1602-character-display-driver/",
@@ -16974,9 +16998,10 @@
    "match": {
     "score": 1.0,
     "yt": "KfdZtwue0sY",
-    "yt_title": "Рене ван Беверн — Эластичность в распределенных системах обработки потоковых данных",
-    "yt_duration": ""
-   }
+    "yt_title": "René van Bevern — Elasticity in Distributed Stream Processing Systems",
+    "yt_duration": "58:27"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240043"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010157-ursa-clickhouse-research-fork/",
@@ -17007,11 +17032,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "zfdoCaeMNFc",
+    "yt_title": "Maxim Kita — Ursa — ClickHouse Research Fork",
+    "yt_duration": "57:18"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240039"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010048-jit-libraries-for-cpu-simulation-difficulties-of-choice/",
@@ -17047,11 +17073,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "OG__5b60L1A",
+    "yt_title": "Andrey Derzhavin, Anton Shurygin — JIT libraries for CPU simulation: the challenges of choosing",
+    "yt_duration": "57:59"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240031"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010088-bolt-the-magic-of-post-compilation-optimization-of-binary-files/",
@@ -17087,11 +17114,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "u2yXTI2zss8",
+    "yt_title": "Sergey Lisitsyn — BOLT: The Magic of Post-Link Binary Optimization",
+    "yt_duration": "1:00:06"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240033"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010096-how-i-wrote-my-debugging-extension-for-vs-code-and-why-it-works-better-than-the-others/",
@@ -17127,11 +17155,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "bY3u9RRjQXU",
+    "yt_title": "Anastasia Gusarova — How I wrote my own VS Code debugging extension, and why it works",
+    "yt_duration": "52:56"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240034"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010195-lightning-talks/",
@@ -17197,9 +17226,10 @@
    "match": {
     "score": 1.0,
     "yt": "lkklIY4580o",
-    "yt_title": "Владислав Белов — Алиасинг памяти в C++: прошлое, настоящее и будущее",
-    "yt_duration": ""
-   }
+    "yt_title": "Vladislav Belov — Memory Aliasing in C++: Past, Present, and Future",
+    "yt_duration": "57:03"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240052"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010047-cyberpunk-c-77-applying-fast-and-simple-reflection-with-specific-examples-and-scenarios/",
@@ -17235,11 +17265,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "x52SHRhRA_E",
+    "yt_title": "Artem Babaev — Cyberpunk C++77: A Quick-and-Dirty Application of Reflection with Specific Example...",
+    "yt_duration": "58:30"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240049"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010029-algebra-of-address-spaces-memory-representation-in-code-analysis/",
@@ -17270,11 +17301,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "ZKq85LWEW0U",
+    "yt_title": "Denis Fokin, Ivan Knyazkov — Algebra of Address Spaces: Memory Representation in Code Analysis",
+    "yt_duration": "1:00:32"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240046"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010113-userver-part-1/",
@@ -17338,11 +17370,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "i1dKRgPx06A",
+    "yt_title": "Vladimir Tsyshnatiy - Cross a hedgehog with a grass snake",
+    "yt_duration": "52:29"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240047"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010277-c-game-client-protection-content-code-obfuscation-and-basic-anti-cheat-approaches/",
@@ -17373,11 +17406,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "uT_4lp4XvWA",
+    "yt_title": "Ilya Lebedev — Protecting a Game Client in C++: Content, Code Obfuscation, and Basic Anti-Cheat A...",
+    "yt_duration": "1:03:13"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240054"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010012-don-t-call-linux-a-compiler-how-to-speed-up-ebpf-by-1-5-times-with-llvm/",
@@ -17408,11 +17442,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "sQrf6Hcgufk",
+    "yt_title": "Ilya Gladyshev — Linux is not a compiler: speeding up eBPF by 1.5x using LLVM",
+    "yt_duration": "39:55"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240059"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010301-game-network-code-or-how-to-cook-udp/",
@@ -17443,11 +17478,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "0XzPY1f1Fps",
+    "yt_title": "Vladislav Gordienko, Philipp Belozerov — Game Netcode, or How to Cook UDP",
+    "yt_duration": "59:05"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240056"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010286-back-to-basics-the-unobvious-facts-about-basic-language-possibilities/",
@@ -17480,9 +17516,10 @@
    "match": {
     "score": 1.0,
     "yt": "ScsrMXdTS-I",
-    "yt_title": "Илья Мещерин — Back to basics: неочевидные факты о базовых возможностях языка",
-    "yt_duration": ""
-   }
+    "yt_title": "Ilya Meshcherin — Back to Basics: Non-obvious facts about the language's fundamental features",
+    "yt_duration": "58:08"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240055"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20009897-error-injection-or-how-code-vaccinations-are-useful/",
@@ -17518,11 +17555,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "mj5NGldNMyA",
+    "yt_title": "Mikhail Belyaev — Error Injection, or Why Code Vaccinations Are Useful",
+    "yt_duration": "49:45"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240044"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010557-userver-part-2/",
@@ -17583,8 +17621,8 @@
    "match": {
     "score": 1.0,
     "yt": "r6BrYS6eMps",
-    "yt_title": "Константин Осипов — Стратегии слияния (compaction strategies) в LSM-деревьях",
-    "yt_duration": ""
+    "yt_title": "Konstantin Osipov — Compaction Strategies in LSM Trees",
+    "yt_duration": "57:05"
    },
    "vk": "https://vkvideo.ru/video-77278886_456240057",
    "tg_post": 820
@@ -17618,11 +17656,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "HOegpQ_h_IU",
+    "yt_title": "Kirill Kolodyazhny — Efficiently Running Compute Shaders in Adept",
+    "yt_duration": "1:06:10"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240045"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010210-clang-tidy-c-with-your-team-s-emphasis/",
@@ -17658,11 +17697,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "J1x3zpkYp_k",
+    "yt_title": "Andrey Belobrov — Clang-tidy: C++ with your team's accent",
+    "yt_duration": "1:00:55"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240051"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010310-system-bugs-under-load-or-how-we-tried-to-track-down-a-bug-in-the-os-kernel/",
@@ -17698,11 +17738,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "DQqo5Ax3srw",
+    "yt_title": "Mikhail Zhilin — System bugs under load, or How we tried to find a bug in the OS kernel",
+    "yt_duration": "47:21"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240058"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010271-three-and-a-half-variants-of-the-variant/",
@@ -17738,11 +17779,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "6AKcPN0QIzk",
+    "yt_title": "Pavel Potapov — Three and a Half Options",
+    "yt_duration": "50:56"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240053"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010019-building-custom-development-environment-features-with-the-clangd-language-server/",
@@ -17778,11 +17820,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "hwLlcztIApQ",
+    "yt_title": "Alexander Platonov — Creating custom IDE features with clangd language server",
+    "yt_duration": "51:22"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240048"
   },
   {
    "url": "https://cppconf.ru/archive/2026/talks/20010112-closing-ceremony-of-russia-2026-conference/",
@@ -17811,11 +17854,12 @@
    "lang": "RU",
    "site_has_recording": true,
    "match": {
-    "score": 0,
-    "yt": null,
-    "yt_title": "",
-    "yt_duration": ""
-   }
+    "score": 1.0,
+    "yt": "7x6SJ8x1lIo",
+    "yt_title": "Closing of the C++ Russia 2026 conference",
+    "yt_duration": "7:34"
+   },
+   "vk": "https://vkvideo.ru/video-77278886_456240050"
   }
  ]
 }

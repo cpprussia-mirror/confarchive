@@ -51,11 +51,11 @@ META = {
     '2026': dict(
         dates_ru='7 мая 2026 · online; 16–17 мая 2026 · Москва', dates_en='May 7, 2026 · online; May 16–17, 2026 · Moscow',
         city_ru='Москва + online', city_en='Moscow + online',
-        kind_ru='Страницы докладов на cppconf.ru: описание, тема, спикеры, PDF; видео — в личном кабинете',
-        kind_en='Talk pages on cppconf.ru: abstract, topic, speakers, PDF; video is behind login',
-        note_ru='Полного плейлиста 2026 года на YouTube пока нет: записи выходят по одной в рубрике #плюсочетверг, поэтому публично доступна лишь часть докладов.',
-        note_en='There is no full 2026 playlist on YouTube yet: recordings are released one by one in the #плюсочетверг series, so only part of the talks is public.',
-        yt=[('C++ Russia 2026', None)], vk='https://vk.ru/cpp_russia'),
+        kind_ru='Страницы докладов на cppconf.ru: описание, тема, спикеры, PDF; видео — в официальном плейлисте и личном кабинете',
+        kind_en='Talk pages on cppconf.ru: abstract, topic, speakers, PDF; video is in the official playlist and behind login',
+        note_ru='Официальные плейлисты 2026 года: 44 уникальных видео на YouTube и VK. Пять воркшопов и мастер-классов не записывались: «Ускоряем LLM…» (части 1 и 2), live-разработка Linux-драйвера LCD1602 и «userver» (части 1 и 2). Lightning Talks не предполагалось публиковать.',
+        note_en='The official 2026 playlists contain 44 unique videos on YouTube and VK. Five workshops/masterclasses were not recorded: “Accelerating LLM…” (parts 1 and 2), the live Linux LCD1602 driver session, and “userver” (parts 1 and 2). Lightning Talks was not intended for publication.',
+        yt=[('C++ Russia 2026', 'PLZN9ZGiWZoZoT9Gm7xOTFlbfSQaFKNu3H')], vk='https://vkvideo.ru/playlist/-77278886_35'),
     '2025': dict(
         dates_ru='13 марта 2025 · online; 20–21 марта 2025 · Москва', dates_en='March 13, 2025 · online; March 20–21, 2025 · Moscow',
         city_ru='Москва + online', city_en='Moscow + online',

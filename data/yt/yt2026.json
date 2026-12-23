@@ -1,0 +1,227 @@
+{
+ "playlistId": "PLZN9ZGiWZoZoT9Gm7xOTFlbfSQaFKNu3H",
+ "title": "C++ Russia 2026",
+ "count": 44,
+ "items": [
+  {
+   "videoId": "4Esrw79oEjc",
+   "title": "Alexander Kukharenko — Visual Studio as a Frontend for a Graphics Engine",
+   "duration": "38:35"
+  },
+  {
+   "videoId": "eu6gApMXW2s",
+   "title": "Viktor Shamparov — What the compiler can do to your memory",
+   "duration": "58:48"
+  },
+  {
+   "videoId": "_jVZnyxOEdU",
+   "title": "Opening of the C++ Russia 2026 conference",
+   "duration": "14:40"
+  },
+  {
+   "videoId": "_wan8HZn5d0",
+   "title": "Evgeny Ivanov — Coroutine Practice: Writing Your Own TPC-C with Coroutines",
+   "duration": "57:54"
+  },
+  {
+   "videoId": "pw3cOvt8I5A",
+   "title": "Andrey Kushchenko — RVV: If You Love to Change, You Must Love to Suffer",
+   "duration": "54:52"
+  },
+  {
+   "videoId": "BryZqll1hV0",
+   "title": "Nikolay Polyarny — Photogrammetry: Building a 3D Twin of a City with 16 GB of Memory",
+   "duration": "1:03:51"
+  },
+  {
+   "videoId": "xpSH0tkcHIM",
+   "title": "Alexey Gorgurov — C++ Tooling, and How We Ended Up Here",
+   "duration": "59:33"
+  },
+  {
+   "videoId": "jqA4UpFWijM",
+   "title": "Anton Malakhov, Anton Potapov, Dmitry Olshansky — Fiberizing without alerting the orderlies",
+   "duration": "1:02:09"
+  },
+  {
+   "videoId": "-qrDVndwwj4",
+   "title": "100 to 1",
+   "duration": "36:49"
+  },
+  {
+   "videoId": "0UEKgoD2JOA",
+   "title": "Database Internals visits C++ Russia",
+   "duration": "42:18"
+  },
+  {
+   "videoId": "kN5OKmURfwA",
+   "title": "Леонид Меркин — Современный C++ в задачах космической баллистики",
+   "duration": "1:00:18"
+  },
+  {
+   "videoId": "HOegpQ_h_IU",
+   "title": "Kirill Kolodyazhny — Efficiently Running Compute Shaders in Adept",
+   "duration": "1:06:10"
+  },
+  {
+   "videoId": "mj5NGldNMyA",
+   "title": "Mikhail Belyaev — Error Injection, or Why Code Vaccinations Are Useful",
+   "duration": "49:45"
+  },
+  {
+   "videoId": "i1dKRgPx06A",
+   "title": "Vladimir Tsyshnatiy - Cross a hedgehog with a grass snake",
+   "duration": "52:29"
+  },
+  {
+   "videoId": "sQrf6Hcgufk",
+   "title": "Ilya Gladyshev — Linux is not a compiler: speeding up eBPF by 1.5x using LLVM",
+   "duration": "39:55"
+  },
+  {
+   "videoId": "hwLlcztIApQ",
+   "title": "Alexander Platonov — Creating custom IDE features with clangd language server",
+   "duration": "51:22"
+  },
+  {
+   "videoId": "OG__5b60L1A",
+   "title": "Andrey Derzhavin, Anton Shurygin — JIT libraries for CPU simulation: the challenges of choosing",
+   "duration": "57:59"
+  },
+  {
+   "videoId": "mdsBj_x3c68",
+   "title": "Mikhail Fedorenko — State Machine on Steroids: MySQL and PostgreSQL Server Protocols with Boost.Asio",
+   "duration": "44:00"
+  },
+  {
+   "videoId": "ZKq85LWEW0U",
+   "title": "Denis Fokin, Ivan Knyazkov — Algebra of Address Spaces: Memory Representation in Code Analysis",
+   "duration": "1:00:32"
+  },
+  {
+   "videoId": "x52SHRhRA_E",
+   "title": "Artem Babaev — Cyberpunk C++77: A Quick-and-Dirty Application of Reflection with Specific Example...",
+   "duration": "58:30"
+  },
+  {
+   "videoId": "7x6SJ8x1lIo",
+   "title": "Closing of the C++ Russia 2026 conference",
+   "duration": "7:34"
+  },
+  {
+   "videoId": "J1x3zpkYp_k",
+   "title": "Andrey Belobrov — Clang-tidy: C++ with your team's accent",
+   "duration": "1:00:55"
+  },
+  {
+   "videoId": "u2yXTI2zss8",
+   "title": "Sergey Lisitsyn — BOLT: The Magic of Post-Link Binary Optimization",
+   "duration": "1:00:06"
+  },
+  {
+   "videoId": "bY3u9RRjQXU",
+   "title": "Anastasia Gusarova — How I wrote my own VS Code debugging extension, and why it works",
+   "duration": "52:56"
+  },
+  {
+   "videoId": "0oOhjMVDOt8",
+   "title": "Opening of the offline part of the C++ Russia 2026 conference",
+   "duration": "4:45"
+  },
+  {
+   "videoId": "6AKcPN0QIzk",
+   "title": "Pavel Potapov — Three and a Half Options",
+   "duration": "50:56"
+  },
+  {
+   "videoId": "uT_4lp4XvWA",
+   "title": "Ilya Lebedev — Protecting a Game Client in C++: Content, Code Obfuscation, and Basic Anti-Cheat A...",
+   "duration": "1:03:13"
+  },
+  {
+   "videoId": "0XzPY1f1Fps",
+   "title": "Vladislav Gordienko, Philipp Belozerov — Game Netcode, or How to Cook UDP",
+   "duration": "59:05"
+  },
+  {
+   "videoId": "zfdoCaeMNFc",
+   "title": "Maxim Kita — Ursa — ClickHouse Research Fork",
+   "duration": "57:18"
+  },
+  {
+   "videoId": "-cVa-oK_MbY",
+   "title": "Alexey Malov — FFmpeg Without Pain: Video Transcoder Architecture in C++23",
+   "duration": "58:21"
+  },
+  {
+   "videoId": "DQqo5Ax3srw",
+   "title": "Mikhail Zhilin — System bugs under load, or How we tried to find a bug in the OS kernel",
+   "duration": "47:21"
+  },
+  {
+   "videoId": "GMT9lmuaaHQ",
+   "title": "Platon Iofinov — Slang: Converting Thousands of Shaders for a Cross-Platform Renderer",
+   "duration": "57:18"
+  },
+  {
+   "videoId": "ScsrMXdTS-I",
+   "title": "Ilya Meshcherin — Back to Basics: Non-obvious facts about the language's fundamental features",
+   "duration": "58:08"
+  },
+  {
+   "videoId": "KfdZtwue0sY",
+   "title": "René van Bevern — Elasticity in Distributed Stream Processing Systems",
+   "duration": "58:27"
+  },
+  {
+   "videoId": "wZ86SsFB3Ro",
+   "title": "Ilya Kokorin and Kirill Garmanov — Verification of Concurrent Data Structures in C++",
+   "duration": "1:04:08"
+  },
+  {
+   "videoId": "lkklIY4580o",
+   "title": "Vladislav Belov — Memory Aliasing in C++: Past, Present, and Future",
+   "duration": "57:03"
+  },
+  {
+   "videoId": "M58nlv0lJr4",
+   "title": "Alexander Romanov — Almost Applied Reflection: Formalizing Programming Patterns in C++26",
+   "duration": "59:56"
+  },
+  {
+   "videoId": "Zrwe4vCzvbM",
+   "title": "Yuliy Tarasov — Vectorization in C++: From Assembly Inserts to Portable Performance with std::simd",
+   "duration": "54:58"
+  },
+  {
+   "videoId": "XNaLYM2Dr0w",
+   "title": "Evgeny Erokhin — Branch Prediction, or Where a Processor Gets Its Performance (Part 2)",
+   "duration": "1:00:30"
+  },
+  {
+   "videoId": "98Z-ylpClsE",
+   "title": "Алексей Веселовский — LLVM MemProf + TCMalloc hot/cold на практике",
+   "duration": "1:01:09"
+  },
+  {
+   "videoId": "jeX96GPYSlI",
+   "title": "Interview with Konstantin Vladimirov",
+   "duration": "39:33"
+  },
+  {
+   "videoId": "ebyXav1JAEQ",
+   "title": "Konstantin Vladimirov — Overloading and Deduction: The Challenges of Living Together",
+   "duration": "1:01:14"
+  },
+  {
+   "videoId": "r6BrYS6eMps",
+   "title": "Konstantin Osipov — Compaction Strategies in LSM Trees",
+   "duration": "57:05"
+  },
+  {
+   "videoId": "g9mjctBfo5c",
+   "title": "Yury Gribov, Zakhar Akimov — Rust Performance",
+   "duration": "1:01:15"
+  }
+ ]
+}

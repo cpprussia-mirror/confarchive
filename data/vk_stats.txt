@@ -2,10 +2,10 @@
 2019: vk=0 yt=24 total=28
 2019 Piter: vk=0 yt=28 total=30
 2020 Moscow: vk=0 yt=32 total=36
-2020 Piter: vk=1 yt=25 total=28
-2021: vk=1 yt=39 total=50
+2020 Piter: vk=1 yt=26 total=28
+2021: vk=1 yt=41 total=50
 2022: vk=0 yt=42 total=54
-2023: vk=0 yt=58 total=64
-2024: vk=0 yt=48 total=51
+2023: vk=0 yt=59 total=64
+2024: vk=0 yt=49 total=51
 2025: vk=23 yt=44 total=47
-2026: vk=5 yt=12 total=50
+2026: vk=44 yt=44 total=50
