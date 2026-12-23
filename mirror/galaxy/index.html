@@ -247,7 +247,7 @@ html.embed .layout { grid-template-columns: minmax(0, 1fr) min(393px, 30vw); }
     <div>
       <p class="eyebrow" data-i18n="eyebrow">C++ Russia · community graph</p>
       <h1 data-i18n="h1">Спикерские созвездия</h1>
-      <p class="lede" data-i18n="lede">Кто говорит на нескольких площадках: конференции и митапы русскоязычного C++-сообщества. В центре — C++ Russia; число дуг — условная сила связи, а семейства с большим числом дуг — на более близкой орбите.</p>
+      <p class="lede" data-i18n="lede">C++-сообщество — это не только C++ Russia. Это множество митапов и конференций, которые проводят в разных странах разные компании и люди. Мы не делим их по стране пребывания и сохраняем дружеские отношения. С одними площадками общих спикеров больше, с другими меньше — эта карта помогает увидеть такую близость.</p>
     </div>
     <div class="top-actions">
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему" title="Тема">
@@ -274,7 +274,7 @@ html.embed .layout { grid-template-columns: minmax(0, 1fr) min(393px, 30vw); }
       <div class="graph-wrap">
         <svg id="graph" viewBox="0 0 1600 1040" role="img" aria-labelledby="graphTitle graphDesc">
           <title id="graphTitle" data-i18n="graphTitle">Спикерские созвездия C++-сообщества</title>
-          <desc id="graphDesc" data-i18n="graphDesc">C++ Russia в центре, двенадцать конференций и митапов на разных орбитах. Число дуг в пучке условно показывает силу связи.</desc>
+          <desc id="graphDesc" data-i18n="graphDesc">C++ Russia и двенадцать дружественных сообществ на разных орбитах. Пучки дуг соединяют площадки, у которых есть общие спикеры.</desc>
           <defs id="defs">
             <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
               <stop offset="0%" stop-color="#85d553" stop-opacity="0.42"/>
@@ -291,7 +291,7 @@ html.embed .layout { grid-template-columns: minmax(0, 1fr) min(393px, 30vw); }
         </svg>
       </div>
       <div class="stage-foot">
-        <span class="legend-line"><span class="legend-swatch" style="width:26px"></span><span data-i18n="legendArcs">число дуг — условная сила связи · ближе к центру — сильнее притяжение</span></span>
+        <span class="legend-line"><span class="legend-swatch" style="width:26px"></span><span data-i18n="legendArcs">больше общих спикеров — больше дуг · ближе к центру — теснее связи</span></span>
         <span class="legend-line"><span class="legend-swatch" style="width:8px;opacity:1"></span><span data-i18n="legendHint">наведите на планету или линию · кликните, чтобы закрепить</span></span>
       </div>
     </section>
@@ -337,15 +337,15 @@ const STR = {
     pageTitle: 'C++ Community · Спикерские созвездия',
     eyebrow: 'C++ Russia · community graph',
     h1: 'Спикерские созвездия',
-    lede: 'Кто говорит на нескольких площадках: конференции и митапы русскоязычного C++-сообщества. В центре — C++ Russia; число дуг — условная сила связи, а семейства с большим числом дуг — на более близкой орбите.',
+    lede: 'C++-сообщество — это не только C++ Russia. Это множество митапов и конференций, которые проводят в разных странах разные компании и люди. Мы не делим их по стране пребывания и сохраняем дружеские отношения. С одними площадками общих спикеров больше, с другими меньше — эта карта помогает увидеть такую близость.',
     graphTitle: 'Спикерские созвездия C++-сообщества',
-    graphDesc: 'C++ Russia в центре, двенадцать конференций и митапов на разных орбитах. Число дуг в пучке условно показывает силу связи.',
+    graphDesc: 'C++ Russia и двенадцать дружественных сообществ на разных орбитах. Пучки дуг соединяют площадки, у которых есть общие спикеры.',
     searchPlaceholder: 'Найти спикера… например, Антон Полухин',
     searchClearAria: 'Очистить поиск',
     onlyCenter: 'только с C++ Russia',
     animate: 'движение карты',
     reset: 'Сбросить',
-    legendArcs: 'число дуг — условная сила связи · ближе к центру — сильнее притяжение',
+    legendArcs: 'больше общих спикеров — больше дуг · ближе к центру — теснее связи',
     legendHint: 'наведите на планету или линию · кликните, чтобы закрепить',
     themeAria: 'Переключить тему',
     themeTitle: 'Тема',
@@ -353,15 +353,15 @@ const STR = {
     defaultKicker: 'О карте',
     defaultBadge: 'интерактив',
     defaultTitle: 'Созвездие сообщества',
-    defaultIntro: 'В центре — <strong>C++ Russia</strong>. Вокруг — конференции и митапы, соединённые спикерами, которые выступали в нескольких местах. Чем больше общих спикеров, тем больше дуг в пучке и тем ближе орбита.',
-    statFamilies: 'семейств',
+    defaultIntro: 'Здесь собраны <strong>C++ Russia</strong> и двенадцать дружественных сообществ. Положение на карте — не рейтинг и не оценка масштаба: это попытка показать, насколько тесно площадки связаны через общих спикеров.',
+    statFamilies: 'сообществ',
     statSpeakers: 'спикеров',
     statEdges: 'связей',
     statTalks: 'докладов',
     topConnections: 'Самые сильные связи',
     topBridges: 'Самые широкие мосты',
-    defaultNoteScale: 'Число в связке — количество уникальных спикеров, выступавших в обоих семействах. Дуги — условная ступенчатая шкала: 1–2 спикера → 1 дуга, 3–5 → 2, 6–8 → 3, 9–12 → 4, 13–19 → 5, 20–25 → 6, 26–40 → 7, 41+ → 8. Внутри пучка дуги не параллельны, а слегка расходятся веером. Орбита тем ближе, чем больше дуг связывает семейство с остальными.',
-    defaultNoteNames: 'Варианты имени в кириллице и латинице объединены; «Антоний Полухин» нормализован в «Антон Полухин». В графе — только доклады, где спикер известен из каталога.',
+    defaultNoteScale: 'Как мы считаем. Для каждой пары площадок находим людей, которые выступали и там, и там. Чем больше общих спикеров, тем больше дуг в пучке: 1–2 спикера → 1 дуга, 3–5 → 2, 6–8 → 3, 9–12 → 4, 13–19 → 5, 20–25 → 6, 26–40 → 7, 41+ → 8. Шкала условная и ступенчатая, а не линейная. Дуги внутри пучка слегка расходятся веером. Чем больше дуг связывает сообщество с остальными, тем ближе его орбита к центру.',
+    defaultNoteNames: 'Имена в кириллице и латинице считаем вариантами одного человека: например, «Антоний Полухин» и «Antony Polukhin» — это Антон Полухин. В карту попадают только доклады, где спикер известен из каталога.',
     defaultHint: 'Наведите на планету или линию — связи подсветятся. Кликните — карточка закрепится. Поиск сверху ищет спикера по всем площадкам. У планеты в карточке есть переход в её зеркало.',
     centerKicker: 'ЦЕНТР',
     planetKicker: 'ПЛАНЕТА',
@@ -396,15 +396,15 @@ const STR = {
     pageTitle: 'C++ Community · Speaker constellations',
     eyebrow: 'C++ Russia · community graph',
     h1: 'Speaker constellations',
-    lede: 'Who speaks across venues: conferences and meetups of the Russian-speaking C++ community. C++ Russia sits in the centre; the number of arcs is a visual scale of connection strength, and better-connected families orbit closer.',
+    lede: 'The C++ community is bigger than C++ Russia: it includes many meetups and conferences run by different companies and people in different countries. We do not divide communities by country and value our friendly ties. Some venues share more speakers with us than others — this map is an attempt to visualise that closeness.',
     graphTitle: 'Speaker constellations of the C++ community',
-    graphDesc: 'C++ Russia in the centre, twelve conferences and meetups on different orbits. The number of arcs in a bundle shows connection strength.',
+    graphDesc: 'C++ Russia and twelve friendly communities on different orbits. Bundles of arcs connect venues that share speakers.',
     searchPlaceholder: 'Find a speaker… e.g. Anton Polukhin',
     searchClearAria: 'Clear search',
     onlyCenter: 'C++ Russia only',
     animate: 'map motion',
     reset: 'Reset',
-    legendArcs: 'more arcs = stronger connection · closer orbit = more ties',
+    legendArcs: 'more shared speakers = more arcs · closer to the centre = closer ties',
     legendHint: 'hover a planet or line · click to pin',
     themeAria: 'Toggle theme',
     themeTitle: 'Theme',
@@ -412,15 +412,15 @@ const STR = {
     defaultKicker: 'About the map',
     defaultBadge: 'interactive',
     defaultTitle: 'Community constellation',
-    defaultIntro: 'In the centre is <strong>C++ Russia</strong>. Around it are conferences and meetups linked by speakers who appeared in several places. More shared speakers means more arcs and a closer orbit.',
-    statFamilies: 'families',
+    defaultIntro: 'This map brings together <strong>C++ Russia</strong> and twelve friendly communities. Position on the map is not a ranking or a measure of scale: it is an attempt to show how closely venues are connected through shared speakers.',
+    statFamilies: 'communities',
     statSpeakers: 'speakers',
     statEdges: 'links',
     statTalks: 'talks',
     topConnections: 'Strongest connections',
     topBridges: 'Widest bridges',
-    defaultNoteScale: 'The number on a link counts unique speakers who appeared at both families. Arcs use a stepped visual scale: 1–2 → 1 arc, 3–5 → 2, 6–8 → 3, 9–12 → 4, 13–19 → 5, 20–25 → 6, 26–40 → 7, 41+ → 8. Arcs inside a bundle are not parallel; they fan out slightly. A family with more arcs sits on a closer orbit.',
-    defaultNoteNames: 'Cyrillic and Latin name variants are merged; «Антоний Полухин» is normalized to «Антон Полухин». Only talks with a speaker known from the catalogue are included.',
+    defaultNoteScale: 'How we count. For every pair of venues we find the people who spoke at both. The more shared speakers, the more arcs in the bundle: 1–2 speakers → 1 arc, 3–5 → 2, 6–8 → 3, 9–12 → 4, 13–19 → 5, 20–25 → 6, 26–40 → 7, 41+ → 8. This is a stepped visual scale, not a linear one. Arcs in a bundle fan out slightly. The more arcs connect a community to all the others, the closer its orbit to the centre.',
+    defaultNoteNames: 'Cyrillic and Latin spellings are treated as variants of the same person: for example, «Антоний Полухин» and «Antony Polukhin» both become «Антон Полухин». Only talks where the speaker is known from the catalogue are included.',
     defaultHint: 'Hover a planet or line to highlight connections. Click to pin a card. The search above looks for a speaker across all venues. Each planet has a link to its mirror in the card.',
     centerKicker: 'CENTRE',
     planetKicker: 'PLANET',
@@ -453,8 +453,8 @@ const STR = {
   }
 };
 const PLURAL_FORMS = {
-  ru: { families: ['семейство', 'семейства', 'семейств'], speakers: ['спикер', 'спикера', 'спикеров'], talks: ['доклад', 'доклада', 'докладов'], seasons: ['сезон', 'сезона', 'сезонов'], years: ['год', 'года', 'лет'], points: ['точка', 'точки', 'точек'] },
-  en: { families: ['family', 'families', 'families'], speakers: ['speaker', 'speakers', 'speakers'], talks: ['talk', 'talks', 'talks'], seasons: ['season', 'seasons', 'seasons'], years: ['year', 'years', 'years'], points: ['spot', 'spots', 'spots'] }
+  ru: { families: ['сообщество', 'сообщества', 'сообществ'], speakers: ['спикер', 'спикера', 'спикеров'], talks: ['доклад', 'доклада', 'докладов'], seasons: ['сезон', 'сезона', 'сезонов'], years: ['год', 'года', 'лет'], points: ['точка', 'точки', 'точек'] },
+  en: { families: ['community', 'communities', 'communities'], speakers: ['speaker', 'speakers', 'speakers'], talks: ['talk', 'talks', 'talks'], seasons: ['season', 'seasons', 'seasons'], years: ['year', 'years', 'years'], points: ['spot', 'spots', 'spots'] }
 };
 let LANG = initialLang;
 function L(key, ...args) {
